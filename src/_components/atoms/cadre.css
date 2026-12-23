@@ -1,0 +1,8 @@
+.cadre {
+  padding: 14px 18px;
+  border: var(--trait-cadre);
+  background: var(--blanc-papier);
+}
+
+.cadre--magenta { box-shadow: var(--ombre-cadre-magenta); }
+.cadre--cyan { box-shadow: var(--ombre-cadre-cyan); }

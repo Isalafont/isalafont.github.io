@@ -80,4 +80,27 @@ styles_de_texte:
   <% Atoms::Puce::ENCRES.each do |encre| %>
     <p style="display: flex; align-items: center; gap: 10px"><%= render Atoms::Puce.new(encre:) %> Puce <%= encre %></p>
   <% end %>
+
+  <h2 class="titre-section" id="cadres">Cadres</h2>
+  <div class="titre-libelle" style="display: flex; flex-wrap: wrap; gap: 2.5rem">
+    <%= render(Atoms::Cadre.new) { "Cadre simple" } %>
+    <% Atoms::Cadre::ENCRES.each do |encre| %>
+      <%= render(Atoms::Cadre.new(encre:)) { "Cadre décalé #{encre}" } %>
+    <% end %>
+  </div>
+
+  <h2 class="titre-section" id="cartes">Cartes de projet</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: start; gap: 2rem; padding-bottom: 4rem">
+    <%= render Molecules::CarteProjet.new(
+      titre: "Skills RGAA",
+      etiquette: "Outils IA",
+      texte: "Vérifier l’accessibilité d’un site, ce sont 106 critères à passer en revue.",
+      url: "#cartes"
+    ) %>
+    <%= render Molecules::CarteProjet.new(
+      titre: "KnitProof",
+      etiquette: "En cours",
+      texte: "Dans un patron de tricot, une erreur de calcul se découvre souvent trop tard, les aiguilles en main. KnitProof vérifie les calculs et montre le rang où ça ne tombe pas juste."
+    ) %>
+  </div>
 </div>

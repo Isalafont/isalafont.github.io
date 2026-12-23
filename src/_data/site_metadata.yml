@@ -1,1 +1,10 @@
 title: Isabelle Lafont
+
+# Un lien sans adresse n’est pas publié. En développement, il s’affiche suivi de « [adresse] ».
+liens:
+  linkedin: https://www.linkedin.com/in/isabelle-lafont/
+  github: https://github.com/Isalafont
+  rss:
+  email:
+  accessibilite:
+  mentions_legales:

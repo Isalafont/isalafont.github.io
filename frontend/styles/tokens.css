@@ -1,0 +1,89 @@
+/* Variables de la charte graphique.
+   Tailles de texte en rem, pour suivre le réglage du navigateur : 1rem = 16px par défaut. */
+
+:root {
+  /* ---------- Couleurs de base ---------- */
+  --blanc-papier: #FFFFFF;
+  --papier-teinte: #FAF7F2;   /* bandeau de références, encadré « Avant le code » */
+  --bleu-nuit: #14152B;       /* texte, filets, bouton principal, bloc contact */
+  --gris-encre: #3B3A4A;      /* texte secondaire, mentions */
+  --lien: #B80F62;            /* liens dans le texte : 6,4 sur blanc */
+  --filet-clair: #E4E0D6;     /* séparateurs de lignes */
+  --texte-sur-nuit: #D8D5E4;  /* texte courant sur fond bleu nuit */
+
+  /* ---------- Encres ---------- */
+  --cyan: #00B8FF;
+  --magenta: #FF2E93;
+  --jaune: #FFD200;
+
+  /* Surimpressions : ne se choisissent pas, elles naissent de la superposition
+     de deux encres (mix-blend-mode: multiply). Valeurs de référence seulement. */
+  --surimp-cyan-magenta: #002193;
+  --surimp-cyan-jaune: #009700;
+  --surimp-magenta-jaune: #FF2600;
+
+  /* ---------- Familles ---------- */
+  --police-titre: "Space Grotesk", system-ui, sans-serif;
+  --police-texte: "Inter", system-ui, sans-serif;
+
+  /* ---------- Échelle typographique (ordinateur) ----------
+     taille / interligne. Graisses : voir typographie.css. */
+  --titre-page: 3.5rem;       --titre-page-lh: 1.05;
+  --titre-section: 2.5rem;    --titre-section-lh: 1.1;
+  --titre-accroche: 1.75rem;  --titre-accroche-lh: 1.25;
+  --titre-projet: 1.5rem;     --titre-projet-lh: 1.2;
+  --titre-carte: 1.5rem;      --titre-carte-lh: 1.2;
+  --titre-marque: 1.375rem;   --titre-marque-lh: 1.2;
+  --titre-libelle: 1.1875rem; --titre-libelle-lh: 1.3;
+  --texte-chapo: 1.25rem;     --texte-chapo-lh: 1.5;
+  --texte-courant: 1.125rem;  --texte-courant-lh: 1.6;
+  --texte-carte: 1rem;        --texte-carte-lh: 1.5;
+  --texte-mention: 0.9375rem; --texte-mention-lh: 1.5;
+  --ui-navigation: 1.0625rem;
+  --ui-lien: 1.0625rem;
+  --ui-bouton: 1rem;
+  --ui-bouton-grand: 1.125rem;
+  --ui-etiquette: 0.875rem;
+  --ui-surtitre: 0.875rem; /* capitales, interlettrage 0.08em */
+
+  /* ---------- Ombres décalées (jamais de flou) ---------- */
+  --ombre-cadre-magenta: 8px 8px 0 var(--magenta);
+  --ombre-cadre-cyan: 8px 8px 0 var(--cyan);
+  --ombre-bouton-magenta: 5px 5px 0 var(--magenta);
+  --ombre-bouton-cyan: 5px 5px 0 var(--cyan);
+  --ombre-bouton-magenta-survol: 2px 2px 0 var(--magenta);
+  --ombre-bouton-cyan-survol: 2px 2px 0 var(--cyan);
+  --ombre-etiquette-magenta: 3px 3px 0 var(--magenta);
+  --ombre-etiquette-cyan: 3px 3px 0 var(--cyan);
+
+  /* ---------- Traits ---------- */
+  --trait-cadre: 2px solid var(--bleu-nuit);
+  --trait-etiquette: 1px solid var(--bleu-nuit);
+  --focus: 3px solid var(--bleu-nuit);   /* outline-offset: 4px */
+
+  /* ---------- Mise en page ---------- */
+  --largeur-contenu: 1080px;
+  --marge-laterale: 100px;
+  --espace-sections: 72px;    /* entre deux sections */
+  --espace-section-haut: 56px; /* respiration en tête de section sur l’accueil */
+  --rayon: 0;                 /* aucun arrondi nulle part */
+  --cible-tactile: 44px;      /* zone cliquable minimale */
+}
+
+/* Tablette */
+@media (max-width: 1023px) {
+  :root {
+    --titre-page: 2.875rem;
+    --titre-section: 2.125rem;
+    --marge-laterale: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 599px) {
+  :root {
+    --titre-page: 2.25rem;
+    --titre-section: 1.875rem;
+    --marge-laterale: 20px;
+  }
+}

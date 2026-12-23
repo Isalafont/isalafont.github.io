@@ -1,0 +1,27 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--blanc-papier);
+  color: var(--bleu-nuit);
+  font: 400 var(--texte-courant) / var(--texte-courant-lh) var(--police-texte);
+}
+
+.contenu {
+  max-width: calc(var(--largeur-contenu) + 2 * var(--marge-laterale));
+  margin-inline: auto;
+  padding-inline: var(--marge-laterale);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

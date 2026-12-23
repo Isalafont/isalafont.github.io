@@ -1,1 +1,4 @@
-/* Point d’entrée des styles du site */
+@import "tokens.css";
+@import "polices.css";
+@import "base.css";
+@import "typographie.css";

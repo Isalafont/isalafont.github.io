@@ -1,0 +1,53 @@
+---
+layout: default
+published: false
+couleurs:
+  - { nom: Blanc papier, variable: blanc-papier }
+  - { nom: Papier teinté, variable: papier-teinte }
+  - { nom: Bleu nuit, variable: bleu-nuit }
+  - { nom: Gris encre, variable: gris-encre }
+  - { nom: Lien, variable: lien }
+  - { nom: Filet clair, variable: filet-clair }
+  - { nom: Texte sur nuit, variable: texte-sur-nuit }
+  - { nom: Cyan, variable: cyan }
+  - { nom: Magenta, variable: magenta }
+  - { nom: Jaune, variable: jaune }
+styles_de_texte:
+  - titre-page
+  - titre-section
+  - titre-accroche
+  - titre-projet
+  - titre-carte
+  - titre-marque
+  - titre-libelle
+  - texte-chapo
+  - texte-courant
+  - texte-carte
+  - texte-mention
+  - ui-navigation
+  - ui-lien
+  - ui-bouton
+  - ui-bouton-grand
+  - ui-etiquette
+  - ui-surtitre
+---
+
+<div class="contenu">
+  <h1 class="titre-page">Démonstration</h1>
+
+  <h2 class="titre-section">Couleurs</h2>
+  <ul style="display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1.5rem; padding: 0; list-style: none">
+    <% data.couleurs.each do |couleur| %>
+      <li class="texte-mention">
+        <div style="height: 5rem; border: var(--trait-cadre); background: var(--<%= couleur[:variable] %>)"></div>
+        <%= couleur[:nom] %><br>
+        <code>--<%= couleur[:variable] %></code>
+      </li>
+    <% end %>
+  </ul>
+
+  <h2 class="titre-section">Styles de texte</h2>
+  <% data.styles_de_texte.each do |style| %>
+    <p class="<%= style %>"><%= style %> : développeuse Ruby on Rails</p>
+  <% end %>
+</div>

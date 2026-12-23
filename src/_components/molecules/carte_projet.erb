@@ -1,0 +1,8 @@
+<article class="carte-projet<%= " carte-projet--en-production" if @url %>">
+  <%= render Atoms::Etiquette.new(texte: @etiquette, encre: @url ? :cyan : :jaune) %>
+  <h3 class="titre-projet"><%= @titre %></h3>
+  <p class="texte-carte"><%= @texte %></p>
+  <% if @url %>
+    <a class="lien-seul ui-lien" href="<%= @url %>" aria-label="<%= t("carte_projet.lien") %> : <%= @titre %>"><%= t("carte_projet.lien") %> →</a>
+  <% end %>
+</article>

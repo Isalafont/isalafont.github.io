@@ -1,0 +1,10 @@
+<section class="offer container">
+  <h2 class="heading-section"><%= t("offer.title_html") %></h2>
+  <p class="offer__text text-intro"><%= t("offer.text_html") %></p>
+  <ul class="offer__references" aria-label="<%= t("offer.references") %>">
+    <% REFERENCES.each do |name, ink| %>
+      <li><%= render Atoms::Bullet.new(ink:) %> <%= name %></li>
+    <% end %>
+  </ul>
+  <%= render Atoms::Button.new(text: t("offer.contact"), url: "#contact", size: :large) %>
+</section>

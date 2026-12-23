@@ -6,6 +6,11 @@ en:
     title_highlight: "[l’accessibilité en plus.]"
     lead: "[Je cadre avant de coder, je rends les interfaces accessibles dès le départ, et je garde la main sur ce que produit l’IA.]"
     portrait: "[Portrait d’Isabelle Lafont]"
+  offer:
+    title_html: '[Un projet Rails, une question d’accessibilité ?<br>Parlons-en !]'
+    text_html: '[<strong class="underline underline--magenta">Une application Rails à faire grandir</strong>, <strong class="underline underline--yellow">un site à rendre accessible</strong>, <strong class="underline underline--cyan">une équipe qui se met à l’IA</strong> : j’ai fait les trois pendant <strong>plus de quatre ans sur DataPass</strong>, un service public de la DINUM.]'
+    references: '[Références]'
+    contact: '[Parlons de votre projet]'
   project_card:
     link: "[Lire cette étude de cas]"
   navigation:

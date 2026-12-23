@@ -9,6 +9,7 @@
 .heading-label { font: 500 var(--heading-label) / var(--heading-label-lh) var(--font-heading); }
 
 .text-lead { font: 400 var(--text-lead) / var(--text-lead-lh) var(--font-body); }
+.text-intro { font: 400 var(--text-intro) / var(--text-intro-lh) var(--font-body); }
 .text-body { font: 400 var(--text-body) / var(--text-body-lh) var(--font-body); }
 .text-card { font: 400 var(--text-card) / var(--text-card-lh) var(--font-body); }
 .text-caption { font: 400 var(--text-caption) / var(--text-caption-lh) var(--font-body); }

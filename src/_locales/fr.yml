@@ -1,18 +1,18 @@
 fr:
-  accueil:
-    accroche: Hey, moi c’est Isabelle !
-  carte_projet:
-    lien: Lire cette étude de cas
+  home:
+    tagline: Hey, moi c’est Isabelle !
+  project_card:
+    link: Lire cette étude de cas
   navigation:
-    evitement: Aller au contenu
-    principale: Navigation principale
-    langue: Langue
+    skip: Aller au contenu
+    main: Navigation principale
+    language: Langue
     menu: Menu
-    fermer: Fermer
-  pied_de_page:
+    close: Fermer
+  footer:
     linkedin: LinkedIn
     github: GitHub
     rss: RSS
     email: Email
-    accessibilite: "Accessibilité : [niveau de conformité]"
-    mentions_legales: Mentions légales
+    accessibility: "Accessibilité : [niveau de conformité]"
+    legal_notice: Mentions légales

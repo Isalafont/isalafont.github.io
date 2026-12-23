@@ -4,10 +4,10 @@
     <%= render "head", metadata: site.metadata, title: data.title %>
   </head>
   <body>
-    <%= render Organisms::EnTete.new(page: resource) %>
-    <main id="contenu">
+    <%= render Organisms::Header.new(page: resource) %>
+    <main id="content">
       <%= yield %>
     </main>
-    <%= render Organisms::PiedDePage.new(metadata: site.metadata) %>
+    <%= render Organisms::Footer.new(metadata: site.metadata) %>
   </body>
 </html>

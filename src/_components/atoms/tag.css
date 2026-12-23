@@ -1,0 +1,18 @@
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.625rem;
+  color: var(--midnight-blue);
+}
+
+.tag--yellow { background: var(--yellow); }
+.tag--cyan { background: var(--cyan); }
+.tag--magenta { background: var(--magenta); }
+
+.tag--outlined-magenta,
+.tag--outlined-cyan {
+  border: var(--border-tag);
+  background: var(--paper-white);
+}
+
+.tag--outlined-magenta { box-shadow: var(--shadow-tag-magenta); }
+.tag--outlined-cyan { box-shadow: var(--shadow-tag-cyan); }

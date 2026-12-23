@@ -1,0 +1,8 @@
+.frame {
+  padding: 0.875rem 1.125rem;
+  border: var(--border-frame);
+  background: var(--paper-white);
+}
+
+.frame--magenta { box-shadow: var(--shadow-frame-magenta); }
+.frame--cyan { box-shadow: var(--shadow-frame-cyan); }

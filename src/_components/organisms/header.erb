@@ -1,0 +1,16 @@
+<header class="header container">
+  <a class="header__skip-link standalone-link text-caption" href="#content"><%= t("navigation.skip") %></a>
+  <div class="header__bar">
+    <a class="header__brand heading-brand" href="<%= home_url %>">
+      <img src="/images/logo-il.svg" alt="" width="56" height="56">
+      <%= site.metadata.title %>
+    </a>
+    <%# Tablet only: the language comes before the button, on screen and with the keyboard %>
+    <div class="header__language"><%= render Molecules::LanguageSwitcher.new(page: @page) %></div>
+    <button class="header__toggle button button--secondary button--standard ui-button" type="button" aria-expanded="false" aria-controls="menu" data-other-text="<%= t("navigation.close") %>"><%= t("navigation.menu") %></button>
+    <div class="header__menu" id="menu">
+      <%= render Molecules::Navigation.new(page: @page) %>
+      <%= render Molecules::LanguageSwitcher.new(page: @page) %>
+    </div>
+  </div>
+</header>

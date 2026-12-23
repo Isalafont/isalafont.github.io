@@ -1,0 +1,12 @@
+.bullet {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
+  border: solid;
+  border-width: 0.3125rem 0.3125rem 0 0;
+}
+
+.bullet--cyan { border-color: var(--cyan); }
+.bullet--magenta { border-color: var(--magenta); }
+.bullet--yellow { border-color: var(--yellow); }

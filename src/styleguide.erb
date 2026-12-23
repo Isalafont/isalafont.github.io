@@ -1,0 +1,106 @@
+---
+layout: default
+title: Démonstration
+published: false
+colors:
+  - { name: Blanc papier, token: paper-white }
+  - { name: Papier teinté, token: paper-tint }
+  - { name: Bleu nuit, token: midnight-blue }
+  - { name: Gris encre, token: ink-gray }
+  - { name: Lien, token: link }
+  - { name: Filet clair, token: rule-light }
+  - { name: Texte sur nuit, token: text-on-midnight }
+  - { name: Cyan, token: cyan }
+  - { name: Magenta, token: magenta }
+  - { name: Jaune, token: yellow }
+text_styles:
+  - heading-page
+  - heading-section
+  - heading-tagline
+  - heading-project
+  - heading-card
+  - heading-brand
+  - heading-label
+  - text-lead
+  - text-body
+  - text-card
+  - text-caption
+  - ui-navigation
+  - ui-link
+  - ui-button
+  - ui-button-large
+  - ui-tag
+  - ui-eyebrow
+---
+
+<div class="container">
+  <h1 class="heading-page">Démonstration</h1>
+
+  <h2 class="heading-section">Couleurs</h2>
+  <ul style="display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: 1.5rem; padding: 0; list-style: none">
+    <% data.colors.each do |color| %>
+      <li class="text-caption">
+        <div style="height: 5rem; border: var(--border-frame); background: var(--<%= color[:token] %>)"></div>
+        <%= color[:name] %><br>
+        <code>--<%= color[:token] %></code>
+      </li>
+    <% end %>
+  </ul>
+
+  <h2 class="heading-section">Styles de texte</h2>
+  <% data.text_styles.each do |style| %>
+    <p class="<%= style %>"><%= style %> : développeuse Ruby on Rails</p>
+  <% end %>
+
+  <h2 class="heading-section" id="boutons">Boutons</h2>
+  <% Atoms::Button::SIZES.each_key do |size| %>
+    <p style="display: flex; flex-wrap: wrap; align-items: center; gap: 2rem">
+      <% Atoms::Button::VARIANTS.each do |variant| %>
+        <%= render Atoms::Button.new(text: "Bouton #{variant} #{size}", variant:, size:) %>
+      <% end %>
+    </p>
+  <% end %>
+  <p><%= render Atoms::Button.new(text: "Lien présenté en bouton", url: "#boutons") %></p>
+
+  <h2 class="heading-section" id="liens">Liens</h2>
+  <p>Un <a href="#liens">lien dans une phrase</a> est toujours souligné.</p>
+  <p><a class="standalone-link ui-link" href="#liens">Lien seul →</a></p>
+
+  <h2 class="heading-section" id="etiquettes">Étiquettes</h2>
+  <p style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem">
+    <% Atoms::Tag::FILLED_INKS.each do |ink| %>
+      <%= render Atoms::Tag.new(text: "Étiquette #{ink}", ink:) %>
+    <% end %>
+    <% Atoms::Tag::OUTLINED_INKS.each do |ink| %>
+      <%= render Atoms::Tag.new(text: "Cernée #{ink}", ink:, outlined: true) %>
+    <% end %>
+  </p>
+
+  <h2 class="heading-section" id="puces">Puces</h2>
+  <% Atoms::Bullet::INKS.each do |ink| %>
+    <p style="display: flex; align-items: center; gap: 0.625rem"><%= render Atoms::Bullet.new(ink:) %> Puce <%= ink %></p>
+  <% end %>
+
+  <h2 class="heading-section" id="cadres">Cadres</h2>
+  <div class="heading-label" style="display: flex; flex-wrap: wrap; gap: 2.5rem">
+    <%= render(Atoms::Frame.new) { "Cadre simple" } %>
+    <% Atoms::Frame::INKS.each do |ink| %>
+      <%= render(Atoms::Frame.new(ink:)) { "Cadre décalé #{ink}" } %>
+    <% end %>
+  </div>
+
+  <h2 class="heading-section" id="cartes">Cartes de projet</h2>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); align-items: start; gap: 2rem; padding-bottom: 4rem">
+    <%= render Molecules::ProjectCard.new(
+      title: "Skills RGAA",
+      tag: "Outils IA",
+      text: "Vérifier l’accessibilité d’un site, ce sont 106 critères à passer en revue.",
+      url: "#cartes"
+    ) %>
+    <%= render Molecules::ProjectCard.new(
+      title: "KnitProof",
+      tag: "En cours",
+      text: "Dans un patron de tricot, une erreur de calcul se découvre souvent trop tard, les aiguilles en main. KnitProof vérifie les calculs et montre le rang où ça ne tombe pas juste."
+    ) %>
+  </div>
+</div>

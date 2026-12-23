@@ -1,22 +1,22 @@
-# Fichiers construits
+# Built files
 /output/
 /.bridgetown-cache/
 .bridgetown-metadata
 .routes.json
 
-# Dépendances
+# Dependencies
 /node_modules/
 /.bundle/
 
-# Fichiers temporaires
+# Temporary files
 /tmp/*
 !/tmp/pids/
 /tmp/pids/*
 !/tmp/pids/.keep
 
-# Fichiers locaux
+# Local files
 .DS_Store
 .env
 
-# Documents de travail
+# Working documents
 /docs/passage-au-code/

@@ -1,0 +1,8 @@
+<article class="project-card<%= " project-card--live" if @url %>">
+  <%= render Atoms::Tag.new(text: @tag, ink: @url ? :cyan : :yellow) %>
+  <h3 class="heading-project"><%= @title %></h3>
+  <p class="text-card"><%= @text %></p>
+  <% if @url %>
+    <a class="standalone-link ui-link" href="<%= @url %>" aria-label="<%= t("project_card.link") %> : <%= @title %>"><%= t("project_card.link") %> →</a>
+  <% end %>
+</article>

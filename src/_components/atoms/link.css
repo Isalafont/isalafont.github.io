@@ -1,0 +1,18 @@
+a {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+/* Link standing on its own, outside a sentence */
+.standalone-link {
+  display: inline-block;
+  position: relative;
+  color: var(--midnight-blue);
+}
+
+/* Extends the clickable area to 44px without enlarging the text or the focus outline */
+.standalone-link::after {
+  position: absolute;
+  inset: -0.75rem 0;
+  content: "";
+}

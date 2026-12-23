@@ -1,9 +1,43 @@
 ---
-layout: default
+layout: case_study
 title: Skills RGAA
-published: false
+description: "Deux outils en accès libre, qui aident les équipes à repérer les erreurs d’accessibilité pendant qu’elles écrivent le code."
+meta_description: "Deux outils en accès libre, qui aident les équipes à repérer les erreurs d’accessibilité pendant qu’elles écrivent le code."
+period: 2026
+ink: cyan
+tag_ink: cyan
+facts_ink: magenta
+facts:
+  - label: Le projet
+    value: "Deux skills RGAA pour assistants de code"
+  - label: Mon rôle
+    value: "Conception, puis refonte du skill d’Etalab"
+  - label: Période
+    value: "2026"
+  - label: Pour qui
+    value: "Équipes Rails et React, avec ou sans DSFR"
+context:
+  - title: Le point de départ
+    text: "Sur DataPass, la plupart des corrections d’accessibilité passaient par moi. Un champ sans étiquette, une image sans description : chacune prend une minute à éviter, et un ticket à rattraper. J’ai voulu que l’équipe voie ces erreurs au moment où elle écrit le code, pas six mois plus tard."
+  - title: Un guide à côté du développeur
+    text: "Je me suis formée à l’audit d’accessibilité auprès d’Access42. C’est ce qui donne à mon skill son niveau de détail : des exemples concrets, tirés de vrais audits. Un skill, c’est un ensemble de règles et d’exemples que l’assistant de code charge quand le sujet se présente. Il guide l’écriture d’un composant accessible, et il le relit avant la mise en production. Le développeur n’a pas à devenir expert du référentiel. Il a l’expertise sous la main, au bon moment."
+situations_title: "Trois questions, et mes réponses"
+situations:
+  - quote: "« L’IA peut-elle vérifier l’accessibilité toute seule ? »"
+    text: "Non, et l’outil le dit. Le RGAA compte 106 critères. À la lecture du code, une IA en couvre de façon fiable 30 à 40. Les contrastes réels, la navigation au clavier, ce qu’annonce un lecteur d’écran : tout cela demande encore un humain. J’ai écrit cette limite noir sur blanc dans le skill."
+    outcome_label: Ce que ça change
+    outcome: "Un outil qui prépare l’audit, sans prétendre le remplacer."
+  - quote: "« Il nous faut la même chose pour le service public. »"
+    text: "À l’automne 2026, j’ai refondu le skill RGAA d’Etalab. Il connaît le DSFR, le système de design de l’État, et propose ses corrections pour React comme pour Ruby on Rails. Chaque verdict s’appuie sur le texte officiel du référentiel. Et ce qui n’a pas été vérifié est marqué « non testé », jamais « conforme » par défaut."
+    outcome_label: Résultat
+    outcome: "Un skill en accès libre sur [le dépôt d’Etalab](https://github.com/etalab-ia/skills/tree/main/skills/rgaa)."
+  - quote: "« Et quand le référentiel change ? »"
+    text: "Le RGAA 5 est sorti en décembre 2026. Ma prochaine étape est d’adapter ces outils à la nouvelle version. Je fais aussi évoluer [mon propre skill](https://github.com/Isalafont/claude-skill-rgaa-dev) pour qu’il serve tous les projets, au-delà du DSFR."
+    outcome_label: Ce que ça change
+    outcome: "Des outils qui suivent le référentiel, au lieu de le figer."
+takeaway: "Un bon outil d’accessibilité ne promet pas la conformité. Il fait gagner du temps sur ce qui se vérifie dans le code, et il dit clairement ce qui reste à faire à un humain. C’est cette honnêteté que je mets dans les outils que je construis."
+previous_study:
+  title: DataPass
+  url: /etudes-de-cas/datapass/
+pitch: "Vous avez un site à rendre accessible ?"
 ---
-
-<div class="container">
-  <h1 class="heading-page"><%= data.title %></h1>
-</div>

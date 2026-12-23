@@ -2,12 +2,57 @@
 layout: default
 title: Parcours
 navigation: 4
-published: false
+description: "Deux métiers, un même réflexe : préparer avant d’agir. Quinze ans à cadrer des images, puis le code depuis 2020."
+meta_description: "Deux métiers, un même réflexe : préparer avant d’agir. Quinze ans à cadrer des images, puis le code depuis 2020."
+experience_title: Développement
+experience:
+  - dates: "2022 – 2026"
+    title: "Développeuse Ruby on Rails, freelance"
+    place: "En mission pour DataPass, service de la DINUM"
+    text: "DataPass, avec des contributions à API Entreprise et API Particulier. Référente accessibilité du Pôle Data sur la fin de la mission."
+  - dates: "2025"
+    title: "Formation à l’audit d’accessibilité"
+    place: "Access42"
+    text: "La méthode d’audit du RGAA, critère par critère. Elle nourrit aujourd’hui mes skills d’accessibilité."
+  - dates: "2020 – 2021"
+    title: "Développeuse backend Ruby on Rails, freelance"
+    place: "JOGL"
+    text: "J’y suis entrée par l’open source, comme contributrice, avant de rejoindre l’équipe backend. Une équipe internationale, à distance et en anglais, avec des lead devs américains pour m’encadrer : ma première école du métier."
+  - dates: "2020 – 2021"
+    title: "Teacher assistant, freelance"
+    place: "Le Wagon"
+    text: "Dès la sortie de ma formation, j’ai accompagné les élèves de plusieurs sessions sur Ruby, Rails et JavaScript : débogage, revues de code, tests, refactoring."
+  - dates: "2020"
+    title: "Formation développement web"
+    place: "Le Wagon"
+    text: "De mars à juin 2020 : la formation qui m’a fait changer de métier."
+background:
+  title: "Avant le code : quinze ans dans l’image et le spectacle"
+  paragraphs:
+    - "Assistante caméra puis cadreuse de 2002 à 2017. Ensuite responsable du planning et de la logistique chez Microfilms : une vingtaine de techniciens à coordonner, les clients au téléphone, le matériel à suivre."
+    - "De ces années, j’ai gardé le goût du travail préparé et l’habitude de faire tourner une équipe."
+skills_title: Compétences
+skills:
+  - Ruby on Rails
+  - Hotwire
+  - PostgreSQL
+  - Accessibilité RGAA
+  - Agents IA
+languages:
+  title: Langues
+  paragraphs:
+    - "Français. Anglais professionnel."
+hobbies:
+  title: Et quand je ne code pas
+  paragraphs:
+    - "Je tricote. Mon blog, [izzieknits.com](https://izzieknits.com), est en ligne depuis 2010, et il est toujours lu."
+    - "Je fais de la photo, et j’ai gardé le goût de l’argentique. Avant, c’était du concert. Aujourd’hui, plutôt de la photo de rue."
+    - "La montagne, été comme hiver, de préférence dans les Hautes-Alpes. L’hiver, c’est en snowboard. Le cadre idéal pour me ressourcer."
+invitation: "Envie d’en discuter autour d’un café, en vrai ou en visio ?"
+invitation_link: Écrivez-moi
 locale_overrides:
   en:
     title: "[Parcours]"
 ---
 
-<div class="container">
-  <h1 class="heading-page"><%= data.title %></h1>
-</div>
+<%= render Organisms::Career.new(page: resource, metadata: site.metadata) %>

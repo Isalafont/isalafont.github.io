@@ -1,0 +1,14 @@
+.info-box {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.625rem;
+  padding: 1.5rem;
+  border: var(--border-frame);
+}
+
+.info-box > * { margin: 0; }
+
+.info-box p {
+  color: var(--ink-gray);
+  font: 400 var(--text-card) / var(--text-card-lh) var(--font-body);
+}

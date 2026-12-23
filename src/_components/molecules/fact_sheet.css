@@ -5,9 +5,11 @@
   margin-bottom: 0;
   padding: 1.75rem 2rem;
   border: var(--border-frame);
-  box-shadow: var(--shadow-frame-cyan);
   font: 400 1rem / 1.2 var(--font-body);
 }
+
+.fact-sheet--cyan { box-shadow: var(--shadow-frame-cyan); }
+.fact-sheet--magenta { box-shadow: var(--shadow-frame-magenta); }
 
 .fact-sheet dt { color: var(--ink-gray); }
 

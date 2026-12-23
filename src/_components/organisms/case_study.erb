@@ -2,12 +2,13 @@
   <%= render Organisms::FramedHeader.new(
     back_text: t("case_study.back"),
     back_url: published_url("/etudes-de-cas/"),
-    tag: t("case_study.tag", period: @study.period)
+    tag: t("case_study.tag", period: @study.period),
+    ink: @study.tag_ink.to_sym
   ) do %>
     <h1 class="heading-page"><span class="highlight highlight--<%= @ink %>"><%= @study.title %></span></h1>
     <p class="text-lead"><%= @study.description %></p>
   <% end %>
-  <%= render Molecules::FactSheet.new(facts: @study.facts) %>
+  <%= render Molecules::FactSheet.new(facts: @study.facts, ink: @study.facts_ink.to_sym) %>
   <% if (cover = @study.cover) %>
     <%= render Atoms::Cover.new(src: cover.src, alt: cover.alt, width: cover.width, height: cover.height, ink: :yellow) %>
   <% end %>
@@ -26,7 +27,10 @@
     <%= render Molecules::TitledText.new(title: t("case_study.takeaway"), text: @study.takeaway) %>
   </div>
   <div class="case-study__next">
-    <% if (url = published_url(@study.next_study.url)) %>
+    <% if (url = published_url(@study.previous_study&.url)) %>
+      <a class="standalone-link ui-button-large" href="<%= url %>">← <%= t("case_study.previous") %> : <%= @study.previous_study.title %></a>
+    <% end %>
+    <% if (url = published_url(@study.next_study&.url)) %>
       <a class="standalone-link ui-button-large" href="<%= url %>"><%= t("case_study.next") %> : <%= @study.next_study.title %> →</a>
     <% end %>
     <div class="case-study__pitch">

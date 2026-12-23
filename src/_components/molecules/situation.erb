@@ -3,7 +3,7 @@
     <%= render Atoms::Bullet.new(ink: @ink) %>
     <h3><%= @situation.quote %></h3>
   </div>
-  <p class="situation__text text-body"><%= @situation.text %></p>
+  <div class="situation__text text-body"><%= markdownify @situation.text %></div>
   <div class="situation__outcome">
     <%= render Atoms::Tag.new(text: @situation.outcome_label, ink: @ink, outlined: true) %>
     <%= markdownify @situation.outcome %>

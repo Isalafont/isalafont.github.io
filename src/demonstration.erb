@@ -65,4 +65,19 @@ styles_de_texte:
   <h2 class="titre-section" id="liens">Liens</h2>
   <p>Un <a href="#liens">lien dans une phrase</a> est toujours souligné.</p>
   <p><a class="lien-seul ui-lien" href="#liens">Lien seul →</a></p>
+
+  <h2 class="titre-section" id="etiquettes">Étiquettes</h2>
+  <p style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem">
+    <% Atoms::Etiquette::PLEINES.each do |encre| %>
+      <%= render Atoms::Etiquette.new(texte: "Étiquette #{encre}", encre:) %>
+    <% end %>
+    <% Atoms::Etiquette::CERNEES.each do |encre| %>
+      <%= render Atoms::Etiquette.new(texte: "Cernée #{encre}", encre:, cernee: true) %>
+    <% end %>
+  </p>
+
+  <h2 class="titre-section" id="puces">Puces</h2>
+  <% Atoms::Puce::ENCRES.each do |encre| %>
+    <p style="display: flex; align-items: center; gap: 10px"><%= render Atoms::Puce.new(encre:) %> Puce <%= encre %></p>
+  <% end %>
 </div>

@@ -1,4 +1,15 @@
-.en-tete__evitement { margin-block: 10px; }
+.en-tete { position: relative; }
+
+/* Masqué jusqu’au focus clavier, puis posé par-dessus l’en-tête sans le décaler */
+.en-tete__evitement {
+  position: absolute;
+  top: 10px;
+  z-index: 1;
+  background: var(--blanc-papier);
+  box-shadow: 0 0 0 4px var(--blanc-papier);
+}
+
+.en-tete__evitement:not(:focus) { clip-path: inset(50%); }
 
 .en-tete__barre {
   display: flex;

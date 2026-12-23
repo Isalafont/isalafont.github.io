@@ -13,7 +13,7 @@ body {
 
 :focus-visible {
   outline: var(--focus);
-  outline-offset: 4px;
+  outline-offset: 0.25rem;
 }
 
 .contenu {

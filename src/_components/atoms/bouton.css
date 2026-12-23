@@ -10,8 +10,8 @@
   transition-property: transform, box-shadow, background-color, color;
 }
 
-.bouton--standard { padding: 13px 20px; }
-.bouton--grand { padding: 16px 26px; }
+.bouton--standard { padding: 0.8125rem 1.25rem; }
+.bouton--grand { padding: 1rem 1.625rem; }
 
 .bouton--principal {
   background: var(--bleu-nuit);
@@ -32,12 +32,12 @@
 }
 
 /* La bordure est comprise dans les marges du grand bouton */
-.bouton--secondaire.bouton--grand { padding: 14px 24px; }
+.bouton--secondaire.bouton--grand { padding: 0.875rem 1.5rem; }
 
 /* Au survol, le bouton s’enfonce de 3 px vers son ombre */
 .bouton--principal:hover,
 .bouton--appel:hover {
-  transform: translate(3px, 3px);
+  transform: translate(0.1875rem, 0.1875rem);
 }
 
 .bouton--principal:hover { box-shadow: var(--ombre-bouton-magenta-survol); }
@@ -48,7 +48,7 @@
 .bouton--appel:hover::before {
   content: "";
   position: absolute;
-  inset: -3px 0 0 -3px;
+  inset: -0.1875rem 0 0 -0.1875rem;
 }
 
 .bouton--secondaire:hover {

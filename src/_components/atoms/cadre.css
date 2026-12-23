@@ -1,5 +1,5 @@
 .cadre {
-  padding: 14px 18px;
+  padding: 0.875rem 1.125rem;
   border: var(--trait-cadre);
   background: var(--blanc-papier);
 }

@@ -13,6 +13,6 @@ a {
 /* Porte la zone cliquable à 44 px sans agrandir ni le texte ni le contour de focus */
 .lien-seul::after {
   position: absolute;
-  inset: -12px 0;
+  inset: -0.75rem 0;
   content: "";
 }

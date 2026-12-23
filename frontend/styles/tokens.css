@@ -1,5 +1,5 @@
 /* Variables de la charte graphique.
-   Tailles de texte en rem, pour suivre le réglage du navigateur : 1rem = 16px par défaut. */
+   Tout est en rem, pour suivre la taille de texte du navigateur : 1rem = 16px par défaut. */
 
 :root {
   /* ---------- Couleurs de base ---------- */
@@ -47,43 +47,43 @@
   --ui-surtitre: 0.875rem; /* capitales, interlettrage 0.08em */
 
   /* ---------- Ombres décalées (jamais de flou) ---------- */
-  --ombre-cadre-magenta: 8px 8px 0 var(--magenta);
-  --ombre-cadre-cyan: 8px 8px 0 var(--cyan);
-  --ombre-bouton-magenta: 5px 5px 0 var(--magenta);
-  --ombre-bouton-cyan: 5px 5px 0 var(--cyan);
-  --ombre-bouton-magenta-survol: 2px 2px 0 var(--magenta);
-  --ombre-bouton-cyan-survol: 2px 2px 0 var(--cyan);
-  --ombre-etiquette-magenta: 3px 3px 0 var(--magenta);
-  --ombre-etiquette-cyan: 3px 3px 0 var(--cyan);
+  --ombre-cadre-magenta: 0.5rem 0.5rem 0 var(--magenta);
+  --ombre-cadre-cyan: 0.5rem 0.5rem 0 var(--cyan);
+  --ombre-bouton-magenta: 0.3125rem 0.3125rem 0 var(--magenta);
+  --ombre-bouton-cyan: 0.3125rem 0.3125rem 0 var(--cyan);
+  --ombre-bouton-magenta-survol: 0.125rem 0.125rem 0 var(--magenta);
+  --ombre-bouton-cyan-survol: 0.125rem 0.125rem 0 var(--cyan);
+  --ombre-etiquette-magenta: 0.1875rem 0.1875rem 0 var(--magenta);
+  --ombre-etiquette-cyan: 0.1875rem 0.1875rem 0 var(--cyan);
 
   /* ---------- Traits ---------- */
-  --trait-cadre: 2px solid var(--bleu-nuit);
-  --trait-etiquette: 1px solid var(--bleu-nuit);
-  --focus: 3px solid var(--bleu-nuit);   /* outline-offset: 4px */
+  --trait-cadre: 0.125rem solid var(--bleu-nuit);
+  --trait-etiquette: 0.0625rem solid var(--bleu-nuit);
+  --focus: 0.1875rem solid var(--bleu-nuit);   /* outline-offset: 0.25rem */
 
   /* ---------- Mise en page ---------- */
-  --largeur-contenu: 1080px;
-  --marge-laterale: 100px;
-  --espace-sections: 72px;    /* entre deux sections */
-  --espace-section-haut: 56px; /* respiration en tête de section sur l’accueil */
+  --largeur-contenu: 67.5rem;
+  --marge-laterale: 6.25rem;
+  --espace-sections: 4.5rem;    /* entre deux sections */
+  --espace-section-haut: 3.5rem; /* respiration en tête de section sur l’accueil */
   --rayon: 0;                 /* aucun arrondi nulle part */
-  --cible-tactile: 44px;      /* zone cliquable minimale */
+  --cible-tactile: 2.75rem;      /* zone cliquable minimale */
 }
 
 /* Tablette */
-@media (max-width: 1023px) {
+@media (width < 64rem) {
   :root {
     --titre-page: 2.875rem;
     --titre-section: 2.125rem;
-    --marge-laterale: 32px;
+    --marge-laterale: 2rem;
   }
 }
 
 /* Mobile */
-@media (max-width: 599px) {
+@media (width < 37.5rem) {
   :root {
     --titre-page: 2.25rem;
     --titre-section: 1.875rem;
-    --marge-laterale: 20px;
+    --marge-laterale: 1.25rem;
   }
 }

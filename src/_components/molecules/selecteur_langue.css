@@ -2,13 +2,13 @@
   display: flex;
   align-items: center;
   margin: 0;
-  padding: 4px 0 4px 24px;
-  border-left: 1px solid var(--bleu-nuit);
+  padding: 0.25rem 0 0.25rem 1.5rem;
+  border-left: 0.0625rem solid var(--bleu-nuit);
   list-style: none;
 }
 
 .selecteur-langue li + li::before {
-  margin-inline: 8px;
+  margin-inline: 0.5rem;
   content: "·" / "";
 }
 
@@ -22,6 +22,6 @@
 /* Porte la zone cliquable à 44 px sans agrandir le texte */
 .selecteur-langue a::after {
   position: absolute;
-  inset: -12px -11px;
+  inset: -0.75rem -0.6875rem;
   content: "";
 }

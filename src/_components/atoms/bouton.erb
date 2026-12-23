@@ -1,0 +1,5 @@
+<% if @url %>
+  <a class="<%= @classes %>" href="<%= @url %>"><%= @texte %></a>
+<% else %>
+  <button class="<%= @classes %>" type="button"><%= @texte %></button>
+<% end %>

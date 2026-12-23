@@ -11,6 +11,11 @@ body {
   font: 400 var(--texte-courant) / var(--texte-courant-lh) var(--police-texte);
 }
 
+:focus-visible {
+  outline: var(--focus);
+  outline-offset: 4px;
+}
+
 .contenu {
   max-width: calc(var(--largeur-contenu) + 2 * var(--marge-laterale));
   margin-inline: auto;

@@ -1,0 +1,57 @@
+.bouton {
+  display: inline-block;
+  position: relative;
+  border: 0;
+  border-radius: var(--rayon);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+  transition-property: transform, box-shadow, background-color, color;
+}
+
+.bouton--standard { padding: 13px 20px; }
+.bouton--grand { padding: 16px 26px; }
+
+.bouton--principal {
+  background: var(--bleu-nuit);
+  box-shadow: var(--ombre-bouton-magenta);
+  color: var(--blanc-papier);
+}
+
+.bouton--appel {
+  background: var(--magenta);
+  box-shadow: var(--ombre-bouton-cyan);
+  color: var(--bleu-nuit);
+}
+
+.bouton--secondaire {
+  border: var(--trait-cadre);
+  background: transparent;
+  color: var(--bleu-nuit);
+}
+
+/* La bordure est comprise dans les marges du grand bouton */
+.bouton--secondaire.bouton--grand { padding: 14px 24px; }
+
+/* Au survol, le bouton s’enfonce de 3 px vers son ombre */
+.bouton--principal:hover,
+.bouton--appel:hover {
+  transform: translate(3px, 3px);
+}
+
+.bouton--principal:hover { box-shadow: var(--ombre-bouton-magenta-survol); }
+.bouton--appel:hover { box-shadow: var(--ombre-bouton-cyan-survol); }
+
+/* Garde sous le pointeur les 3 px libérés, sinon le survol clignote au bord */
+.bouton--principal:hover::before,
+.bouton--appel:hover::before {
+  content: "";
+  position: absolute;
+  inset: -3px 0 0 -3px;
+}
+
+.bouton--secondaire:hover {
+  background: var(--bleu-nuit);
+  color: var(--blanc-papier);
+}

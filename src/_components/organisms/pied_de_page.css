@@ -1,0 +1,36 @@
+.pied-de-page { margin-top: var(--espace-sections); }
+
+.pied-de-page__barre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.75rem;
+  padding-block: 1.75rem 2.5rem;
+  border-top: var(--trait-cadre);
+}
+
+.pied-de-page__signature {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  margin: 0;
+  color: var(--gris-encre);
+}
+
+.pied-de-page__signature img {
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.pied-de-page__liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Élargit la zone cliquable des mots courts à 44 px */
+.pied-de-page__liens .lien-seul::after { inset-inline: -0.5rem; }

@@ -8,5 +8,6 @@
     <main id="contenu">
       <%= yield %>
     </main>
+    <%= render Organisms::PiedDePage.new(metadata: site.metadata) %>
   </body>
 </html>

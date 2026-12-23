@@ -10,3 +10,10 @@ en:
     langue: "[Langue]"
     menu: "[Menu]"
     fermer: "[Fermer]"
+  pied_de_page:
+    linkedin: LinkedIn
+    github: GitHub
+    rss: RSS
+    email: Email
+    accessibilite: "[Accessibilité : niveau de conformité]"
+    mentions_legales: "[Mentions légales]"

@@ -1,10 +1,10 @@
 .puce {
   display: inline-block;
   flex-shrink: 0;
-  width: 18px;
-  height: 18px;
+  width: 1.125rem;
+  height: 1.125rem;
   border: solid;
-  border-width: 5px 5px 0 0;
+  border-width: 0.3125rem 0.3125rem 0 0;
 }
 
 .puce--cyan { border-color: var(--cyan); }

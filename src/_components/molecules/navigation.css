@@ -1,0 +1,27 @@
+.navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navigation a {
+  display: block;
+  position: relative;
+  padding-block: 0.8125rem;
+  border-bottom: 0.25rem solid transparent;
+  color: var(--bleu-nuit);
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+/* Élargit la zone cliquable des mots courts à 44 px */
+.navigation a::after {
+  position: absolute;
+  inset: 0 -0.25rem;
+  content: "";
+}
+
+.navigation a:is(:hover, [aria-current]) { border-color: var(--cyan); }

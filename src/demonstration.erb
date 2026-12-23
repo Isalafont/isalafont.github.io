@@ -78,7 +78,7 @@ styles_de_texte:
 
   <h2 class="titre-section" id="puces">Puces</h2>
   <% Atoms::Puce::ENCRES.each do |encre| %>
-    <p style="display: flex; align-items: center; gap: 10px"><%= render Atoms::Puce.new(encre:) %> Puce <%= encre %></p>
+    <p style="display: flex; align-items: center; gap: 0.625rem"><%= render Atoms::Puce.new(encre:) %> Puce <%= encre %></p>
   <% end %>
 
   <h2 class="titre-section" id="cadres">Cadres</h2>

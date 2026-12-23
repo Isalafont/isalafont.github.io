@@ -84,6 +84,8 @@
   :root {
     --heading-page: 2.25rem;
     --heading-section: 1.875rem;
+    --heading-tagline: 1.5rem;
+    --text-lead: 1.125rem;
     --side-margin: 1.25rem;
     --section-gap: 3rem;
   }

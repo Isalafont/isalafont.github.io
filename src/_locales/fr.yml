@@ -1,6 +1,10 @@
 fr:
   home:
     tagline: Hey, moi c’est Isabelle !
+    title: Développeuse Ruby on Rails,
+    title_highlight: l’accessibilité en plus.
+    lead: Je cadre avant de coder, je rends les interfaces accessibles dès le départ, et je garde la main sur ce que produit l’IA.
+    portrait: Portrait d’Isabelle Lafont
   project_card:
     link: Lire cette étude de cas
   navigation:

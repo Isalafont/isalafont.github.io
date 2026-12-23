@@ -1,0 +1,19 @@
+<section class="hero">
+  <div class="container">
+    <div class="hero__frame">
+      <div class="hero__intro">
+        <div class="hero__titles">
+          <p class="heading-tagline"><%= t("home.tagline") %></p>
+          <h1 class="heading-page"><%= t("home.title") %> <span class="highlight"><%= t("home.title_highlight") %></span></h1>
+        </div>
+        <div class="hero__portrait">
+          <img class="hero__photo" src="/images/portrait-hero.jpg" alt="<%= t("home.portrait") %>" width="340" height="426">
+          <img class="hero__tape" src="/images/tape.svg" alt="" width="77" height="23">
+        </div>
+      </div>
+      <p class="hero__lead text-lead"><%= t("home.lead") %></p>
+      <%= render Atoms::Corner.new(position: :top_right) %>
+      <%= render Atoms::Corner.new(position: :bottom_left) %>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,25 @@
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+}
+
+/* The cards stack when enlarged text no longer fits side by side */
+.project-grid__row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 2rem;
+}
+
+.project-grid__row--live { grid-template-columns: 2fr 1fr; }
+
+@media (width < 64rem) {
+  .project-grid__row--live { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (width < 37.5rem) {
+  .project-grid__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+  }
+}

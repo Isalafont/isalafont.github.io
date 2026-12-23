@@ -1,9 +1,7 @@
 <div class="blog container">
-  <header class="blog__header">
-    <h1 class="heading-page"><span class="highlight highlight--magenta"><%= t("blog.title") %></span></h1>
-    <p class="text-lead"><%= t("blog.lead") %></p>
+  <%= render Organisms::PageHeader.new(title: t("blog.title"), lead: t("blog.lead"), ink: :magenta) do %>
     <%= render Molecules::TopicFilter.new(page: @page) %>
-  </header>
+  <% end %>
   <div class="blog__columns">
     <div class="blog__list">
       <% articles.each do |article| %>

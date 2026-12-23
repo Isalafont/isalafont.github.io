@@ -9,3 +9,4 @@
 }
 
 .highlight--magenta { --ink: var(--magenta); }
+.highlight--cyan { --ink: var(--cyan); }

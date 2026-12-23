@@ -1,0 +1,36 @@
+<div class="project-grid">
+  <div class="project-grid__row project-grid__row--live">
+    <%= render Molecules::ProjectCard.new(
+      title: "DataPass",
+      heading: @heading,
+      subtitle: t("case_studies.datapass.subtitle"),
+      text: t("case_studies.datapass.text"),
+      tag: t("case_studies.datapass.tag"),
+      topics: t("case_studies.datapass.topics"),
+      url: published_url("/etudes-de-cas/datapass/"),
+      featured: true
+    ) %>
+    <%= render Molecules::ProjectCard.new(
+      title: "Skills RGAA",
+      heading: @heading,
+      text: t("case_studies.rgaa_skills.text"),
+      tag: t("case_studies.rgaa_skills.tag"),
+      ink: :cyan,
+      url: published_url("/etudes-de-cas/skills-rgaa/")
+    ) %>
+  </div>
+  <div class="project-grid__row">
+    <%= render Molecules::ProjectCard.new(
+      title: "KnitProof",
+      heading: @heading,
+      text: t("case_studies.knitproof.text"),
+      tag: t("case_studies.in_progress")
+    ) %>
+    <%= render Molecules::ProjectCard.new(
+      title: "LocBoard",
+      heading: @heading,
+      text: t("case_studies.locboard.text"),
+      tag: t("case_studies.in_progress")
+    ) %>
+  </div>
+</div>

@@ -1,10 +1,11 @@
 # With a URL, the project is live: link to the case study, shadow on hover and focus.
 # Without one, nothing suggests a click.
 class Molecules::ProjectCard < Bridgetown::Component
-  def initialize(title:, text:, tag:, ink: :yellow, url: nil, subtitle: nil, topics: [], featured: false)
+  def initialize(title:, text:, tag:, heading: :h3, ink: :yellow, url: nil, subtitle: nil, topics: [], featured: false)
     @title = title
     @text = text
     @tag = tag
+    @heading = heading
     @ink = ink
     @url = url
     @subtitle = subtitle

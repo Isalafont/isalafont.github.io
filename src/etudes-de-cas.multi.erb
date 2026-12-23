@@ -9,5 +9,7 @@ locale_overrides:
 ---
 
 <div class="container">
-  <h1 class="heading-page"><%= data.title %></h1>
+  <%= render Organisms::PageHeader.new(title: data.title, lead: t("case_studies.lead"), ink: :cyan) %>
+  <%= render Organisms::ProjectGrid.new(page: resource, heading: :h2) %>
 </div>
+<%= render Organisms::Contact.new(metadata: site.metadata) %>

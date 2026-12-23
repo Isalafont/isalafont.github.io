@@ -1,0 +1,11 @@
+.page-header { margin-top: var(--section-gap); }
+.page-header > * { margin: 0; }
+
+.page-header p {
+  max-width: 45rem;
+  margin-top: 1rem;
+  color: var(--ink-gray);
+}
+
+.page-header nav { margin-top: 2.5rem; }
+.page-header + .project-grid { margin-top: var(--section-gap); }

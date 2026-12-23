@@ -16,6 +16,7 @@ fr:
     contact: 'Parlons de votre projet'
   case_studies:
     title: 'Études de cas'
+    lead: 'Deux projets en production, deux en cours. Pour chacun : le point de départ, ce que j’ai fait, et ce que ça a changé.'
     in_progress: 'En cours'
     datapass:
       tag: '2022 – 2026'

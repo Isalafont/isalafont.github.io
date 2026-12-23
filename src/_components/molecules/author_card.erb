@@ -1,0 +1,7 @@
+<aside class="author-card" aria-labelledby="author">
+  <h2 class="heading-label" id="author"><%= t("author_card.title") %></h2>
+  <p class="text-card"><%= t("author_card.text") %></p>
+  <% if (url = published_url("/etudes-de-cas/datapass/")) %>
+    <a class="standalone-link ui-link" href="<%= url %>"><%= t("author_card.link") %> →</a>
+  <% end %>
+</aside>

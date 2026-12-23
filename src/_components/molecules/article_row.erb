@@ -1,11 +1,5 @@
 <article class="article-row article-row--<%= ink %>">
   <%= render Atoms::Tag.new(text: @article.data.category, ink:) %>
   <h3 class="heading-card"><a href="<%= @article.relative_url %>"><%= @article.data.title %></a></h3>
-  <p class="text-caption">
-    <% if draft? %>
-      <%= t("article_row.upcoming") %>
-    <% else %>
-      <time datetime="<%= @article.date.strftime("%F") %>"><%= l(@article.date.to_date, format: :long) %></time>
-    <% end %>
-  </p>
+  <p class="text-caption"><%= render Molecules::ArticleDate.new(article: @article) %></p>
 </article>

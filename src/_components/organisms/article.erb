@@ -1,0 +1,14 @@
+<% text = content %>
+<div class="article container">
+  <article>
+    <%= render Organisms::ArticleHeader.new(article: @article, text:) %>
+    <% if @article.data.cover %>
+      <img class="article__cover" src="<%= @article.data.cover %>" alt="" width="1068" height="400">
+    <% end %>
+    <div class="article__columns">
+      <div class="article__text"><%= text %></div>
+      <%= render Molecules::AuthorCard.new(page: @article) %>
+    </div>
+  </article>
+  <%= render Molecules::ArticlePager.new(article: @article) %>
+</div>

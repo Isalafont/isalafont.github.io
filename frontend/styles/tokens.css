@@ -35,11 +35,17 @@
   --heading-card: 1.5rem; --heading-card-lh: 1.2;
   --heading-brand: 1.375rem; --heading-brand-lh: 1.2;
   --heading-label: 1.1875rem; --heading-label-lh: 1.3;
+  --heading-article: 3.375rem; --heading-article-lh: 1.08;
+  --heading-article-section: 1.75rem; --heading-article-section-lh: 1.2;
+  --heading-related: 1.375rem; --heading-related-lh: 1.3;
   --text-lead: 1.25rem; --text-lead-lh: 1.5;
   --text-intro: 1.375rem; --text-intro-lh: 1.55;
   --text-body: 1.125rem; --text-body-lh: 1.6;
   --text-card: 1rem; --text-card-lh: 1.5;
   --text-caption: 0.9375rem; --text-caption-lh: 1.5;
+  --text-article: 1.1875rem; --text-article-lh: 1.65;
+  --text-article-opening: 1.5rem; --text-article-opening-lh: 1.45;
+  --text-article-quote: 1.375rem; --text-article-quote-lh: 1.4;
   --ui-navigation: 1.0625rem;
   --ui-link: 1.0625rem;
   --ui-button: 1rem;
@@ -75,6 +81,7 @@
 @media (width < 64rem) {
   :root {
     --heading-page: 2.875rem;
+    --heading-article: 2.875rem;
     --heading-section: 2.125rem;
     --side-margin: 2.5rem;
   }
@@ -84,6 +91,8 @@
 @media (width < 37.5rem) {
   :root {
     --heading-page: 2.25rem;
+    --heading-article: 2.25rem;
+    --heading-related: 1.25rem;
     --heading-section: 1.875rem;
     --heading-tagline: 1.5rem;
     --heading-card: 1.3125rem;

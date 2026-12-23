@@ -1,7 +1,7 @@
 <nav class="navigation" aria-label="<%= t("navigation.main") %>">
   <ul>
     <% entries.each do |entry| %>
-      <li><a class="ui-navigation" href="<%= entry.relative_url %>"<%= ' aria-current="page"'.html_safe if entry == @page %>><%= entry.data.title %></a></li>
+      <li><a class="ui-navigation" href="<%= entry.relative_url %>"<% if current(entry) %> aria-current="<%= current(entry) %>"<% end %>><%= entry.data.title %></a></li>
     <% end %>
   </ul>
 </nav>

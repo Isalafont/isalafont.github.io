@@ -1,4 +1,5 @@
 class Organisms::LatestArticles < Bridgetown::Component
+  include PublishedArticles
   include PublishedUrl
 
   COUNT = 3
@@ -8,9 +9,7 @@ class Organisms::LatestArticles < Bridgetown::Component
   end
 
   def articles
-    @articles ||= site.collections.posts.resources
-      .select { |article| article.data.locale == site.locale }
-      .first(COUNT)
+    @articles ||= published_articles.first(COUNT)
   end
 
   def render?

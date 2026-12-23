@@ -25,6 +25,13 @@
   color: var(--midnight-blue);
 }
 
+/* For midnight blue backgrounds */
+.button--inverse {
+  background: var(--yellow);
+  box-shadow: var(--shadow-button-magenta);
+  color: var(--midnight-blue);
+}
+
 .button--secondary {
   border: var(--border-frame);
   background: transparent;
@@ -35,17 +42,15 @@
 .button--secondary.button--large { padding: 0.875rem 1.5rem; }
 
 /* On hover, the button sinks 3px towards its shadow */
-.button--primary:hover,
-.button--accent:hover {
+.button:is(.button--primary, .button--accent, .button--inverse):hover {
   transform: translate(0.1875rem, 0.1875rem);
 }
 
-.button--primary:hover { box-shadow: var(--shadow-button-magenta-hover); }
+.button:is(.button--primary, .button--inverse):hover { box-shadow: var(--shadow-button-magenta-hover); }
 .button--accent:hover { box-shadow: var(--shadow-button-cyan-hover); }
 
 /* Keeps the freed 3px under the pointer, otherwise hover flickers at the edge */
-.button--primary:hover::before,
-.button--accent:hover::before {
+.button:is(.button--primary, .button--accent, .button--inverse):hover::before {
   content: "";
   position: absolute;
   inset: -0.1875rem 0 0 -0.1875rem;

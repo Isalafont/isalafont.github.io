@@ -1,0 +1,41 @@
+.contact {
+  margin-top: var(--section-gap);
+  scroll-margin-top: 2rem;
+}
+
+.contact__block {
+  --offset: 0.75rem;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 3rem;
+  padding: 3.5rem 4rem;
+  background: var(--midnight-blue);
+  box-shadow: var(--offset) var(--offset) 0 transparent;
+  color: var(--text-on-midnight);
+  transition: box-shadow 0.2s;
+}
+
+.contact__block:is(:hover, :has(:focus-visible)) { box-shadow: var(--offset) var(--offset) 0 var(--cyan); }
+
+@media (hover: none) {
+  .contact__block[data-reveal="shown"] { box-shadow: var(--offset) var(--offset) 0 var(--cyan); }
+}
+
+/* The usual midnight blue outline would not show on this background */
+.contact__block :focus-visible { outline-color: var(--paper-white); }
+
+/* The button moves below the text when there is not enough room beside it */
+.contact__text { flex: 1 1 15rem; }
+.contact__text h2 { margin: 0; color: var(--paper-white); }
+.contact__text p { margin: 0.75rem 0 0; }
+
+@media (width < 64rem) {
+  .contact__block { padding-inline: 2.5rem; }
+}
+
+@media (width < 37.5rem) {
+  .contact__block { padding: 2.4375rem 1.5rem; }
+  .contact__text { flex-basis: 100%; }
+}

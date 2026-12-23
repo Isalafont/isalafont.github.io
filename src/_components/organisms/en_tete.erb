@@ -5,7 +5,12 @@
       <img src="/images/logo-il.svg" alt="" width="56" height="56">
       <%= site.metadata.title %>
     </a>
-    <%= render Molecules::Navigation.new(page: @page) %>
-    <%= render Molecules::SelecteurLangue.new(page: @page) %>
+    <%# Sur tablette seulement : la langue précède le bouton, à l’écran comme au clavier %>
+    <div class="en-tete__langue"><%= render Molecules::SelecteurLangue.new(page: @page) %></div>
+    <button class="en-tete__bouton bouton bouton--secondaire bouton--standard ui-bouton" type="button" aria-expanded="false" aria-controls="menu" data-autre-texte="<%= t("navigation.fermer") %>"><%= t("navigation.menu") %></button>
+    <div class="en-tete__menu" id="menu">
+      <%= render Molecules::Navigation.new(page: @page) %>
+      <%= render Molecules::SelecteurLangue.new(page: @page) %>
+    </div>
   </div>
 </header>

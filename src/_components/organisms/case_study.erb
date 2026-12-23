@@ -1,0 +1,37 @@
+<article class="case-study container">
+  <%= render Organisms::FramedHeader.new(
+    back_text: t("case_study.back"),
+    back_url: published_url("/etudes-de-cas/"),
+    tag: t("case_study.tag", period: @study.period)
+  ) do %>
+    <h1 class="heading-page"><span class="highlight highlight--<%= @ink %>"><%= @study.title %></span></h1>
+    <p class="text-lead"><%= @study.description %></p>
+  <% end %>
+  <%= render Molecules::FactSheet.new(facts: @study.facts) %>
+  <% if (cover = @study.cover) %>
+    <%= render Atoms::Cover.new(src: cover.src, alt: cover.alt, width: cover.width, height: cover.height, ink: :yellow) %>
+  <% end %>
+  <div class="case-study__part">
+    <% @study.context.each do |section| %>
+      <%= render Molecules::TitledText.new(title: section.title, text: section.text) %>
+    <% end %>
+  </div>
+  <section class="case-study__part">
+    <h2 class="case-study__title heading-section"><%= @study.situations_title %></h2>
+    <% @study.situations.each do |situation| %>
+      <%= render Molecules::Situation.new(situation:, ink: @ink) %>
+    <% end %>
+  </section>
+  <div class="case-study__part">
+    <%= render Molecules::TitledText.new(title: t("case_study.takeaway"), text: @study.takeaway) %>
+  </div>
+  <div class="case-study__next">
+    <% if (url = published_url(@study.next_study.url)) %>
+      <a class="standalone-link ui-button-large" href="<%= url %>"><%= t("case_study.next") %> : <%= @study.next_study.title %> →</a>
+    <% end %>
+    <div class="case-study__pitch">
+      <p class="text-body"><%= @study.pitch %></p>
+      <%= render Atoms::Button.new(text: t("case_study.contact"), url: "#{published_url("/")}#contact", size: :large) %>
+    </div>
+  </div>
+</article>

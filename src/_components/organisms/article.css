@@ -2,23 +2,8 @@
   --ui-link: 1rem;
 }
 
-.article-header,
-.article__cover,
 .article__columns,
 .article-pager { margin-top: var(--section-gap); }
-
-.article__cover {
-  --offset: 0.75rem;
-
-  display: block;
-  width: calc(100% - var(--offset));
-  height: auto;
-  margin-bottom: calc(var(--section-gap) + var(--offset));
-  border: var(--border-frame);
-  aspect-ratio: 8 / 3;
-  box-shadow: var(--offset) var(--offset) 0 var(--magenta);
-  object-fit: cover;
-}
 
 .article__columns {
   display: flex;
@@ -26,6 +11,8 @@
   align-items: flex-start;
   gap: 2rem 4rem;
 }
+
+.article .cover { aspect-ratio: 8 / 3; }
 
 /* The card moves below the text when there is not enough room beside it */
 .article__text {

@@ -1,9 +1,56 @@
 ---
-layout: default
+layout: case_study
 title: DataPass
-published: false
+description: "DataPass est le service de la DINUM qui gère les demandes d’habilitation pour accéder aux données protégées et aux services de l’État."
+meta_description: "DataPass est le service de la DINUM qui gère les demandes d’habilitation pour accéder aux données protégées et aux services de l’État."
+period: 2022 – 2026
+ink: magenta
+cover:
+  src: /images/datapass.jpg
+  width: 1265
+  height: 633
+  alt: "Page d’accueil de DataPass, titrée « Demander et accorder l’accès aux données publiques protégées »."
+facts:
+  - label: Le produit
+    value: "DataPass, service de la DINUM"
+  - label: Mon rôle
+    value: "Développeuse Rails, puis référente accessibilité"
+  - label: Durée
+    value: "2022 – 2026"
+  - label: Technique
+    value: "Rails, Hotwire, PostgreSQL"
+context:
+  - title: Le point de départ
+    text: "En 2022, j’arrive dans l’équipe comme développeuse junior. Le lead développeur doit se consacrer au projet qui deviendra ProConnect, et il faut quelqu’un pour faire vivre DataPass au quotidien. Ce sera moi. Un service public en production, avec de vrais utilisateurs : on apprend vite."
+  - title: De junior à senior
+    text: "Quatre ans plus tard, je suis développeuse senior dans la même équipe. Entre les deux, le produit et moi avons grandi ensemble. J’ai d’abord pris en charge la maintenance du site, puis une part du travail produit, jusqu’à la rédaction des tickets. Et sur la fin, on m’a confié l’accessibilité de tous les produits du Pôle Data, comme référente."
+  - title: La refonte
+    text: "En chemin, DataPass a changé de fond en comble. D’un back Rails avec un front React, l’équipe est passée à une application tout en Rails et Hotwire. Pendant la bascule, j’ai tenu les deux bouts : garder l’ancienne version en service, et construire des fonctionnalités sur la nouvelle."
+situations_title: "Cinq situations, et ce que j’en ai fait"
+situations:
+  - quote: "« Notre site doit être accessible, mais par où commencer ? »"
+    text: "DataPass partait de loin : pas de liens d’évitement, pas de titres de page, aucune déclaration d’accessibilité. J’ai pris le sujet en main. J’ai corrigé les bases dans le site, rédigé seule la déclaration, le schéma pluriannuel et le plan d’action, et dressé un état des lieux pour savoir quoi traiter ensuite."
+    outcome_label: Résultat
+    outcome: "DataPass a un cap jusqu’en 2028, et [son plan d’action est public](https://datapass.api.gouv.fr/plan_action_accessibilite)."
+  - quote: "« Chaque nouveau service doit passer par un développeur. »"
+    text: "Pour ouvrir une demande d’habilitation à un nouveau service, l’équipe produit dépendait toujours d’un développeur. L’idée de la rendre autonome est venue du côté produit. J’en ai fait un projet : j’ai cerné les besoins, découpé le travail en étapes et posé les premières briques dans DataPass."
+    outcome_label: Ce que ça change
+    outcome: "Une idée devenue un chantier concret, prêt à être poursuivi."
+  - quote: "« Il faut que le service tienne, tous les jours. »"
+    text: "Un service public ne s’arrête pas. J’ai gardé DataPass en état de marche : corriger les bugs, fiabiliser les nouveautés après leur sortie, prévenir les utilisateurs quand un service est indisponible. Sur la fin, c’était la plus grande part de mon temps."
+    outcome_label: Ce que ça change
+    outcome: "Des utilisateurs qui peuvent compter sur le service."
+  - quote: "« Un problème de sécurité, ça n’attend pas. »"
+    text: "Certains comptes posaient un problème de sécurité, et rien ne permettait de les bloquer. Je n’ai pas attendu qu’on me le demande : j’ai conçu la solution de mon côté, je l’ai défendue et je l’ai livrée."
+    outcome_label: Ce que ça change
+    outcome: "L’équipe peut bannir un compte dès qu’il le faut."
+  - quote: "« L’IA, d’accord, mais comment s’en servir sérieusement ? »"
+    text: "J’ai été parmi les premières de l’équipe à développer avec des agents IA. J’ai posé une méthode : planifier avant de coder, faire relire le code automatiquement, vérifier la sécurité. Et j’ai créé des outils sur mesure, dont un qui repère les erreurs d’accessibilité au moment où le code s’écrit."
+    outcome_label: Résultat
+    outcome: "Une méthode et des outils que j’ai transmis à l’équipe."
+takeaway: "Je suis arrivée junior, je suis repartie senior et référente accessibilité. En quatre ans, j’ai appris à mener une fonctionnalité de l’idée à la mise en production, aux côtés du designer et du responsable produit. Ma règle, c’est de cadrer avant de coder. J’étudie les cas d’usage, j’anticipe les effets sur le reste du produit, et j’intègre l’accessibilité et la sécurité dès la conception, pour livrer des fonctionnalités robustes, qui servent réellement les utilisateurs. C’est cette exigence que j’apporte aux équipes que je rejoins."
+next_study:
+  title: Skills RGAA
+  url: /etudes-de-cas/skills-rgaa/
+pitch: "Vous avez une application Rails à faire grandir ?"
 ---
-
-<div class="container">
-  <h1 class="heading-page"><%= data.title %></h1>
-</div>

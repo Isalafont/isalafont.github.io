@@ -1,0 +1,9 @@
+<header class="framed-header">
+  <% if @back_url %>
+    <a class="framed-header__back standalone-link ui-link" href="<%= @back_url %>">← <%= @back_text %></a>
+  <% end %>
+  <%= render Atoms::Tag.new(text: @tag, ink: @ink) %>
+  <%= content %>
+  <%= render Atoms::Corner.new(position: :top_right) %>
+  <%= render Atoms::Corner.new(position: :bottom_left) %>
+</header>

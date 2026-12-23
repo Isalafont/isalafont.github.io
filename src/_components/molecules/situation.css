@@ -1,0 +1,46 @@
+.situation {
+  display: grid;
+  gap: 0.875rem;
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: 2rem;
+  border-top: var(--border-frame);
+}
+
+.situation :is(h3, p) {
+  min-width: 0;
+  margin: 0;
+}
+
+.situation__quote {
+  display: flex;
+  gap: 0.875rem;
+}
+
+.situation__quote h3 { font: 500 1.625rem / 1.3 var(--font-heading); }
+.situation__quote .bullet { margin-top: 0.5rem; }
+
+.situation__text {
+  max-width: 51.25rem;
+  color: var(--ink-gray);
+}
+
+.situation__outcome {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  max-width: 51.25rem;
+}
+
+.situation__outcome .tag { flex-shrink: 0; }
+.situation__outcome p { font: 600 1.125rem / 1.5 var(--font-body); }
+
+@media (width < 37.5rem) {
+  .situation__quote { gap: 0.625rem; }
+  .situation__quote h3 { font-size: 1.375rem; }
+  .situation__quote .bullet { margin-top: 0.3125rem; }
+
+  .situation__outcome {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}

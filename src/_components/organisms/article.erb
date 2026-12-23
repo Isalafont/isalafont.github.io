@@ -2,7 +2,7 @@
   <article>
     <%= render Organisms::ArticleHeader.new(article: @article) %>
     <% if @article.data.cover %>
-      <img class="article__cover" src="<%= @article.data.cover %>" alt="" width="1068" height="400">
+      <%= render Atoms::Cover.new(src: @article.data.cover, width: 1068, height: 400) %>
     <% end %>
     <div class="article__columns">
       <div class="article__text"><%= content %></div>

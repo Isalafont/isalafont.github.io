@@ -1,0 +1,25 @@
+.fact-sheet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, min(100%, 14.3125rem));
+  gap: 1rem 2rem;
+  margin-bottom: 0;
+  padding: 1.75rem 2rem;
+  border: var(--border-frame);
+  box-shadow: var(--shadow-frame-cyan);
+  font: 400 1rem / 1.2 var(--font-body);
+}
+
+.fact-sheet dt { color: var(--ink-gray); }
+
+.fact-sheet dd {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+}
+
+@media (width < 37.5rem) {
+  .fact-sheet {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 1.25rem;
+  }
+}

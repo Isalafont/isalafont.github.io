@@ -1,0 +1,22 @@
+# Fichiers construits
+/output/
+/.bridgetown-cache/
+.bridgetown-metadata
+.routes.json
+
+# Dépendances
+/node_modules/
+/.bundle/
+
+# Fichiers temporaires
+/tmp/*
+!/tmp/pids/
+/tmp/pids/*
+!/tmp/pids/.keep
+
+# Fichiers locaux
+.DS_Store
+.env
+
+# Documents de travail
+/docs/passage-au-code/

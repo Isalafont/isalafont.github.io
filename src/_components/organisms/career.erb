@@ -1,0 +1,39 @@
+<div class="career container">
+  <%= render Organisms::PageHeader.new(title: @career.title, lead: @career.description, ink: :cyan) %>
+  <% if resume? %>
+    <div class="career__resume">
+      <%= render Atoms::Button.new(text: t("career.resume"), url: @resume) %>
+    </div>
+  <% end %>
+  <div class="career__main">
+    <section>
+      <h2 class="career__title"><%= @career.experience_title %></h2>
+      <ul class="career__experience">
+        <% @career.experience.each do |experience| %>
+          <li><%= render Molecules::Experience.new(experience:) %></li>
+        <% end %>
+      </ul>
+    </section>
+    <section class="career__background">
+      <h2><%= @career.background.title %></h2>
+      <% @career.background.paragraphs.each do |paragraph| %>
+        <p><%= paragraph %></p>
+      <% end %>
+    </section>
+  </div>
+  <div class="career__boxes">
+    <%= render Molecules::InfoBox.new(title: @career.skills_title) do %>
+      <ul class="career__skills">
+        <% @career.skills.each_with_index do |skill, index| %>
+          <li><%= render Atoms::Tag.new(text: skill, ink: index.even? ? :yellow : :cyan) %></li>
+        <% end %>
+      </ul>
+    <% end %>
+    <% [@career.languages, @career.hobbies].each do |box| %>
+      <%= render Molecules::InfoBox.new(title: box.title) do %>
+        <%= markdownify box.paragraphs.join("\n\n") %>
+      <% end %>
+    <% end %>
+  </div>
+  <p class="career__invitation text-body"><%= @career.invitation %> <a href="<%= contact_url %>"><%= @career.invitation_link %></a>.</p>
+</div>

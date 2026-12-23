@@ -11,3 +11,6 @@ links:
 
 # Address of the newsletter service, which receives the email. Without it, the form only shows in development.
 newsletter:
+
+# Address of the resume, a PDF file in src/. Without it, the button only shows in development.
+resume:

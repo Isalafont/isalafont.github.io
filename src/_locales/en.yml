@@ -74,6 +74,8 @@ en:
     title: '[À propos]'
     text: '[Je suis Isabelle Lafont, développeuse Ruby on Rails. J’aide les équipes à faire entrer l’accessibilité dans leur façon de travailler.]'
     link: '[Lire l’étude de cas DataPass]'
+  career:
+    resume: '[Télécharger le CV en PDF]'
   contact:
     title: '[Parlons de votre projet.]'
     text: '[Je suis disponible pour de nouvelles missions, à distance. Racontez-moi votre projet, et voyons ensemble par où commencer.]'

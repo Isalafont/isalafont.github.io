@@ -4,7 +4,10 @@ title: Isabelle Lafont
 links:
   linkedin: https://www.linkedin.com/in/isabelle-lafont/
   github: https://github.com/Isalafont
-  rss:
+  rss: /feed.xml
   email:
   accessibility:
   legal_notice:
+
+# Address of the newsletter service, which receives the email. Without it, the form only shows in development.
+newsletter:

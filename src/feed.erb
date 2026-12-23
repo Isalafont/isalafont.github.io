@@ -1,0 +1,26 @@
+---
+permalink: /feed.xml
+---
+<?xml version="1.0" encoding="utf-8"?>
+<% articles = collections.posts.resources.select { |article| article.data.locale == site.locale } %>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="<%= site.locale %>">
+  <title><%= t("blog.title") %> · <%= site.metadata.title %></title>
+  <subtitle><%= t("blog.lead") %></subtitle>
+  <id><%= resource.absolute_url %></id>
+  <link rel="self" href="<%= resource.absolute_url %>"/>
+  <link href="<%= absolute_url("/blog/") %>"/>
+  <updated><%= (articles.first&.date || site.time).xmlschema %></updated>
+  <author>
+    <name><%= site.metadata.title %></name>
+  </author>
+  <% articles.each do |article| %>
+    <entry>
+      <title><%= article.data.title %></title>
+      <id><%= article.absolute_url %></id>
+      <link href="<%= article.absolute_url %>"/>
+      <updated><%= article.date.xmlschema %></updated>
+      <category term="<%= article.data.category %>"/>
+      <summary><%= article.data.description %></summary>
+    </entry>
+  <% end %>
+</feed>

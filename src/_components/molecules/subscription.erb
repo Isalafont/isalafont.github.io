@@ -1,0 +1,11 @@
+<section class="subscription" aria-labelledby="subscription">
+  <h2 class="heading-related" id="subscription"><%= t("subscription.title") %></h2>
+  <% if form? %>
+    <form class="subscription__form" action="<%= @newsletter %>" method="post">
+      <label class="text-card" for="subscription-email"><%= t("subscription.email") %></label>
+      <input class="text-card" id="subscription-email" type="email" name="email" autocomplete="email" required>
+      <%= render Atoms::Button.new(text: t("subscription.submit"), variant: :accent, type: :submit) %>
+    </form>
+  <% end %>
+  <a class="standalone-link text-caption" href="<%= @feed %>"><%= t(form? ? "subscription.feed_too" : "subscription.feed") %></a>
+</section>

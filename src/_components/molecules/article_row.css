@@ -11,7 +11,7 @@
 .article-row > * { margin: 0; }
 
 /* The title moves below the tag when it would get too narrow beside it */
-.article-row h3 { flex: 1 1 15rem; }
+.article-row :is(h2, h3) { flex: 1 1 15rem; }
 
 .article-row p { color: var(--ink-gray); }
 
@@ -21,6 +21,9 @@
   text-underline-offset: 0.3125rem;
   transition: text-decoration-color 0.2s;
 }
+
+.article-row--detailed { align-items: baseline; }
+.article-row__summary { flex-basis: 100%; }
 
 /* The whole row is clickable */
 .article-row a::after {
@@ -38,5 +41,9 @@
     align-items: flex-start;
   }
 
-  .article-row h3 { flex-basis: auto; }
+  .article-row :is(h2, h3),
+  .article-row__summary { flex-basis: auto; }
+
+  .article-row--detailed { gap: 1.25rem; }
+  .article-row--detailed .article-row__summary { margin-top: -0.75rem; }
 }

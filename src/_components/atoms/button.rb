@@ -3,11 +3,12 @@ class Atoms::Button < Bridgetown::Component
   VARIANTS = %i[primary accent secondary inverse].freeze
   SIZES = { standard: "ui-button", large: "ui-button-large" }.freeze
 
-  def initialize(text:, url: nil, variant: :primary, size: :standard)
+  def initialize(text:, url: nil, variant: :primary, size: :standard, type: :button)
     raise ArgumentError, "unknown button variant: #{variant}" unless VARIANTS.include?(variant)
 
     @text = text
     @url = url
+    @type = type
     @classes = "button button--#{variant} button--#{size} #{SIZES.fetch(size)}"
   end
 end

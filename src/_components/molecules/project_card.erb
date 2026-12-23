@@ -1,4 +1,4 @@
-<article class="<%= classes %>">
+<article class="<%= classes %>"<%= " data-reveal" if @url %>>
   <%= render Atoms::Tag.new(text: @tag, ink: @ink) %>
   <h3 class="<%= @featured ? "heading-tagline" : "heading-project" %>"><%= @title %></h3>
   <% if @subtitle %>

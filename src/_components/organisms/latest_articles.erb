@@ -1,0 +1,11 @@
+<section class="latest-articles container">
+  <h2 class="heading-section"><%= t("latest_articles.title") %></h2>
+  <div class="latest-articles__list">
+    <% articles.each do |article| %>
+      <%= render Molecules::ArticleRow.new(article:) %>
+    <% end %>
+  </div>
+  <% if (url = published_url("/blog/")) %>
+    <a class="standalone-link ui-link" href="<%= url %>"><%= t("latest_articles.link") %> →</a>
+  <% end %>
+</section>

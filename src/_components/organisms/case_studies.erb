@@ -7,7 +7,7 @@
       text: t("case_studies.datapass.text"),
       tag: t("case_studies.datapass.tag"),
       topics: t("case_studies.datapass.topics"),
-      url: url_for("datapass"),
+      url: published_url("/etudes-de-cas/datapass/"),
       featured: true
     ) %>
     <%= render Molecules::ProjectCard.new(
@@ -15,7 +15,7 @@
       text: t("case_studies.rgaa_skills.text"),
       tag: t("case_studies.rgaa_skills.tag"),
       ink: :cyan,
-      url: url_for("rgaa_skills")
+      url: published_url("/etudes-de-cas/skills-rgaa/")
     ) %>
   </div>
   <div class="case-studies__row">

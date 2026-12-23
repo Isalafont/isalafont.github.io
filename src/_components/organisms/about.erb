@@ -1,0 +1,11 @@
+<section class="about container" data-reveal>
+  <img class="about__portrait" src="/images/portrait.jpg" alt="<%= t("home.portrait") %>" width="408" height="510">
+  <div class="about__text">
+    <h2 class="heading-section"><%= t("about.title") %></h2>
+    <p class="heading-tagline"><%= t("about.tagline") %></p>
+    <p class="about__story text-body"><%= t("about.text") %></p>
+    <% if (url = published_url("/parcours/")) %>
+      <a class="standalone-link ui-link" href="<%= url %>"><%= t("about.link") %> →</a>
+    <% end %>
+  </div>
+</section>

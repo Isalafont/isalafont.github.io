@@ -7,6 +7,12 @@ Bridgetown.configure do
   default_locale :fr
   prefix_default_locale false
 
+  collections do
+    posts do
+      permalink "/blog/:slug/"
+    end
+  end
+
   # Shows pages marked "published: false" in development
   unpublished Bridgetown.env.development?
 end

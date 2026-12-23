@@ -1,0 +1,11 @@
+.latest-articles {
+  margin-top: var(--section-gap);
+  padding-top: var(--section-padding-top);
+}
+
+.latest-articles h2 { margin: 0; }
+
+.latest-articles__list {
+  margin-block: 1.25rem;
+  border-top: var(--border-frame);
+}

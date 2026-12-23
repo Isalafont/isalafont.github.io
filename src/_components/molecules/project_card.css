@@ -39,5 +39,5 @@
 .project-card--live:is(:hover, :has(:focus-visible)) { box-shadow: var(--shadow); }
 
 @media (hover: none) {
-  .project-card--in-view { box-shadow: var(--shadow); }
+  .project-card[data-reveal="shown"] { box-shadow: var(--shadow); }
 }

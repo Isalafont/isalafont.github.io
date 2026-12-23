@@ -1,4 +1,8 @@
 fr:
+  date:
+    formats:
+      long: "%-d %B %Y"
+    month_names: [~, janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
   home:
     tagline: Hey, moi c’est Isabelle !
     title: Développeuse Ruby on Rails,
@@ -30,6 +34,16 @@ fr:
       text: 'Tout part d’un tableau Excel de gestion locative devenu trop lourd. LocBoard lira les documents des agences, tiendra les comptes à jour et préparera le récapitulatif pour les impôts.'
   project_card:
     link: Lire cette étude de cas
+  about:
+    title: 'Qui je suis'
+    tagline: 'Développeuse depuis 2020, après quinze ans derrière la caméra.'
+    text: 'Avant d’écrire du code, j’ai passé quinze ans dans l’image et le spectacle. Assistante caméra, cadreuse, puis responsable du planning et de la logistique, avec une vingtaine de techniciens à coordonner. On y apprend à préparer avant de tourner, et à trouver une solution quand rien ne se passe comme prévu.'
+    link: 'Voir mon parcours complet'
+  latest_articles:
+    title: 'Derniers articles'
+    link: 'Tous les articles'
+  article_row:
+    upcoming: 'À paraître'
   navigation:
     skip: Aller au contenu
     main: Navigation principale

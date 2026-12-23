@@ -1,0 +1,33 @@
+<section class="case-studies container">
+  <h2 class="heading-section"><%= t("case_studies.title") %></h2>
+  <div class="case-studies__row case-studies__row--live">
+    <%= render Molecules::ProjectCard.new(
+      title: "DataPass",
+      subtitle: t("case_studies.datapass.subtitle"),
+      text: t("case_studies.datapass.text"),
+      tag: t("case_studies.datapass.tag"),
+      topics: t("case_studies.datapass.topics"),
+      url: url_for("datapass"),
+      featured: true
+    ) %>
+    <%= render Molecules::ProjectCard.new(
+      title: "Skills RGAA",
+      text: t("case_studies.rgaa_skills.text"),
+      tag: t("case_studies.rgaa_skills.tag"),
+      ink: :cyan,
+      url: url_for("rgaa_skills")
+    ) %>
+  </div>
+  <div class="case-studies__row">
+    <%= render Molecules::ProjectCard.new(
+      title: "KnitProof",
+      text: t("case_studies.knitproof.text"),
+      tag: t("case_studies.in_progress")
+    ) %>
+    <%= render Molecules::ProjectCard.new(
+      title: "LocBoard",
+      text: t("case_studies.locboard.text"),
+      tag: t("case_studies.in_progress")
+    ) %>
+  </div>
+</section>

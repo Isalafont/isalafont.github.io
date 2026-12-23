@@ -11,6 +11,24 @@ en:
     text_html: '[<strong class="underline underline--magenta">Une application Rails à faire grandir</strong>, <strong class="underline underline--yellow">un site à rendre accessible</strong>, <strong class="underline underline--cyan">une équipe qui se met à l’IA</strong> : j’ai fait les trois pendant <strong>plus de quatre ans sur DataPass</strong>, un service public de la DINUM.]'
     references: '[Références]'
     contact: '[Parlons de votre projet]'
+  case_studies:
+    title: '[Études de cas]'
+    in_progress: '[En cours]'
+    datapass:
+      tag: '2022 – 2026'
+      subtitle: '[En mission pour DataPass, service de la DINUM]'
+      text: '[Plus de quatre ans sur un service public, de développeuse junior à senior, avec la refonte complète en Rails et Hotwire. Et des contributions à API Entreprise et API Particulier.]'
+      topics:
+        - '[Rails]'
+        - '[Référente accessibilité]'
+        - '[Service public]'
+    rgaa_skills:
+      tag: '[Outils IA]'
+      text: '[Vérifier l’accessibilité d’un site, ce sont 106 critères à passer en revue. J’ai construit mon propre skill pour accompagner ce travail, et refondu celui d’Etalab, pensé pour les équipes du service public : DSFR, React et Ruby on Rails. Prochaine étape : le RGAA 5, sorti en décembre 2026, et un skill qui serve tous les projets, au-delà du DSFR.]'
+    knitproof:
+      text: '[Dans un patron de tricot, une erreur de calcul se découvre souvent trop tard, les aiguilles en main. KnitProof vérifie les calculs et montre le rang où ça ne tombe pas juste.]'
+    locboard:
+      text: '[Tout part d’un tableau Excel de gestion locative devenu trop lourd. LocBoard lira les documents des agences, tiendra les comptes à jour et préparera le récapitulatif pour les impôts.]'
   project_card:
     link: "[Lire cette étude de cas]"
   navigation:

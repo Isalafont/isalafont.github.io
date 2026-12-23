@@ -39,6 +39,20 @@ en:
   latest_articles:
     title: '[Derniers articles]'
     link: '[Tous les articles]'
+  blog:
+    title: '[Blog]'
+    lead: '[J’écris sur ce que j’apprends en chemin : Rails, l’accessibilité et le travail avec l’IA. Pour les développeurs, et pour celles et ceux qui travaillent avec eux.]'
+  topic_filter:
+    label: '[Filtrer les articles par sujet]'
+    all: '[Tous]'
+  subscription:
+    title: '[Recevoir les articles]'
+    email: '[Ton adresse email]'
+    submit: '[S’abonner]'
+    feed: '[Suivre le flux RSS]'
+    feed_too: '[Ou suivre le flux RSS]'
+  article_row:
+    reading_time: '[%{count} min]'
   article_date:
     upcoming: '[À paraître]'
   article:

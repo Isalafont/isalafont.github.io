@@ -1,5 +1,11 @@
-<article class="article-row article-row--<%= ink %>">
+<article class="article-row article-row--<%= ink %><%= " article-row--detailed" if @detailed %>">
   <%= render Atoms::Tag.new(text: @article.data.category, ink:) %>
-  <h3 class="heading-card"><a href="<%= @article.relative_url %>"><%= @article.data.title %></a></h3>
-  <p class="text-caption"><%= render Molecules::ArticleDate.new(article: @article) %></p>
+  <% if @detailed %>
+    <h2 class="heading-related"><a href="<%= @article.relative_url %>"><%= @article.data.title %></a></h2>
+    <p class="text-caption"><%= render Molecules::ArticleDate.new(article: @article) %> · <%= t("article_row.reading_time", count: reading_time) %></p>
+    <p class="article-row__summary text-card"><%= @article.data.description %></p>
+  <% else %>
+    <h3 class="heading-card"><a href="<%= @article.relative_url %>"><%= @article.data.title %></a></h3>
+    <p class="text-caption"><%= render Molecules::ArticleDate.new(article: @article) %></p>
+  <% end %>
 </article>

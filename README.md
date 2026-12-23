@@ -41,10 +41,13 @@ title: Titre de l’article
 highlight: article # mots du titre à surligner, facultatif
 category: Accessibilité
 description: Résumé affiché sous le titre.
+meta_description: Résumé pour les moteurs de recherche, 155 caractères au plus.
 cover: /images/article.svg # image décorative, facultative
 date: 2026-01-31
 ---
 ```
+
+Un article apparaît dans les filtres du blog d’après sa catégorie : « Accessibilité & IA » entre dans les deux. Un filtre s’affiche dès que son sujet a un article.
 
 Un brouillon se range dans `src/_posts/drafts/`, avec `published: false`, et ses images dans `src/images/drafts/`. Ces dossiers restent hors de git et du site publié.
 

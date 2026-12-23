@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="<%= site.locale %>">
   <head>
-    <%= render "head", metadata: site.metadata, title: data.title %>
+    <%= render "head", metadata: site.metadata, title: data.title, description: data.meta_description %>
   </head>
   <body>
     <%= render Organisms::Header.new(page: resource) %>

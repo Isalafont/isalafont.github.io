@@ -1,0 +1,8 @@
+<nav aria-label="<%= t("topic_filter.label") %>">
+  <ul class="topic-filter">
+    <% entries.each do |entry| %>
+      <% current = entry == @page %>
+      <li><a class="button button--<%= current ? "primary" : "secondary" %> button--standard ui-button" href="<%= entry.relative_url %>"<% if current %> aria-current="page"<% end %>><%= entry.data.topic || t("topic_filter.all") %></a></li>
+    <% end %>
+  </ul>
+</nav>

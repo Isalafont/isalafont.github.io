@@ -3,6 +3,7 @@ title: Rendre un site accessible quand on part de zéro
 highlight: zéro
 category: Accessibilité
 description: Le constat de départ, les trois corrections mises en place tout de suite, la déclaration, le schéma pluriannuel et ce que je ferais si je repartais de zéro.
+meta_description: "Retour d’expérience RGAA sur DataPass : par où commencer l’accessibilité web d’un site existant, entre corrections rapides et obligations légales."
 cover: /images/accessibilite.svg
 date: 2026-12-23
 ---

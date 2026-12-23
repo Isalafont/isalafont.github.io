@@ -1,0 +1,7 @@
+<nav class="navigation" aria-label="<%= t("navigation.principale") %>">
+  <ul>
+    <% entrees.each do |entree| %>
+      <li><a class="ui-navigation" href="<%= entree.relative_url %>"<%= ' aria-current="page"'.html_safe if entree == @page %>><%= entree.data.title %></a></li>
+    <% end %>
+  </ul>
+</nav>

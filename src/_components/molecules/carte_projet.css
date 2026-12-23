@@ -11,18 +11,6 @@
 .carte-projet > * { margin: 0; }
 .carte-projet > p { color: var(--gris-encre); }
 
-/* La zone cliquable de 44 px déborde autour du texte, sans agrandir ni la carte ni le contour de focus. */
-.carte-projet > .lien-seul {
-  position: relative;
-  min-height: 0;
-}
-
-.carte-projet > .lien-seul::after {
-  position: absolute;
-  inset: -12px 0;
-  content: "";
-}
-
 .carte-projet--en-production {
   box-shadow: 8px 8px 0 transparent;
   transition: box-shadow 0.2s;

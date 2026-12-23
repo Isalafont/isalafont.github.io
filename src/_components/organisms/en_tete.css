@@ -1,0 +1,19 @@
+.en-tete__evitement { margin-block: 10px; }
+
+.en-tete__barre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+  padding-block: 24px;
+  border-bottom: var(--trait-cadre);
+}
+
+.en-tete__marque {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-right: auto;
+  color: var(--bleu-nuit);
+  text-decoration: none;
+}

@@ -5,8 +5,14 @@ a {
 
 /* Lien placé seul, hors d’une phrase : « Voir mon parcours complet → » */
 .lien-seul {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--cible-tactile);
+  display: inline-block;
+  position: relative;
   color: var(--bleu-nuit);
+}
+
+/* Porte la zone cliquable à 44 px sans agrandir ni le texte ni le contour de focus */
+.lien-seul::after {
+  position: absolute;
+  inset: -12px 0;
+  content: "";
 }

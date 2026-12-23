@@ -1,0 +1,27 @@
+.selecteur-langue {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 4px 0 4px 24px;
+  border-left: 1px solid var(--bleu-nuit);
+  list-style: none;
+}
+
+.selecteur-langue li + li::before {
+  margin-inline: 8px;
+  content: "·" / "";
+}
+
+.selecteur-langue strong { font-weight: 700; }
+
+.selecteur-langue a {
+  position: relative;
+  color: var(--bleu-nuit);
+}
+
+/* Porte la zone cliquable à 44 px sans agrandir le texte */
+.selecteur-langue a::after {
+  position: absolute;
+  inset: -12px -11px;
+  content: "";
+}

@@ -1,0 +1,11 @@
+<header class="en-tete contenu">
+  <a class="en-tete__evitement lien-seul texte-mention" href="#contenu"><%= t("navigation.evitement") %></a>
+  <div class="en-tete__barre">
+    <a class="en-tete__marque titre-marque" href="<%= accueil %>">
+      <img src="/images/logo-il.svg" alt="" width="56" height="56">
+      <%= site.metadata.title %>
+    </a>
+    <%= render Molecules::Navigation.new(page: @page) %>
+    <%= render Molecules::SelecteurLangue.new(page: @page) %>
+  </div>
+</header>

@@ -4,7 +4,8 @@
     <%= render "head", metadata: site.metadata, title: data.title %>
   </head>
   <body>
-    <main>
+    <%= render Organisms::EnTete.new(page: resource) %>
+    <main id="contenu">
       <%= yield %>
     </main>
   </body>

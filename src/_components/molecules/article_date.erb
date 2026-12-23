@@ -1,0 +1,5 @@
+<% if @date %>
+  <time datetime="<%= @date.strftime("%F") %>"><%= l(@date.to_date, format: :long) %></time>
+<% else %>
+  <%= t("article_date.upcoming") %>
+<% end %>

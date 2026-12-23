@@ -1,0 +1,88 @@
+.article {
+  --ui-link: 1rem;
+}
+
+.article-header,
+.article__cover,
+.article__columns,
+.article-pager { margin-top: var(--section-gap); }
+
+.article__cover {
+  --offset: 0.75rem;
+
+  display: block;
+  width: calc(100% - var(--offset));
+  height: auto;
+  margin-bottom: calc(var(--section-gap) + var(--offset));
+  border: var(--border-frame);
+  aspect-ratio: 8 / 3;
+  box-shadow: var(--offset) var(--offset) 0 var(--magenta);
+  object-fit: cover;
+}
+
+.article__columns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2rem 4rem;
+}
+
+/* The card moves below the text when there is not enough room beside it */
+.article__text {
+  flex: 1 1 28rem;
+  min-width: 0;
+  max-width: 47.5rem;
+  color: var(--ink-gray);
+  font: 400 var(--text-article) / var(--text-article-lh) var(--font-body);
+}
+
+.article .author-card { flex: 0 1 15rem; }
+
+/* ---------- Elements written in Markdown ---------- */
+
+.article__text > * { margin: 1.25rem 0 0; }
+.article__text > :first-child { margin-top: 0; }
+
+.article__text > p:first-child {
+  color: var(--midnight-blue);
+  font: 500 var(--text-article-opening) / var(--text-article-opening-lh) var(--font-heading);
+}
+
+.article__text h2 {
+  margin-top: 4.25rem;
+  color: var(--midnight-blue);
+  font: 700 var(--heading-article-section) / var(--heading-article-section-lh) var(--font-heading);
+}
+
+.article__text :is(ul, ol) {
+  padding-left: 1.625rem;
+  line-height: 1.6;
+}
+
+.article__text li + li { margin-top: 0.75rem; }
+.article__text strong { color: var(--midnight-blue); }
+
+.article__text blockquote {
+  margin-top: 3.25rem;
+  padding: 0.625rem 0 0.625rem 1.5rem;
+  border-left: 0.375rem solid var(--yellow);
+  color: var(--midnight-blue);
+  font: 500 var(--text-article-quote) / var(--text-article-quote-lh) var(--font-heading);
+}
+
+.article__text blockquote p { margin: 0; }
+.article__text blockquote + h2 { margin-top: 5rem; }
+
+@media (width < 64rem) {
+  .article__text {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .article .author-card { flex-basis: 100%; }
+}
+
+@media (width < 37.5rem) {
+  .article { --section-gap: 3.5rem; }
+  .article__columns { row-gap: 2.5rem; }
+}

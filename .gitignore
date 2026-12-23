@@ -18,5 +18,8 @@
 .DS_Store
 .env
 
+# Articles that are not published yet, with their images
+/src/**/drafts/
+
 # Working documents
 /docs/passage-au-code/

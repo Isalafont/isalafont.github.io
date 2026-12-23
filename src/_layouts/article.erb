@@ -1,0 +1,7 @@
+---
+layout: default
+---
+
+<%= render Organisms::Article.new(article: resource) do %>
+  <%= yield %>
+<% end %>

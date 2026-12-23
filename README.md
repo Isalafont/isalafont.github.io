@@ -31,6 +31,23 @@ En développement seulement :
 
 Le français est à la racine, l’anglais sous `/en/`. Les textes d’interface sont dans `src/_locales/`.
 
+## Articles
+
+Un article est un fichier Markdown dans `src/_posts/`, dont le nom donne l’adresse. Ses informations sont en tête du fichier :
+
+```yaml
+---
+title: Titre de l’article
+highlight: article # mots du titre à surligner, facultatif
+category: Accessibilité
+description: Résumé affiché sous le titre.
+cover: /images/article.svg # image décorative, facultative
+date: 2026-01-31
+---
+```
+
+Un brouillon se range dans `src/_posts/drafts/`, avec `published: false`, et ses images dans `src/images/drafts/`. Ces dossiers restent hors de git et du site publié.
+
 ## Composants
 
 Le code est en anglais, les textes du site en français. Les composants suivent l’Atomic Design, dans `src/_components/` : `atoms`, puis `molecules` et `organisms`. Chacun regroupe sa classe Ruby, son gabarit et son CSS.

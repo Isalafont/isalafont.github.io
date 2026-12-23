@@ -1,8 +1,18 @@
-<article class="project-card<%= " project-card--live" if @url %>">
-  <%= render Atoms::Tag.new(text: @tag, ink: @url ? :cyan : :yellow) %>
-  <h3 class="heading-project"><%= @title %></h3>
-  <p class="text-card"><%= @text %></p>
+<article class="<%= classes %>">
+  <%= render Atoms::Tag.new(text: @tag, ink: @ink) %>
+  <h3 class="<%= @featured ? "heading-tagline" : "heading-project" %>"><%= @title %></h3>
+  <% if @subtitle %>
+    <p class="project-card__subtitle ui-button"><%= @subtitle %></p>
+  <% end %>
+  <p class="project-card__text text-card"><%= @text %></p>
   <% if @url %>
     <a class="standalone-link ui-link" href="<%= @url %>" aria-label="<%= t("project_card.link") %> : <%= @title %>"><%= t("project_card.link") %> →</a>
+  <% end %>
+  <% if @topics.any? %>
+    <ul class="project-card__topics">
+      <% @topics.each do |topic| %>
+        <li><%= render Atoms::Tag.new(text: topic, ink: :white) %></li>
+      <% end %>
+    </ul>
   <% end %>
 </article>

@@ -1,6 +1,6 @@
 # Filled by default. Outlined, it marks the outcome of a case study, in the ink of that study.
 class Atoms::Tag < Bridgetown::Component
-  FILLED_INKS = %i[yellow cyan magenta].freeze
+  FILLED_INKS = %i[yellow cyan magenta white].freeze
   OUTLINED_INKS = %i[magenta cyan].freeze
 
   def initialize(text:, ink: :yellow, outlined: false)

@@ -1,0 +1,52 @@
+.corner {
+  --corner-size: 6.25rem;
+  --corner-offset: calc(var(--corner-size) * 3 / 38);
+
+  position: absolute;
+  width: var(--corner-size);
+  height: var(--corner-size);
+  pointer-events: none;
+}
+
+.corner span {
+  position: absolute;
+  border: 0 solid;
+}
+
+.corner span + span { mix-blend-mode: multiply; }
+
+.corner--top-right {
+  top: 0;
+  right: 0;
+}
+
+.corner--top-right span {
+  inset: 0 0 var(--corner-offset) var(--corner-offset);
+  border-color: var(--cyan);
+  border-width: calc(2 * var(--corner-offset)) calc(2 * var(--corner-offset)) 0 0;
+}
+
+.corner--top-right span + span {
+  inset: var(--corner-offset) var(--corner-offset) 0 0;
+  border-color: var(--magenta);
+}
+
+.corner--bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.corner--bottom-left span {
+  inset: var(--corner-offset) var(--corner-offset) 0 0;
+  border-color: var(--yellow);
+  border-width: 0 0 calc(2 * var(--corner-offset)) calc(2 * var(--corner-offset));
+}
+
+.corner--bottom-left span + span {
+  inset: 0 0 var(--corner-offset) var(--corner-offset);
+  border-color: var(--cyan);
+}
+
+@media (width < 37.5rem) {
+  .corner { --corner-size: 4.375rem; }
+}

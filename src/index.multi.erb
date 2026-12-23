@@ -7,7 +7,4 @@ locale_overrides:
     title: "[Accueil]"
 ---
 
-<div class="container">
-  <h1 class="heading-page">Isabelle Lafont</h1>
-  <p class="heading-tagline"><%= t("home.tagline") %></p>
-</div>
+<%= render Organisms::Hero.new %>

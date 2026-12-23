@@ -9,6 +9,7 @@ body {
   background: var(--paper-white);
   color: var(--midnight-blue);
   font: 400 var(--text-body) / var(--text-body-lh) var(--font-body);
+  overflow-wrap: break-word;
 }
 
 :focus-visible {

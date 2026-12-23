@@ -1,0 +1,7 @@
+/* Band of ink under a few words of a title, shifted to the right on every line */
+.highlight {
+  margin-right: -0.14em;
+  padding-right: 0.14em;
+  background: linear-gradient(var(--yellow), var(--yellow)) 0.14em calc(100% - 0.113em) / 100% 0.3em no-repeat;
+  box-decoration-break: clone;
+}

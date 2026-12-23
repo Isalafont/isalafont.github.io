@@ -1,0 +1,12 @@
+.puce {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  border: solid;
+  border-width: 5px 5px 0 0;
+}
+
+.puce--cyan { border-color: var(--cyan); }
+.puce--magenta { border-color: var(--magenta); }
+.puce--jaune { border-color: var(--jaune); }

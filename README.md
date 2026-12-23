@@ -30,3 +30,9 @@ En développement seulement :
 ## Langues
 
 Le français est à la racine, l’anglais sous `/en/`. Les textes d’interface sont dans `src/_locales/`.
+
+## Composants
+
+Les composants suivent l’Atomic Design, dans `src/_components/` : `atoms`, puis `molecules` et `organisms`. Chacun regroupe sa classe Ruby, son gabarit et son CSS.
+
+En développement, redémarrer le serveur après avoir créé un fichier CSS de composant.

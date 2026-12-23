@@ -1,6 +1,6 @@
 # Renders a link styled as a button when given a URL, a real button otherwise.
 class Atoms::Button < Bridgetown::Component
-  VARIANTS = %i[primary accent secondary].freeze
+  VARIANTS = %i[primary accent secondary inverse].freeze
   SIZES = { standard: "ui-button", large: "ui-button-large" }.freeze
 
   def initialize(text:, url: nil, variant: :primary, size: :standard)

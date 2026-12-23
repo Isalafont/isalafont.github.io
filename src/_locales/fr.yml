@@ -44,6 +44,10 @@ fr:
     link: 'Tous les articles'
   article_row:
     upcoming: 'À paraître'
+  contact:
+    title: 'Parlons de votre projet.'
+    text: 'Je suis disponible pour de nouvelles missions, à distance. Racontez-moi votre projet, et voyons ensemble par où commencer.'
+    linkedin: 'Me contacter sur LinkedIn'
   navigation:
     skip: Aller au contenu
     main: Navigation principale

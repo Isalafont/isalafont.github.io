@@ -21,3 +21,12 @@ bin/bridgetown start
 ```
 
 Le site s’ouvre sur http://localhost:4000.
+
+En développement seulement :
+
+- http://localhost:4000/demonstration/ montre la charte ;
+- http://localhost:4000/en/ montre la version anglaise, en cours de traduction.
+
+## Langues
+
+Le français est à la racine, l’anglais sous `/en/`. Les textes d’interface sont dans `src/_locales/`.

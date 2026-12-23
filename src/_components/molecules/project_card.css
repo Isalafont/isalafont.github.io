@@ -33,9 +33,14 @@
 }
 
 .project-card--live {
+  position: relative;
   box-shadow: 0.5rem 0.5rem 0 transparent;
   transition: box-shadow 0.2s;
 }
+
+/* The whole card is clickable, borders included */
+.project-card--live .standalone-link { position: static; }
+.project-card--live .standalone-link::after { inset: -0.125rem; }
 
 .project-card--live:is(:hover, :has(:focus-visible)) { box-shadow: var(--shadow); }
 

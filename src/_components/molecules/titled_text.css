@@ -1,0 +1,19 @@
+.titled-text {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 2rem 2.5rem;
+  padding-block: 2rem;
+  border-top: var(--border-frame);
+}
+
+.titled-text > * { margin: 0; }
+.titled-text h2 { font: 700 1.75rem / 1.15 var(--font-heading); }
+.titled-text p { color: var(--ink-gray); }
+
+@media (width < 64rem) {
+  .titled-text { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (width < 37.5rem) {
+  .titled-text { row-gap: 0.75rem; }
+}

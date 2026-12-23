@@ -1,0 +1,31 @@
+.fact-sheet,
+.case-study__part,
+.case-study__next { margin-top: var(--section-gap); }
+
+.case-study__title { margin: 0 0 1.75rem; }
+
+.case-study__next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+}
+
+.case-study__next > .standalone-link { margin-block: 0.75rem; }
+
+.case-study__pitch {
+  flex: 1 1 20rem;
+  text-align: right;
+}
+
+.case-study__pitch p { margin: 0 0 1rem; }
+
+@media (width < 37.5rem) {
+  .case-study { --section-gap: 3.5rem; }
+
+  .case-study__pitch {
+    flex-basis: 100%;
+    text-align: left;
+  }
+}

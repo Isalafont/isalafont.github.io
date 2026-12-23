@@ -1,0 +1,8 @@
+<dl class="fact-sheet">
+  <% @facts.each do |fact| %>
+    <div>
+      <dt><%= fact.label %></dt>
+      <dd><%= fact.value %></dd>
+    </div>
+  <% end %>
+</dl>

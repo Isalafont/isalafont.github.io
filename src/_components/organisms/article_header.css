@@ -1,44 +1,4 @@
-.article-header {
-  --text-lead: 1.25rem;
-
-  display: flex;
-  position: relative;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 1.125rem;
-  padding: 3rem 4rem 6rem;
-}
-
-/* The maximum width lets words longer than the screen break */
-.article-header > * {
-  max-width: 100%;
-  margin: 0;
-}
-
-.article-header .article-header__back { margin-block: 0.75rem; }
-
-.article-header h1 {
-  max-width: min(53.75rem, 100%);
-  text-wrap: pretty;
-}
-
-.article-header__lead { max-width: min(45rem, 100%); }
-
-.article-header__lead,
-.article-header__details { color: var(--ink-gray); }
-
-.article-header__details { line-height: 1.2; }
-
-.article-header .corner {
-  --corner-size: 6.625rem;
-  --corner-offset: 0.625rem;
-  --corner-thickness: 0.875rem;
-}
-
-@media (width < 64rem) {
-  .article-header { padding-inline: 2.5rem; }
-}
-
-@media (width < 37.5rem) {
-  .article-header { padding: 2rem min(1.25rem, 10vw - 0.9375rem) 8rem; }
+.article-header__details {
+  color: var(--ink-gray);
+  line-height: 1.2;
 }

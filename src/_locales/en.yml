@@ -56,6 +56,12 @@ en:
     reading_time: '[%{count} min]'
   article_date:
     upcoming: '[À paraître]'
+  case_study:
+    back: '[Toutes les études de cas]'
+    tag: '[Étude de cas · %{period}]'
+    takeaway: '[Ce que j’en retiens]'
+    next: '[Étude suivante]'
+    contact: '[Parlons de votre projet]'
   article:
     back: '[Tous les articles]'
     reading_time: '[%{count} min de lecture]'

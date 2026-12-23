@@ -1,0 +1,15 @@
+.cover {
+  --offset: 0.75rem;
+
+  display: block;
+  width: calc(100% - var(--offset));
+  height: auto;
+  margin-top: var(--section-gap);
+  margin-bottom: calc(var(--section-gap) + var(--offset));
+  border: var(--border-frame);
+  box-shadow: var(--offset) var(--offset) 0 var(--ink);
+  object-fit: cover;
+}
+
+.cover--magenta { --ink: var(--magenta); }
+.cover--yellow { --ink: var(--yellow); }

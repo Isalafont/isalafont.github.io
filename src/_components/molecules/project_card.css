@@ -12,6 +12,7 @@
 
 .project-card > * { margin: 0; }
 .project-card__text { color: var(--ink-gray); }
+.project-card .standalone-link { margin-top: 0.75rem; }
 
 .project-card__topics {
   display: flex;

@@ -1,0 +1,94 @@
+.header { position: relative; }
+
+/* Hidden until keyboard focus, then laid over the header without shifting it */
+.header__skip-link {
+  position: absolute;
+  top: 0.625rem;
+  z-index: 1;
+  background: var(--paper-white);
+  box-shadow: 0 0 0 0.25rem var(--paper-white);
+}
+
+.header__skip-link:not(:focus) { clip-path: inset(50%); }
+
+.header__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.75rem;
+  padding-block: 1.5rem;
+  border-bottom: var(--border-frame);
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  margin-right: auto;
+  color: var(--midnight-blue);
+  text-decoration: none;
+}
+
+.header__brand img {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.header__menu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.75rem;
+}
+
+.header__language,
+.header__toggle { display: none; }
+
+@media (width < 64rem) and (scripting: enabled) {
+  .header__bar { column-gap: 1.25rem; }
+  .header__language { display: block; }
+  .header__toggle { display: block; }
+  .header__toggle[aria-expanded="false"] + .header__menu { display: none; }
+
+  .header__menu {
+    display: block;
+    width: 100%;
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    border-top: var(--border-frame);
+  }
+
+  .header__menu .navigation ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .header__menu .navigation a {
+    padding-block: 0.875rem;
+    border-bottom: 0.0625rem solid var(--rule-light);
+    font: 500 var(--heading-card) / normal var(--font-heading);
+  }
+
+  .header__menu .navigation a[aria-current] { font-weight: 700; }
+  .header__menu .navigation a:hover { border-color: var(--cyan); }
+  .header__menu .language-switcher { display: none; }
+}
+
+/* On mobile, the language moves into the menu */
+@media (width < 37.5rem) {
+  .header__brand {
+    flex: 1;
+    font-size: 1.25rem;
+  }
+}
+
+@media (width < 37.5rem) and (scripting: enabled) {
+  .header__bar { column-gap: 0.5rem; }
+  .header__language { display: none; }
+
+  .header__menu .language-switcher {
+    display: flex;
+    padding-top: 1.75rem;
+    font-size: 1.125rem;
+  }
+}

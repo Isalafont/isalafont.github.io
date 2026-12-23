@@ -1,0 +1,57 @@
+.button {
+  display: inline-block;
+  position: relative;
+  border: 0;
+  border-radius: var(--radius);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.2s;
+  transition-property: transform, box-shadow, background-color, color;
+}
+
+.button--standard { padding: 0.8125rem 1.25rem; }
+.button--large { padding: 1rem 1.625rem; }
+
+.button--primary {
+  background: var(--midnight-blue);
+  box-shadow: var(--shadow-button-magenta);
+  color: var(--paper-white);
+}
+
+.button--accent {
+  background: var(--magenta);
+  box-shadow: var(--shadow-button-cyan);
+  color: var(--midnight-blue);
+}
+
+.button--secondary {
+  border: var(--border-frame);
+  background: transparent;
+  color: var(--midnight-blue);
+}
+
+/* The border is included in the padding of the large button */
+.button--secondary.button--large { padding: 0.875rem 1.5rem; }
+
+/* On hover, the button sinks 3px towards its shadow */
+.button--primary:hover,
+.button--accent:hover {
+  transform: translate(0.1875rem, 0.1875rem);
+}
+
+.button--primary:hover { box-shadow: var(--shadow-button-magenta-hover); }
+.button--accent:hover { box-shadow: var(--shadow-button-cyan-hover); }
+
+/* Keeps the freed 3px under the pointer, otherwise hover flickers at the edge */
+.button--primary:hover::before,
+.button--accent:hover::before {
+  content: "";
+  position: absolute;
+  inset: -0.1875rem 0 0 -0.1875rem;
+}
+
+.button--secondary:hover {
+  background: var(--midnight-blue);
+  color: var(--paper-white);
+}

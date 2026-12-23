@@ -1,0 +1,12 @@
+<ul class="language-switcher ui-navigation" aria-label="<%= t("navigation.language") %>">
+  <% @versions.each do |version| %>
+    <% locale = version.data.locale %>
+    <li>
+      <% if locale == @current_locale %>
+        <strong aria-current="true"><%= locale.upcase %></strong>
+      <% else %>
+        <a href="<%= version.relative_url %>" lang="<%= locale %>" hreflang="<%= locale %>"><%= locale.upcase %></a>
+      <% end %>
+    </li>
+  <% end %>
+</ul>

@@ -1,90 +1,90 @@
-/* Variables de la charte graphique.
-   Tout est en rem, pour suivre la taille de texte du navigateur : 1rem = 16px par défaut. */
+/* Design tokens.
+   Everything is in rem, to follow the browser text size: 1rem = 16px by default. */
 
 :root {
-  /* ---------- Couleurs de base ---------- */
-  --blanc-papier: #FFFFFF;
-  --papier-teinte: #FAF7F2;   /* bandeau de références, encadré « Avant le code » */
-  --bleu-nuit: #14152B;       /* texte, filets, bouton principal, bloc contact */
-  --gris-encre: #3B3A4A;      /* texte secondaire, mentions */
-  --lien: #B80F62;            /* liens dans le texte : 6,4 sur blanc */
-  --filet-clair: #E4E0D6;     /* séparateurs de lignes */
-  --texte-sur-nuit: #D8D5E4;  /* texte courant sur fond bleu nuit */
+  /* ---------- Base colors ---------- */
+  --paper-white: #FFFFFF;
+  --paper-tint: #FAF7F2; /* references band, "Avant le code" box */
+  --midnight-blue: #14152B; /* text, rules, primary button, contact block */
+  --ink-gray: #3B3A4A; /* secondary text, captions */
+  --link: #B80F62; /* links within text: 6.4 contrast on white */
+  --rule-light: #E4E0D6; /* row separators */
+  --text-on-midnight: #D8D5E4; /* body text on midnight blue */
 
-  /* ---------- Encres ---------- */
+  /* ---------- Inks ---------- */
   --cyan: #00B8FF;
   --magenta: #FF2E93;
-  --jaune: #FFD200;
+  --yellow: #FFD200;
 
-  /* Surimpressions : ne se choisissent pas, elles naissent de la superposition
-     de deux encres (mix-blend-mode: multiply). Valeurs de référence seulement. */
-  --surimp-cyan-magenta: #002193;
-  --surimp-cyan-jaune: #009700;
-  --surimp-magenta-jaune: #FF2600;
+  /* Overprints are never picked: they come from two inks overlapping
+     (mix-blend-mode: multiply). Reference values only. */
+  --overprint-cyan-magenta: #002193;
+  --overprint-cyan-yellow: #009700;
+  --overprint-magenta-yellow: #FF2600;
 
-  /* ---------- Familles ---------- */
-  --police-titre: "Space Grotesk", system-ui, sans-serif;
-  --police-texte: "Inter", system-ui, sans-serif;
+  /* ---------- Font families ---------- */
+  --font-heading: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
 
-  /* ---------- Échelle typographique (ordinateur) ----------
-     taille / interligne. Graisses : voir typographie.css. */
-  --titre-page: 3.5rem;       --titre-page-lh: 1.05;
-  --titre-section: 2.5rem;    --titre-section-lh: 1.1;
-  --titre-accroche: 1.75rem;  --titre-accroche-lh: 1.25;
-  --titre-projet: 1.5rem;     --titre-projet-lh: 1.2;
-  --titre-carte: 1.5rem;      --titre-carte-lh: 1.2;
-  --titre-marque: 1.375rem;   --titre-marque-lh: 1.2;
-  --titre-libelle: 1.1875rem; --titre-libelle-lh: 1.3;
-  --texte-chapo: 1.25rem;     --texte-chapo-lh: 1.5;
-  --texte-courant: 1.125rem;  --texte-courant-lh: 1.6;
-  --texte-carte: 1rem;        --texte-carte-lh: 1.5;
-  --texte-mention: 0.9375rem; --texte-mention-lh: 1.5;
+  /* ---------- Type scale (desktop) ----------
+     size / line height. Weights: see typography.css. */
+  --heading-page: 3.5rem; --heading-page-lh: 1.05;
+  --heading-section: 2.5rem; --heading-section-lh: 1.1;
+  --heading-tagline: 1.75rem; --heading-tagline-lh: 1.25;
+  --heading-project: 1.5rem; --heading-project-lh: 1.2;
+  --heading-card: 1.5rem; --heading-card-lh: 1.2;
+  --heading-brand: 1.375rem; --heading-brand-lh: 1.2;
+  --heading-label: 1.1875rem; --heading-label-lh: 1.3;
+  --text-lead: 1.25rem; --text-lead-lh: 1.5;
+  --text-body: 1.125rem; --text-body-lh: 1.6;
+  --text-card: 1rem; --text-card-lh: 1.5;
+  --text-caption: 0.9375rem; --text-caption-lh: 1.5;
   --ui-navigation: 1.0625rem;
-  --ui-lien: 1.0625rem;
-  --ui-bouton: 1rem;
-  --ui-bouton-grand: 1.125rem;
-  --ui-etiquette: 0.875rem;
-  --ui-surtitre: 0.875rem; /* capitales, interlettrage 0.08em */
+  --ui-link: 1.0625rem;
+  --ui-button: 1rem;
+  --ui-button-large: 1.125rem;
+  --ui-tag: 0.875rem;
+  --ui-eyebrow: 0.875rem; /* uppercase, 0.08em letter spacing */
 
-  /* ---------- Ombres décalées (jamais de flou) ---------- */
-  --ombre-cadre-magenta: 0.5rem 0.5rem 0 var(--magenta);
-  --ombre-cadre-cyan: 0.5rem 0.5rem 0 var(--cyan);
-  --ombre-bouton-magenta: 0.3125rem 0.3125rem 0 var(--magenta);
-  --ombre-bouton-cyan: 0.3125rem 0.3125rem 0 var(--cyan);
-  --ombre-bouton-magenta-survol: 0.125rem 0.125rem 0 var(--magenta);
-  --ombre-bouton-cyan-survol: 0.125rem 0.125rem 0 var(--cyan);
-  --ombre-etiquette-magenta: 0.1875rem 0.1875rem 0 var(--magenta);
-  --ombre-etiquette-cyan: 0.1875rem 0.1875rem 0 var(--cyan);
+  /* ---------- Offset shadows (never blurred) ---------- */
+  --shadow-frame-magenta: 0.5rem 0.5rem 0 var(--magenta);
+  --shadow-frame-cyan: 0.5rem 0.5rem 0 var(--cyan);
+  --shadow-button-magenta: 0.3125rem 0.3125rem 0 var(--magenta);
+  --shadow-button-cyan: 0.3125rem 0.3125rem 0 var(--cyan);
+  --shadow-button-magenta-hover: 0.125rem 0.125rem 0 var(--magenta);
+  --shadow-button-cyan-hover: 0.125rem 0.125rem 0 var(--cyan);
+  --shadow-tag-magenta: 0.1875rem 0.1875rem 0 var(--magenta);
+  --shadow-tag-cyan: 0.1875rem 0.1875rem 0 var(--cyan);
 
-  /* ---------- Traits ---------- */
-  --trait-cadre: 0.125rem solid var(--bleu-nuit);
-  --trait-etiquette: 0.0625rem solid var(--bleu-nuit);
-  --focus: 0.1875rem solid var(--bleu-nuit);   /* outline-offset: 0.25rem */
+  /* ---------- Borders ---------- */
+  --border-frame: 0.125rem solid var(--midnight-blue);
+  --border-tag: 0.0625rem solid var(--midnight-blue);
+  --focus: 0.1875rem solid var(--midnight-blue); /* outline-offset: 0.25rem */
 
-  /* ---------- Mise en page ---------- */
-  --largeur-contenu: 67.5rem;
-  --marge-laterale: 6.25rem;
-  --espace-sections: 4.5rem;    /* entre deux sections */
-  --espace-section-haut: 3.5rem; /* respiration en tête de section sur l’accueil */
-  --rayon: 0;                 /* aucun arrondi nulle part */
-  --cible-tactile: 2.75rem;      /* zone cliquable minimale */
+  /* ---------- Layout ---------- */
+  --content-width: 67.5rem;
+  --side-margin: 6.25rem;
+  --section-gap: 4.5rem; /* between two sections */
+  --section-padding-top: 3.5rem; /* space at the top of home page sections */
+  --radius: 0; /* no rounded corners anywhere */
+  --touch-target: 2.75rem; /* minimum clickable area */
 }
 
-/* Tablette */
+/* Tablet */
 @media (width < 64rem) {
   :root {
-    --titre-page: 2.875rem;
-    --titre-section: 2.125rem;
-    --marge-laterale: 2.5rem;
+    --heading-page: 2.875rem;
+    --heading-section: 2.125rem;
+    --side-margin: 2.5rem;
   }
 }
 
 /* Mobile */
 @media (width < 37.5rem) {
   :root {
-    --titre-page: 2.25rem;
-    --titre-section: 1.875rem;
-    --marge-laterale: 1.25rem;
-    --espace-sections: 3rem;
+    --heading-page: 2.25rem;
+    --heading-section: 1.875rem;
+    --side-margin: 1.25rem;
+    --section-gap: 3rem;
   }
 }

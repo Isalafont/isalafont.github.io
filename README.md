@@ -24,7 +24,7 @@ Le site s’ouvre sur http://localhost:4000.
 
 En développement seulement :
 
-- http://localhost:4000/demonstration/ montre la charte ;
+- http://localhost:4000/styleguide/ montre la charte ;
 - http://localhost:4000/en/ montre la version anglaise, en cours de traduction.
 
 ## Langues
@@ -33,6 +33,6 @@ Le français est à la racine, l’anglais sous `/en/`. Les textes d’interface
 
 ## Composants
 
-Les composants suivent l’Atomic Design, dans `src/_components/` : `atoms`, puis `molecules` et `organisms`. Chacun regroupe sa classe Ruby, son gabarit et son CSS.
+Le code est en anglais, les textes du site en français. Les composants suivent l’Atomic Design, dans `src/_components/` : `atoms`, puis `molecules` et `organisms`. Chacun regroupe sa classe Ruby, son gabarit et son CSS.
 
 En développement, redémarrer le serveur après avoir créé un fichier CSS de composant.

@@ -1,12 +1,12 @@
-# Options : https://www.bridgetownrb.com/docs/configuration/options
+# Options: https://www.bridgetownrb.com/docs/configuration/options
 Bridgetown.configure do
   template_engine "erb"
 
-  # L’anglais reste réservé au développement tant qu’il n’est pas traduit
+  # English stays in development only until it is translated
   available_locales Bridgetown.env.development? ? [:fr, :en] : [:fr]
   default_locale :fr
   prefix_default_locale false
 
-  # Affiche en développement les pages marquées « published: false »
+  # Shows pages marked "published: false" in development
   unpublished Bridgetown.env.development?
 end

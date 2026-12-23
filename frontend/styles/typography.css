@@ -1,0 +1,26 @@
+/* Text styles. "font" combines weight, size, line height and family. */
+
+.heading-page { font: 700 var(--heading-page) / var(--heading-page-lh) var(--font-heading); }
+.heading-section { font: 700 var(--heading-section) / var(--heading-section-lh) var(--font-heading); }
+.heading-tagline { font: 500 var(--heading-tagline) / var(--heading-tagline-lh) var(--font-heading); }
+.heading-project { font: 700 var(--heading-project) / var(--heading-project-lh) var(--font-heading); }
+.heading-card { font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading); }
+.heading-brand { font: 700 var(--heading-brand) / var(--heading-brand-lh) var(--font-heading); }
+.heading-label { font: 500 var(--heading-label) / var(--heading-label-lh) var(--font-heading); }
+
+.text-lead { font: 400 var(--text-lead) / var(--text-lead-lh) var(--font-body); }
+.text-body { font: 400 var(--text-body) / var(--text-body-lh) var(--font-body); }
+.text-card { font: 400 var(--text-card) / var(--text-card-lh) var(--font-body); }
+.text-caption { font: 400 var(--text-caption) / var(--text-caption-lh) var(--font-body); }
+
+.ui-navigation { font: 400 var(--ui-navigation) / 1.2 var(--font-body); }
+.ui-navigation[aria-current="page"] { font-weight: 700; }
+.ui-link { font: 600 var(--ui-link) / 1.2 var(--font-body); }
+.ui-button { font: 600 var(--ui-button) / 1.2 var(--font-body); }
+.ui-button-large { font: 600 var(--ui-button-large) / 1.2 var(--font-body); }
+.ui-tag { font: 600 var(--ui-tag) / 1.2 var(--font-body); }
+.ui-eyebrow {
+  font: 600 var(--ui-eyebrow) / 1.3 var(--font-body);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

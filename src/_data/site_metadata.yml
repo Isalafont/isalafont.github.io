@@ -1,10 +1,10 @@
 title: Isabelle Lafont
 
-# Un lien sans adresse n’est pas publié. En développement, il s’affiche suivi de « [adresse] ».
-liens:
+# A link without a URL is not published. In development, it shows up followed by "[adresse]".
+links:
   linkedin: https://www.linkedin.com/in/isabelle-lafont/
   github: https://github.com/Isalafont
   rss:
   email:
-  accessibilite:
-  mentions_legales:
+  accessibility:
+  legal_notice:

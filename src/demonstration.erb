@@ -51,4 +51,18 @@ styles_de_texte:
   <% data.styles_de_texte.each do |style| %>
     <p class="<%= style %>"><%= style %> : développeuse Ruby on Rails</p>
   <% end %>
+
+  <h2 class="titre-section" id="boutons">Boutons</h2>
+  <% Atoms::Bouton::TAILLES.each_key do |taille| %>
+    <p style="display: flex; flex-wrap: wrap; align-items: center; gap: 2rem">
+      <% Atoms::Bouton::TYPES.each do |type| %>
+        <%= render Atoms::Bouton.new(texte: "Bouton #{type} #{taille}", type:, taille:) %>
+      <% end %>
+    </p>
+  <% end %>
+  <p><%= render Atoms::Bouton.new(texte: "Lien présenté en bouton", url: "#boutons") %></p>
+
+  <h2 class="titre-section" id="liens">Liens</h2>
+  <p>Un <a href="#liens">lien dans une phrase</a> est toujours souligné.</p>
+  <p><a class="lien-seul ui-lien" href="#liens">Lien seul →</a></p>
 </div>

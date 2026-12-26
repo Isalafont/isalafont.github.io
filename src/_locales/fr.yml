@@ -5,18 +5,21 @@ fr:
     month_names: [~, janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre]
   home:
     tagline: Hey, moi c’est Isabelle !
-    title: Développeuse Ruby on Rails,
-    title_highlight: l’accessibilité en plus.
-    lead: Je cadre avant de coder, je rends les interfaces accessibles dès le départ, et je garde la main sur ce que produit l’IA.
-    portrait: Portrait d’Isabelle Lafont
-  offer:
-    title_html: 'Un projet Rails, une question d’accessibilité ?<br>Parlons-en !'
-    text_html: '<strong class="underline underline--magenta">Une application Rails à faire grandir</strong>, <strong class="underline underline--yellow">un site à rendre accessible</strong>, <strong class="underline underline--cyan">une équipe qui se met à l’IA</strong> : j’ai fait les trois pendant <strong>plus de quatre ans sur DataPass</strong>, un service public de la DINUM.'
-    references: 'Références'
+    title: 'Développeuse senior'
+    title_highlight: 'Ruby on Rails.'
+    lead: |
+      J’aime comprendre comment les applications fonctionnent, pourquoi elles ne fonctionnent plus et comment les faire évoluer sans tout casser.
+
+      Je m’intéresse particulièrement à l’accessibilité numérique et aux agents IA pour les équipes de développement.
     contact: 'Parlons de votre projet'
+    case_studies: 'Découvrir mes réalisations'
+    portrait: Portrait d’Isabelle Lafont
+  references:
+    title: 'J’ai travaillé avec'
   case_studies:
     title: 'Réalisations'
     lead: 'Quelques projets sur lesquels j’ai travaillé, les problèmes qu’il a fallu résoudre et les choix techniques que j’ai faits en chemin.'
+    all: 'Toutes les réalisations'
     in_progress: 'En cours'
     datapass:
       tag: '2022 – 2026'
@@ -40,9 +43,12 @@ fr:
       text: 'Tout part d’un tableau Excel de gestion locative devenu trop lourd. LocBoard lira les documents des agences, tiendra les comptes à jour et préparera le récapitulatif pour les impôts.'
   about:
     title: 'Qui je suis'
-    tagline: 'Développeuse depuis 2020, après quinze ans derrière la caméra.'
-    text: 'Avant d’écrire du code, j’ai passé quinze ans dans l’image et le spectacle. Assistante caméra, cadreuse, puis responsable du planning et de la logistique, avec une vingtaine de techniciens à coordonner. On y apprend à préparer avant de tourner, et à trouver une solution quand rien ne se passe comme prévu.'
-    link: 'En savoir plus, dans À propos'
+    tagline: 'Mon premier business tenait sur une disquette.'
+    text: |
+      Au lycée, je revendais à mes copains des copies de sites web qu’ils pouvaient consulter sans connexion Internet.
+
+      Depuis, il y a eu quinze ans d’audiovisuel, quelques plannings Excel un peu trop sophistiqués et beaucoup de Ruby.
+    link: 'Des disquettes aux agents IA'
   latest_articles:
     title: 'Derniers articles'
     link: 'Tous les articles'

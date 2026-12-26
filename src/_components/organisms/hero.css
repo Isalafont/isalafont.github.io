@@ -4,48 +4,57 @@
   overflow-x: clip;
 }
 
+/* The portrait sits beside both blocks of text */
 .hero__frame {
+  display: grid;
+  grid-template-columns: minmax(0, 40rem) auto;
+  justify-content: start;
+  gap: 1.25rem 3.5rem;
   position: relative;
   padding: 3.5rem 4rem 6rem;
-}
-
-/* The portrait moves below the title when the longest word would no longer fit beside it */
-.hero__intro {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.25rem 3.5rem;
-}
-
-.hero__titles {
-  flex: 1 1 20rem;
-  min-width: 0;
-  max-width: 40rem;
 }
 
 .hero__titles > * { margin: 0; }
 .hero__titles h1 { margin-top: 1.25rem; }
 
+.hero__text { grid-column: 1; }
+
 .hero__lead {
-  max-width: 45rem;
-  margin: 1.75rem 0 0;
+  display: grid;
+  gap: 0.75rem;
   color: var(--ink-gray);
 }
 
+.hero__lead p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  margin-top: 1.5rem;
+}
+
+/* Sized in em: the font size scales the photo and its tape together */
 .hero__portrait {
-  flex-shrink: 0;
+  grid-row: span 2;
+  align-self: center;
   position: relative;
-  width: 10.4125rem;
-  height: 13.0688rem;
+  width: 10.4125em;
+  height: 13.0688em;
+  font-size: 1.5rem;
 }
 
 .hero__photo {
   position: absolute;
-  top: 1.4738rem;
-  left: 0.6625rem;
-  width: 9.1375rem;
-  height: 11.1563rem;
-  padding: 0.5313rem;
+  top: 1.4738em;
+  left: 0.6625em;
+  width: 9.1375em;
+  height: 11.1563em;
+  padding: 0.5313em;
   border: 0.0531rem solid var(--rule-light);
   background: var(--paper-white);
   object-fit: cover;
@@ -54,22 +63,37 @@
 
 .hero__tape {
   position: absolute;
-  top: 0.6181rem;
-  left: 3.3281rem;
-  width: 4.7813rem;
-  height: 1.4344rem;
+  top: 0.6181em;
+  left: 3.3281em;
+  width: 4.7813em;
+  height: 1.4344em;
   mix-blend-mode: multiply;
   transform: rotate(-3deg);
 }
 
 @media (width < 64rem) {
-  .hero__frame { padding-inline: 2.5rem; }
+  .hero__frame {
+    column-gap: 2rem;
+    padding-inline: 2.5rem;
+  }
+
+  .hero__titles h1 { text-wrap: balance; }
+  .hero__portrait { font-size: 1.2rem; }
+}
+
+/* The portrait moves between the title and the text when the longest word would no longer fit beside it */
+@media (width < 46rem) {
+  .hero__frame { grid-template-columns: minmax(0, 1fr); }
+
+  .hero__portrait {
+    grid-row: auto;
+    font-size: 1rem;
+  }
 }
 
 @media (width < 37.5rem) {
   /* The side padding shrinks on the narrowest screens to keep long words whole */
   .hero__frame { padding: 2.4375rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem; }
-  .hero__titles h1 { text-wrap: balance; }
 }
 
 /* The four angles slide into place on load, then step aside for a moment on hover.

@@ -35,7 +35,7 @@
     <% end %>
     <div class="case-study__pitch">
       <p class="text-body"><%= @study.pitch %></p>
-      <%= render Atoms::Button.new(text: t("case_study.contact"), url: "#{published_url("/")}#contact", size: :large) %>
+      <%= render Atoms::Button.new(text: t("case_study.contact"), url: @site.metadata.links.email, size: :large) %>
     </div>
   </div>
 </article>

@@ -1,0 +1,33 @@
+.site-map__pages,
+.site-map__children {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-map__pages { margin-top: var(--section-gap); }
+
+.site-map__pages > li {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: 1.25rem 2.5rem;
+  align-items: baseline;
+  justify-items: start;
+  padding-block: 1.75rem;
+  border-top: var(--border-frame);
+}
+
+.site-map__children {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* Widens the clickable area of short words to 44px */
+.site-map__pages .standalone-link::after { inset-inline: -0.25rem; }
+
+/* Keeps the clickable areas of stacked links apart */
+.site-map__children .standalone-link::after { inset-block: -0.5rem; }
+
+@media (width < 64rem) {
+  .site-map__pages > li { grid-template-columns: minmax(0, 1fr); }
+}

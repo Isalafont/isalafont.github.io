@@ -8,6 +8,6 @@
     <main id="content">
       <%= yield %>
     </main>
-    <%= render Organisms::Footer.new(metadata: site.metadata) %>
+    <%= render Organisms::Footer.new(page: resource, metadata: site.metadata) %>
   </body>
 </html>

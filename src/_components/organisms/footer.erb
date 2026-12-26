@@ -5,6 +5,9 @@
       © <%= Time.now.year %> <%= @metadata.title %>
     </p>
     <ul class="footer__links">
+      <% if site_map_url %>
+        <li><a class="standalone-link" href="<%= site_map_url %>"<% if site_map_url == @page.relative_url %> aria-current="page"<% end %>><%= t("footer.site_map") %></a></li>
+      <% end %>
       <% links.each do |name, url| %>
         <li>
           <% if url %>

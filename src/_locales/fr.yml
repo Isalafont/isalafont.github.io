@@ -89,7 +89,10 @@ fr:
     language: Langue
     menu: Menu
     close: Fermer
+  site_map:
+    lead: 'Toutes les pages du site, réunies ici.'
   footer:
+    site_map: Plan du site
     linkedin: LinkedIn
     github: GitHub
     rss: RSS

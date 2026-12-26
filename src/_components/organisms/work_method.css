@@ -9,7 +9,11 @@
 }
 
 .work-method :is(h2, h3, p) { margin: 0; }
-.work-method__text { color: var(--ink-gray); }
+.work-method__text {
+  display: grid;
+  gap: 0.75rem;
+  color: var(--ink-gray);
+}
 
 .work-method__intro {
   display: grid;

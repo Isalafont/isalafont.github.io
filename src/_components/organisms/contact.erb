@@ -1,9 +1,16 @@
 <section class="contact container" id="contact">
   <div class="contact__block" data-reveal>
     <div class="contact__text">
-      <h2 class="heading-section"><%= t("contact.title") %></h2>
-      <p class="text-body"><%= t("contact.text") %></p>
+      <h2 class="heading-section"><%= title %></h2>
+      <p class="text-body"><%= text %></p>
     </div>
-    <%= render Atoms::Button.new(text: button_text, url: button_url, variant: :inverse, size: :large) %>
+    <% if @links.email %>
+      <div class="contact__links">
+        <%= render Atoms::Button.new(text: t("contact.email"), url: @links.email, variant: :inverse, size: :large) %>
+        <a class="standalone-link ui-link" href="<%= @links.linkedin %>"><%= t("contact.linkedin_too") %></a>
+      </div>
+    <% else %>
+      <%= render Atoms::Button.new(text: t("contact.linkedin"), url: @links.linkedin, variant: :inverse, size: :large) %>
+    <% end %>
   </div>
 </section>

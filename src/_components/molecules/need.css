@@ -23,6 +23,13 @@
 .need__answer { padding-left: 5.5rem; }
 .need__answer p { color: var(--ink-gray); }
 
+.need__text {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.need__text strong { color: var(--midnight-blue); }
+
 .need__evidence {
   display: grid;
   justify-items: start;

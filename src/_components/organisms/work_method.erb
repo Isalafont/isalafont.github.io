@@ -3,7 +3,7 @@
     <div class="work-method__intro">
       <h2 class="heading-section"><%= @method.title %></h2>
       <p class="heading-tagline"><%= @method.tagline %></p>
-      <p class="work-method__text text-card"><%= @method.text %></p>
+      <div class="work-method__text text-card"><%= markdownify @method.text %></div>
       <% if (url = published_url(@method.link.url)) %>
         <a class="standalone-link ui-link" href="<%= url %>"><%= @method.link.text %> →</a>
       <% end %>

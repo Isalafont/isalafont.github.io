@@ -13,12 +13,13 @@ en:
     contact: '[Parlons de votre projet]'
   case_studies:
     title: '[Réalisations]'
-    lead: '[Deux projets en production, deux en cours. Pour chacun : le point de départ, ce que j’ai fait, et ce que ça a changé.]'
+    lead: '[Quelques projets sur lesquels j’ai travaillé, les problèmes qu’il a fallu résoudre et les choix techniques que j’ai faits en chemin.]'
     in_progress: '[En cours]'
     datapass:
       tag: '2022 – 2026'
       subtitle: '[En mission pour DataPass, service de la DINUM]'
-      text: '[Plus de quatre ans sur un service public, de développeuse junior à senior, avec la refonte complète en Rails et Hotwire. Et des contributions à API Entreprise et API Particulier.]'
+      text: '[Un service qui permet aux organisations de demander l’accès aux données de l’administration. J’ai participé à sa refonte en Rails et Hotwire, à l’évolution de son architecture et à l’amélioration de son accessibilité et de sa sécurité.]'
+      link: '[Découvrir DataPass]'
       topics:
         - '[Rails]'
         - '[Référente accessibilité]'
@@ -26,12 +27,11 @@ en:
     rgaa_skills:
       tag: '[Outils IA]'
       text: '[L’IA ne sait pas vérifier l’accessibilité toute seule. Bien guidée, elle repère des erreurs dès l’écriture du code. C’est le rôle de ces deux outils en accès libre.]'
+      link: '[Découvrir les outils RGAA]'
     knitproof:
       text: '[Dans un patron de tricot, une erreur de calcul se découvre souvent trop tard, les aiguilles en main. KnitProof vérifie les calculs et montre le rang où ça ne tombe pas juste.]'
     locboard:
       text: '[Tout part d’un tableau Excel de gestion locative devenu trop lourd. LocBoard lira les documents des agences, tiendra les comptes à jour et préparera le récapitulatif pour les impôts.]'
-  project_card:
-    link: "[Lire cette étude de cas]"
   about:
     title: '[Qui je suis]'
     tagline: '[Développeuse depuis 2020, après quinze ans derrière la caméra.]'
@@ -57,11 +57,11 @@ en:
   article_date:
     upcoming: '[À paraître]'
   case_study:
-    back: '[Toutes les études de cas]'
-    tag: '[Étude de cas · %{period}]'
+    back: '[Toutes les réalisations]'
+    tag: '[Réalisation · %{period}]'
     takeaway: '[Ce que j’en retiens]'
-    previous: '[Étude précédente]'
-    next: '[Étude suivante]'
+    previous: '[Réalisation précédente]'
+    next: '[Réalisation suivante]'
     contact: '[Parlons de votre projet]'
   article:
     back: '[Tous les articles]'
@@ -73,7 +73,7 @@ en:
   author_card:
     title: '[À propos]'
     text: '[Je suis Isabelle Lafont, développeuse Ruby on Rails. J’aide les équipes à faire entrer l’accessibilité dans leur façon de travailler.]'
-    link: '[Lire l’étude de cas DataPass]'
+    link: '[Découvrir DataPass]'
   career:
     resume: '[Télécharger le CV en PDF]'
   need:
@@ -82,6 +82,8 @@ en:
     title: '[Parlons de votre projet.]'
     text: '[Je suis disponible pour de nouvelles missions, à distance. Racontez-moi votre projet, et voyons ensemble par où commencer.]'
     linkedin: '[Me contacter sur LinkedIn]'
+    email: '[M’écrire par mail]'
+    linkedin_too: '[Me retrouver sur LinkedIn]'
   navigation:
     skip: "[Aller au contenu]"
     main: "[Navigation principale]"

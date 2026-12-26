@@ -19,14 +19,14 @@
 
 .services__illustration {
   flex-shrink: 0;
-  width: 18.75rem;
+  width: 22.5rem;
   height: auto;
   margin-left: auto;
 }
 
 .services__needs {
   display: grid;
-  gap: 6.5rem;
+  gap: 5rem;
   margin-top: var(--section-gap);
 }
 
@@ -34,7 +34,7 @@
   .services__header { column-gap: 2rem; }
   .services__intro { gap: 1.25rem; }
   .services__illustration { width: 11.625rem; }
-  .services__needs { gap: 5.5rem; }
+  .services__needs { gap: 4rem; }
 }
 
 @media (width < 37.5rem) {
@@ -50,5 +50,5 @@
     margin-left: 0;
   }
 
-  .services__needs { gap: 4rem; }
+  .services__needs { gap: 3rem; }
 }

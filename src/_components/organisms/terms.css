@@ -5,12 +5,7 @@
   margin-top: var(--section-gap);
 }
 
-.terms__intro > * { margin: 0; }
-
-.terms__intro p {
-  margin-top: 1rem;
-  color: var(--ink-gray);
-}
+.terms h2 { margin: 0; }
 
 .terms__list { margin: 0; }
 
@@ -28,7 +23,6 @@
 
 @media (width < 64rem) {
   .terms { grid-template-columns: minmax(0, 1fr); }
-  .terms__intro p { margin-top: 0.75rem; }
 
   .terms__list div {
     grid-template-columns: 11.25rem minmax(0, 1fr);

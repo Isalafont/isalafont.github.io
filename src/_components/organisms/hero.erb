@@ -11,12 +11,7 @@
       </div>
       <div class="hero__text">
         <div class="hero__lead text-lead"><%= markdownify t("home.lead") %></div>
-        <div class="hero__actions">
-          <%= render Atoms::Button.new(text: t("home.contact"), url: "#contact", size: :large) %>
-          <% if (url = published_url("/etudes-de-cas/")) %>
-            <a class="standalone-link ui-link" href="<%= url %>"><%= t("home.case_studies") %>&nbsp;→</a>
-          <% end %>
-        </div>
+        <%= render Atoms::Button.new(text: t("home.contact"), url: "#contact", size: :large) %>
       </div>
       <%= render Atoms::Corner.new(position: :top_right) %>
       <%= render Atoms::Corner.new(position: :bottom_left) %>

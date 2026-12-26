@@ -1,22 +1,23 @@
-.anecdote {
-  padding-block: 6rem;
+.anecdote { padding-top: 4.5rem; }
+
+.anecdote__panel {
+  padding: 3rem 4rem;
   background: var(--yellow);
 }
 
 .anecdote p { margin: 0; }
 
-.anecdote .heading-page { text-wrap: balance; }
+.anecdote .heading-section { text-wrap: balance; }
 
 .anecdote span { display: block; }
-.anecdote .text-lead { margin-top: 1.75rem; }
-.anecdote .standalone-link { margin-top: 1.75rem; }
+.anecdote .text-lead { margin-top: 1rem; }
+.anecdote .standalone-link { margin-top: 1rem; }
 
 @media (width < 64rem) {
-  .anecdote { padding-block: 4.5rem; }
-  .anecdote .text-lead { margin-top: 1.5rem; }
+  .anecdote__panel { padding: 2.5rem; }
 }
 
 @media (width < 37.5rem) {
-  .anecdote { padding-block: 3.5rem; }
-  .anecdote .text-lead { margin-top: 1.25rem; }
+  .anecdote { padding-top: 3rem; }
+  .anecdote__panel { padding: 2.4375rem 1.5rem; }
 }

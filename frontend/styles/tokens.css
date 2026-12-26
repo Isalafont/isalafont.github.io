@@ -31,6 +31,7 @@
      size / line height. Weights: see typography.css. */
   --heading-page: 3.5rem; --heading-page-lh: 1.05;
   --heading-section: 2.5rem; --heading-section-lh: 1.1;
+  --heading-medium: 2rem; --heading-medium-lh: 1.1;
   --heading-tagline: 1.75rem; --heading-tagline-lh: 1.25;
   --heading-project: 1.5rem; --heading-project-lh: 1.2;
   --heading-card: 1.5rem; --heading-card-lh: 1.2;
@@ -80,6 +81,7 @@
   :root {
     --heading-page: 2.875rem;
     --heading-section: 2.125rem;
+    --heading-medium: 1.875rem;
     --side-margin: 2.5rem;
   }
 }
@@ -89,6 +91,7 @@
   :root {
     --heading-page: 2.25rem;
     --heading-section: 1.875rem;
+    --heading-medium: 1.75rem;
     --heading-tagline: 1.5rem;
     --heading-card: 1.3125rem;
     --text-lead: 1.125rem;

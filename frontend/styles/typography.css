@@ -2,6 +2,7 @@
 
 .heading-page { font: 700 var(--heading-page) / var(--heading-page-lh) var(--font-heading); }
 .heading-section { font: 700 var(--heading-section) / var(--heading-section-lh) var(--font-heading); }
+.heading-medium { font: 700 var(--heading-medium) / var(--heading-medium-lh) var(--font-heading); }
 .heading-tagline { font: 500 var(--heading-tagline) / var(--heading-tagline-lh) var(--font-heading); }
 .heading-project { font: 700 var(--heading-project) / var(--heading-project-lh) var(--font-heading); }
 .heading-card { font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading); }

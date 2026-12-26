@@ -36,6 +36,8 @@
   text-wrap: pretty;
 }
 
+.hero__lead strong { color: var(--midnight-blue); }
+
 .hero__text .button { margin-top: 1.5rem; }
 
 /* Sized in em: the font size scales the photo and its tape together */

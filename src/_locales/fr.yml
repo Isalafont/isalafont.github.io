@@ -8,9 +8,9 @@ fr:
     title: 'Développeuse senior'
     title_highlight: 'Ruby on Rails.'
     lead: |
-      J’aime comprendre comment les applications fonctionnent, pourquoi elles ne fonctionnent plus et comment les faire évoluer sans tout casser.
+      J’aime comprendre comment les applications fonctionnent, pourquoi elles ne fonctionnent plus et comment les faire évoluer <span class="highlight highlight--cyan">sans tout casser</span>.
 
-      J’accompagne aussi les équipes sur l’accessibilité numérique et j’expérimente avec les agents IA pour améliorer nos façons de développer.
+      J’accompagne aussi les équipes sur l’**accessibilité numérique** et j’expérimente avec les **agents IA**.
     contact: 'Parlons de votre projet'
     portrait: Portrait d’Isabelle Lafont
   references:

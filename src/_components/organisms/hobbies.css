@@ -63,6 +63,20 @@
   margin-top: 8.75rem;
 }
 
+/* Without the concert, the text and the street sit side by side */
+@media (width >= 37.5rem) {
+  .hobbies__photography:not(:has(.photo--magenta)) {
+    grid-template-rows: auto;
+    align-items: center;
+  }
+
+  .hobbies__photography:not(:has(.photo--magenta)) :is(.hobbies__text, .photo--yellow) {
+    grid-row: 1;
+    align-self: center;
+    margin-top: 0;
+  }
+}
+
 @media (width < 64rem) {
   .hobbies {
     gap: 4.5rem;

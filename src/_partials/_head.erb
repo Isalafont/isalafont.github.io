@@ -1,9 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title><%= title %> · <%= metadata.title %></title>
-<% if description %>
-  <meta name="description" content="<%= description %>">
-<% end %>
+<%= render PageMetadata.new(page:, metadata:) %>
 <link rel="alternate" type="application/atom+xml" title="<%= t("blog.title") %> · <%= metadata.title %>" href="<%= metadata.links.rss %>">
 <link rel="stylesheet" href="<%= asset_path :css %>">
 <script src="<%= asset_path :js %>" defer></script>

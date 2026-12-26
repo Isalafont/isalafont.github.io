@@ -1,5 +1,6 @@
 ---
 title: "Mon fournisseur d’IA a changé les règles : 37 € en un week-end, et ce que j’en ai tiré"
+meta_title: "37 € en un week-end : réduire le coût de mes agents IA"
 category: IA & Agents
 description: "Le diagnostic des 92 000 tokens par session, le routage par agent sur OpenRouter, le tri dans mes 60 crons et comment j’ai ramené la facture sous les 30 € par mois."
 meta_description: "Comment j’ai ramené le coût de mes 5 agents IA OpenClaw sous les 30 € par mois grâce au cache de contexte, au routage OpenRouter et au tri de 60 crons."

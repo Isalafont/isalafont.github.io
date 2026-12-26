@@ -1,0 +1,15 @@
+<div class="not-found container">
+  <%= render Organisms::FramedHeader.new(back_text: nil, back_url: nil, tag: t("not_found.tag")) do %>
+    <h1 class="heading-page"><%= t("not_found.title") %> <span class="highlight"><%= t("not_found.title_highlight") %></span></h1>
+    <p class="text-lead"><%= t("not_found.lead") %></p>
+    <div class="not-found__links">
+      <%= render Atoms::Button.new(text: t("not_found.home"), url: published_url("/"), size: :large) %>
+      <a class="standalone-link ui-link" href="<%= published_url("/plan-du-site/") %>"><%= t("not_found.site_map") %></a>
+    </div>
+    <div class="not-found__picture" aria-hidden="true">
+      <% %i[square circle triangle].each do |name| %>
+        <%= render Atoms::Shape.new(name:) %>
+      <% end %>
+    </div>
+  <% end %>
+</div>

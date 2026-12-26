@@ -1,0 +1,62 @@
+/* Keeps both words on one line as long as they fit */
+.not-found .highlight { display: inline-block; }
+
+.not-found__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+/* Empty frame: each shape is on its way out through a different side */
+.not-found__picture {
+  position: relative;
+  width: 15rem;
+  height: 11.25rem;
+  margin: 4rem 0 2rem 2rem;
+  border: var(--border-frame);
+}
+
+.not-found__picture .shape { position: absolute; }
+
+.not-found__picture .shape:nth-child(1) {
+  --ink: var(--cyan);
+
+  top: -2.75rem;
+  left: -2rem;
+  transform: rotate(-8deg);
+}
+
+.not-found__picture .shape:nth-child(2) {
+  --ink: var(--magenta);
+
+  top: 1.5rem;
+  right: -3.25rem;
+}
+
+.not-found__picture .shape:nth-child(3) {
+  --ink: var(--yellow);
+
+  bottom: -3rem;
+  left: 3.5rem;
+  transform: rotate(12deg);
+}
+
+/* Beside the text as soon as there is room for both */
+@media (width >= 80rem) {
+  .not-found .framed-header > :not(.corner, .not-found__picture) { max-width: 34rem; }
+
+  .not-found__picture {
+    position: absolute;
+    top: 50%;
+    right: 7.5rem;
+    margin: 0;
+    transform: translateY(-50%);
+  }
+}
+
+/* Decorative: gives way to the text on the narrowest screens */
+@media (width < 24rem) {
+  .not-found__picture { display: none; }
+}

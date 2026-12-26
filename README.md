@@ -39,6 +39,7 @@ Un article est un fichier Markdown dans `src/_posts/`, dont le nom donne l’adr
 ---
 title: Titre de l’article
 highlight: article # mots du titre à surligner, facultatif
+meta_title: Titre court # remplace le titre dans Google et les partages, facultatif
 category: Accessibilité
 description: Résumé affiché sous le titre.
 meta_description: Résumé pour les moteurs de recherche, 155 caractères au plus.
@@ -50,6 +51,16 @@ date: 2026-01-31
 Un article apparaît dans les filtres du blog d’après sa catégorie : « Accessibilité & IA » entre dans les deux. Un filtre s’affiche dès que son sujet a un article.
 
 Un brouillon se range dans `src/_posts/drafts/`, avec `published: false`, et ses images dans `src/images/drafts/`. Ces dossiers restent hors de git et du site publié.
+
+## Référencement
+
+Le titre, la description, l’adresse canonique, l’aperçu de partage et les données Schema.org de chaque page sont produits par `PageMetadata` et `StructuredData`, à partir de l’en-tête de la page :
+
+- `meta_title` : titre complet pour les moteurs de recherche. Sans lui, c’est le titre de la page suivi du nom du site ;
+- `meta_description` : 155 caractères au plus ;
+- `page_type` : type Schema.org, `WebPage` par défaut.
+
+Une nouvelle page rejoint d’elle-même `sitemap.xml`. Une page de sujet sans article en est absente et reste hors des moteurs de recherche.
 
 ## Composants
 

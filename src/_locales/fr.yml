@@ -104,6 +104,13 @@ fr:
     close: Fermer
   site_map:
     lead: 'Le plus court chemin vers la bonne page.'
+  not_found:
+    tag: 'Erreur 404'
+    title: 'Cette page est'
+    title_highlight: 'hors cadre.'
+    lead: 'L’adresse a peut-être changé, ou un lien s’est emmêlé en route. Le reste du site, lui, est bien en place.'
+    home: 'Revenir à l’accueil'
+    site_map: 'Voir le plan du site'
   footer:
     career: Mon parcours
     site_map: Plan du site

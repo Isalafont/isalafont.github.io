@@ -22,10 +22,14 @@
   .coffee__panel { padding: 2.5rem; }
 }
 
-@media (width < 37.5rem) {
+/* The text gets too narrow beside the button before the usual mobile breakpoint */
+@media (width < 43.75rem) {
   .coffee__panel {
     flex-direction: column;
     align-items: flex-start;
-    padding: 2.4375rem 1.5rem;
   }
+}
+
+@media (width < 37.5rem) {
+  .coffee__panel { padding: 2.4375rem 1.5rem; }
 }

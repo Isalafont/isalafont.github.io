@@ -1,8 +1,9 @@
-<section class="coffee">
-  <div class="container">
-    <h2 class="heading-section"><%= @coffee.title %></h2>
-    <p class="heading-tagline"><%= @coffee.lead %></p>
-    <p class="text-lead"><%= @coffee.text %></p>
+<section class="coffee container">
+  <div class="coffee__panel">
+    <div class="coffee__text">
+      <h2 class="heading-medium"><%= @coffee.title %></h2>
+      <p class="text-lead"><%= @coffee.lead %></p>
+    </div>
     <% if @links.email %>
       <%= render Atoms::Button.new(text: "#{t("coffee.email")} →", url: @links.email, variant: :inverse, size: :large) %>
     <% else %>

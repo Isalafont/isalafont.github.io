@@ -1,0 +1,11 @@
+<ul class="footer-links">
+  <% @links.each do |name, url| %>
+    <li>
+      <% if url %>
+        <a class="standalone-link" href="<%= url %>"<% if url == @page.relative_url %> aria-current="page"<% end %>><%= t("footer.#{name}") %></a>
+      <% else %>
+        <%= t("footer.#{name}") %> [adresse]
+      <% end %>
+    </li>
+  <% end %>
+</ul>

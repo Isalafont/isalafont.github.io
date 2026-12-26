@@ -1,11 +1,20 @@
+# Two rows: the logo and the contact links, then the copyright and the links about the site.
 class Organisms::Footer < Bridgetown::Component
-  def initialize(metadata:)
+  include PublishedUrl
+
+  SITE_LINKS = %w[accessibility legal_notice].freeze
+
+  def initialize(page:, metadata:)
+    @page = page
+    @site = page.site
     @metadata = metadata
   end
 
-  def links
-    return @metadata.links if Bridgetown.env.development?
+  def contact_links
+    @metadata.links.except(*SITE_LINKS)
+  end
 
-    @metadata.links.select { |_name, url| url }
+  def site_links
+    { "site_map" => published_url("/plan-du-site/") }.merge(@metadata.links.slice(*SITE_LINKS))
   end
 end

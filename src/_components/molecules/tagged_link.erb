@@ -1,0 +1,6 @@
+<div class="tagged-link">
+  <% if tag %>
+    <div class="tagged-link__tag"><%= render Atoms::Tag.new(text: tag, ink:) %></div>
+  <% end %>
+  <a class="standalone-link text-body" href="<%= @page.relative_url %>"><%= @page.data.title %></a>
+</div>

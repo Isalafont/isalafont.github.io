@@ -1,0 +1,153 @@
+.hobbies {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5.5rem;
+  padding-block: 8rem 8.5rem;
+}
+
+.hobbies :is(h2, h3, p) { margin: 0; }
+.hobbies h2 {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.hobbies__text {
+  display: grid;
+  align-content: start;
+  gap: 1.125rem;
+  max-width: 35rem;
+}
+
+.hobbies__text .text-body { color: var(--ink-gray); }
+.hobbies .hobbies__paragraphs p + p { margin-top: 1rem; }
+
+.hobbies__illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 35rem) minmax(0, 27.5rem);
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem 5rem;
+}
+
+.hobbies__illustrated img {
+  justify-self: end;
+  width: 100%;
+  height: auto;
+}
+
+/* The text comes first in the page, and shows below the concert */
+.hobbies__photography {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  grid-template-columns: minmax(0, 41.25rem) minmax(0, 21.75rem);
+  justify-content: space-between;
+  gap: 3.5rem 3.75rem;
+}
+
+.hobbies__photography .hobbies__text { grid-row: 2; }
+
+.hobbies__photography .photo--magenta {
+  --offset-x: -1.25rem;
+  --offset-y: 1.25rem;
+
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.hobbies__photography .photo--yellow {
+  --offset-x: 0.75rem;
+  --offset-y: -1.25rem;
+
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  align-self: start;
+  margin-top: 8.75rem;
+}
+
+/* Without the concert, the text and the street sit side by side */
+@media (width >= 37.5rem) {
+  .hobbies__photography:not(:has(.photo--magenta)) {
+    grid-template-rows: auto;
+    align-items: center;
+  }
+
+  .hobbies__photography:not(:has(.photo--magenta)) :is(.hobbies__text, .photo--yellow) {
+    grid-row: 1;
+    align-self: center;
+    margin-top: 0;
+  }
+}
+
+@media (width < 64rem) {
+  .hobbies {
+    gap: 4.5rem;
+    padding-block: 6rem 6.5rem;
+  }
+
+  .hobbies__text { gap: 1rem; }
+
+  .hobbies__illustrated {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 18.375rem);
+    column-gap: 2.5rem;
+  }
+
+  .hobbies__photography {
+    grid-template-columns: minmax(0, 26.5fr) minmax(0, 14fr);
+    gap: 2.75rem;
+  }
+
+  .hobbies__photography .photo--magenta {
+    --offset-x: -0.875rem;
+    --offset-y: 0.875rem;
+  }
+
+  .hobbies__photography .photo--yellow {
+    --offset-y: -0.875rem;
+
+    margin-top: 6rem;
+  }
+}
+
+@media (width < 37.5rem) {
+  .hobbies {
+    --heading-section: 1.75rem;
+
+    gap: 3.5rem;
+    padding-block: 4.5rem 5rem;
+  }
+
+  .hobbies__text { gap: 0.875rem; }
+
+  .hobbies__illustrated,
+  .hobbies__photography { grid-template-columns: minmax(0, 1fr); }
+
+  .hobbies__illustrated { row-gap: 1.5rem; }
+
+  .hobbies__illustrated img {
+    justify-self: start;
+    max-width: 18.375rem;
+  }
+
+  .hobbies__photography {
+    grid-template-rows: none;
+    gap: 2rem;
+  }
+
+  .hobbies__photography :is(.hobbies__text, .photo--magenta, .photo--yellow) {
+    grid-row: auto;
+    grid-column: 1;
+  }
+
+  .hobbies__photography :is(.photo--magenta, .photo--yellow) {
+    --offset-x: 0.75rem;
+    --offset-y: 0.75rem;
+
+    margin-right: var(--offset-x);
+  }
+
+  .hobbies__photography .photo--yellow {
+    justify-self: end;
+    width: min(14.375rem, 100%);
+    margin-top: 0;
+  }
+}

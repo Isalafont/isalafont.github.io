@@ -1,0 +1,11 @@
+<section class="career-change container">
+  <%= render Molecules::Photo.new(photo: @career_change.photo, width: 880, height: 1100, ink: :cyan) %>
+  <div class="career-change__text">
+    <h2 class="heading-section"><%= @career_change.title %></h2>
+    <p class="heading-story"><%= @career_change.lead %></p>
+    <div class="career-change__story text-body"><%= markdownify @career_change.text %></div>
+    <% if (url = published_url(@career_change.link.url)) %>
+      <a class="standalone-link ui-link" href="<%= url %>"><%= @career_change.link.text %> →</a>
+    <% end %>
+  </div>
+</section>

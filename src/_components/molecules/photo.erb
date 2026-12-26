@@ -1,0 +1,7 @@
+<div class="photo photo--<%= @ink %>" style="aspect-ratio: <%= @width %> / <%= @height %>">
+  <% if @photo.src %>
+    <img src="<%= @photo.src %>" alt="<%= @photo.alt %>" width="<%= @width %>" height="<%= @height %>">
+  <% else %>
+    <p class="text-caption"><%= @photo.placeholder %></p>
+  <% end %>
+</div>

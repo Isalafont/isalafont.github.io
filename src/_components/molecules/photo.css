@@ -1,0 +1,29 @@
+.photo {
+  --offset-x: 0.75rem;
+  --offset-y: 0.75rem;
+
+  width: 100%;
+  box-shadow: var(--offset-x) var(--offset-y) 0 var(--ink);
+}
+
+.photo--cyan { --ink: var(--cyan); }
+.photo--magenta { --ink: var(--magenta); }
+.photo--yellow { --ink: var(--yellow); }
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo p {
+  display: grid;
+  place-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 1rem;
+  border: 0.125rem dashed var(--midnight-blue);
+  background: var(--rule-light);
+  text-align: center;
+}

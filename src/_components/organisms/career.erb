@@ -29,10 +29,8 @@
         <% end %>
       </ul>
     <% end %>
-    <% [@career.languages, @career.hobbies].each do |box| %>
-      <%= render Molecules::InfoBox.new(title: box.title) do %>
-        <%= markdownify box.paragraphs.join("\n\n") %>
-      <% end %>
+    <%= render Molecules::InfoBox.new(title: @career.languages.title) do %>
+      <%= markdownify @career.languages.paragraphs.join("\n\n") %>
     <% end %>
   </div>
   <p class="career__invitation text-body"><%= @career.invitation %> <a href="<%= contact_url %>"><%= @career.invitation_link %></a>.</p>

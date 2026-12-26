@@ -15,6 +15,6 @@ class Organisms::Footer < Bridgetown::Component
   end
 
   def site_links
-    { "site_map" => published_url("/plan-du-site/") }.merge(@metadata.links.slice(*SITE_LINKS))
+    { "career" => published_url("/parcours/"), "site_map" => published_url("/plan-du-site/") }.merge(@metadata.links.slice(*SITE_LINKS))
   end
 end

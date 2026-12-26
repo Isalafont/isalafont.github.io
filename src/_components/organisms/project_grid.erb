@@ -8,6 +8,7 @@
       tag: t("case_studies.datapass.tag"),
       topics: t("case_studies.datapass.topics"),
       url: published_url("/etudes-de-cas/datapass/"),
+      link: t("case_studies.datapass.link"),
       featured: true
     ) %>
     <%= render Molecules::ProjectCard.new(
@@ -16,21 +17,24 @@
       text: t("case_studies.rgaa_skills.text"),
       tag: t("case_studies.rgaa_skills.tag"),
       ink: :cyan,
-      url: published_url("/etudes-de-cas/skills-rgaa/")
+      url: published_url("/etudes-de-cas/skills-rgaa/"),
+      link: t("case_studies.rgaa_skills.link")
     ) %>
   </div>
-  <div class="project-grid__row">
-    <%= render Molecules::ProjectCard.new(
-      title: "KnitProof",
-      heading: @heading,
-      text: t("case_studies.knitproof.text"),
-      tag: t("case_studies.in_progress")
-    ) %>
-    <%= render Molecules::ProjectCard.new(
-      title: "LocBoard",
-      heading: @heading,
-      text: t("case_studies.locboard.text"),
-      tag: t("case_studies.in_progress")
-    ) %>
-  </div>
+  <% if @in_progress %>
+    <div class="project-grid__row">
+      <%= render Molecules::ProjectCard.new(
+        title: "KnitProof",
+        heading: @heading,
+        text: t("case_studies.knitproof.text"),
+        tag: t("case_studies.in_progress")
+      ) %>
+      <%= render Molecules::ProjectCard.new(
+        title: "LocBoard",
+        heading: @heading,
+        text: t("case_studies.locboard.text"),
+        tag: t("case_studies.in_progress")
+      ) %>
+    </div>
+  <% end %>
 </div>

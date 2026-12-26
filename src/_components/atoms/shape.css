@@ -1,0 +1,14 @@
+/* The ink comes from the parent, in --ink */
+.shape {
+  display: block;
+  width: 5.25rem;
+  height: 5.25rem;
+}
+
+.shape__fill { fill: var(--ink); }
+
+.shape__outline {
+  fill: none;
+  stroke: var(--midnight-blue);
+  stroke-width: 2;
+}

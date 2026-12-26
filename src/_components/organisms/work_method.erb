@@ -1,0 +1,21 @@
+<section class="work-method container">
+  <div class="work-method__block">
+    <div class="work-method__intro">
+      <h2 class="heading-section"><%= @method.title %></h2>
+      <p class="heading-tagline"><%= @method.tagline %></p>
+      <div class="work-method__text text-card"><%= markdownify @method.text %></div>
+      <% if (url = published_url(@method.link.url)) %>
+        <a class="standalone-link ui-link" href="<%= url %>"><%= @method.link.text %> →</a>
+      <% end %>
+      <img class="work-method__illustration" src="/images/clap.svg" alt="" width="200" height="180">
+    </div>
+    <ul class="work-method__principles">
+      <% @method.principles.each do |principle| %>
+        <li>
+          <h3 class="heading-card"><%= principle.title %></h3>
+          <p class="work-method__text text-card"><%= principle.text %></p>
+        </li>
+      <% end %>
+    </ul>
+  </div>
+</section>

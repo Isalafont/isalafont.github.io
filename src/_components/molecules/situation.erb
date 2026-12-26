@@ -4,8 +4,16 @@
     <h3><%= @situation.quote %></h3>
   </div>
   <div class="situation__text text-body"><%= markdownify @situation.text %></div>
-  <div class="situation__outcome">
-    <%= render Atoms::Tag.new(text: @situation.outcome_label, ink: @ink, outlined: true) %>
-    <%= markdownify @situation.outcome %>
-  </div>
+  <% if @situation.outcome %>
+    <div class="situation__outcome">
+      <%= render Atoms::Tag.new(text: @situation.outcome_label, ink: @ink, outlined: true) %>
+      <%= markdownify @situation.outcome %>
+    </div>
+  <% end %>
+  <% if (details = @situation.details) %>
+    <div class="situation__details">
+      <h4><%= details.title %></h4>
+      <div class="situation__text text-body"><%= markdownify details.text %></div>
+    </div>
+  <% end %>
 </section>

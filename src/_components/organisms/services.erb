@@ -1,0 +1,15 @@
+<div class="services container">
+  <header class="services__header">
+    <div class="services__intro">
+      <p class="ui-eyebrow"><%= @services.title %></p>
+      <h1 class="heading-page"><%= @services.heading %> <span class="highlight"><%= @services.heading_highlight %></span></h1>
+      <p class="text-lead"><%= @services.description %></p>
+    </div>
+    <img class="services__illustration" src="/images/travailler-ensemble.svg" alt="" width="360" height="336">
+  </header>
+  <div class="services__needs">
+    <% @services.needs.each do |need| %>
+      <%= render Molecules::Need.new(need:, page: @page) %>
+    <% end %>
+  </div>
+</div>

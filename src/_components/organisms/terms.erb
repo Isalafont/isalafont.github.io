@@ -1,0 +1,11 @@
+<section class="terms container">
+  <h2 class="heading-section"><%= @terms.title %></h2>
+  <dl class="terms__list">
+    <% items.each do |item| %>
+      <div>
+        <dt class="ui-eyebrow"><%= item.label %></dt>
+        <dd class="heading-label"><%= item.value || "[à préciser]" %></dd>
+      </div>
+    <% end %>
+  </dl>
+</section>

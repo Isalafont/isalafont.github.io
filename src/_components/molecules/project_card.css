@@ -11,7 +11,13 @@
 }
 
 .project-card > * { margin: 0; }
-.project-card__text { color: var(--ink-gray); }
+.project-card__text {
+  display: grid;
+  gap: 0.5rem;
+  color: var(--ink-gray);
+}
+
+.project-card__text p { margin: 0; }
 .project-card .standalone-link { margin-top: 0.75rem; }
 
 .project-card__topics {
@@ -32,6 +38,8 @@
   background: var(--paper-tint);
 }
 
+.project-card--featured .project-card__title { font-weight: 700; }
+
 .project-card--live {
   position: relative;
   box-shadow: 0.5rem 0.5rem 0 transparent;
@@ -42,7 +50,7 @@
 .project-card--live .standalone-link { position: static; }
 .project-card--live .standalone-link::after { inset: -0.125rem; }
 
-.project-card--live:is(:hover, :has(:focus-visible)) { box-shadow: var(--shadow); }
+.project-card--live:is(.project-card--featured, :hover, :has(:focus-visible)) { box-shadow: var(--shadow); }
 
 @media (hover: none) {
   .project-card[data-reveal="shown"] { box-shadow: var(--shadow); }

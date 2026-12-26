@@ -1,0 +1,72 @@
+.opening {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: var(--section-gap);
+}
+
+.opening :is(h1, p) { margin: 0; }
+
+.opening h1 {
+  grid-column: 1 / -1;
+  max-width: 8.5em;
+  letter-spacing: -0.01em;
+}
+
+.opening__text {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  max-width: 32.5rem;
+  margin-top: 5.5rem;
+}
+
+.opening__text .heading-story { max-width: 30rem; }
+.opening__text .text-lead { color: var(--ink-gray); }
+
+/* The disk sticks out of the page margin */
+.opening__illustration {
+  justify-self: end;
+  width: calc(100% + 2.125rem);
+  max-width: 35.875rem;
+  height: auto;
+  margin-top: 2.375rem;
+  margin-right: -3.125rem;
+  rotate: 7deg;
+}
+
+@media (width < 64rem) {
+  .opening {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    column-gap: 2.25rem;
+  }
+  .opening__text { margin-top: 4rem; }
+
+  .opening__illustration {
+    width: 100%;
+    margin-top: 2.25rem;
+    margin-right: 0;
+  }
+}
+
+@media (width < 37.5rem) {
+  .opening { grid-template-columns: minmax(0, 1fr); }
+
+  .opening__illustration {
+    grid-row: 2;
+    justify-self: center;
+    width: 16.875rem;
+    max-width: 100%;
+    margin: 2.25rem 0 0;
+    rotate: 6deg;
+  }
+
+  .opening__text {
+    gap: 0.75rem;
+    margin-top: 2.25rem;
+  }
+}
+
+/* Keeps "disquettes" on one line on the narrowest screens */
+@media (width < 23.5rem) {
+  .opening h1 { font-size: 2.375rem; }
+}

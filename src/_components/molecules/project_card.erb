@@ -1,12 +1,12 @@
 <article class="<%= classes %>"<%= " data-reveal" if @url %>>
   <%= render Atoms::Tag.new(text: @tag, ink: @ink) %>
-  <<%= @heading %> class="<%= @featured ? "heading-tagline" : "heading-project" %>"><%= @title %></<%= @heading %>>
+  <<%= @heading %> class="<%= @featured ? "project-card__title heading-tagline" : "heading-project" %>"><%= @title %></<%= @heading %>>
   <% if @subtitle %>
     <p class="project-card__subtitle ui-button"><%= @subtitle %></p>
   <% end %>
-  <p class="project-card__text text-card"><%= @text %></p>
+  <div class="project-card__text text-card"><%= markdownify @text %></div>
   <% if @url %>
-    <a class="standalone-link ui-link" href="<%= @url %>" aria-label="<%= t("project_card.link") %> : <%= @title %>"><%= t("project_card.link") %> →</a>
+    <a class="standalone-link ui-link" href="<%= @url %>"><%= @link %>&nbsp;→</a>
   <% end %>
   <% if @topics.any? %>
     <ul class="project-card__topics">

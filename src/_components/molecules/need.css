@@ -1,0 +1,68 @@
+.need {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+}
+
+.need--square { --ink: var(--cyan); }
+.need--circle { --ink: var(--overprint-cyan-yellow); }
+.need--triangle { --ink: var(--magenta); }
+.need--quarter { --ink: var(--yellow); }
+
+.need :is(h2, p) { margin: 0; }
+
+.need__question,
+.need__answer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1.5rem;
+}
+
+.need__question { padding-right: 5.5rem; }
+.need__answer { padding-left: 5.5rem; }
+.need__answer p { color: var(--ink-gray); }
+
+.need__text {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.need__text strong { color: var(--midnight-blue); }
+
+.need__evidence {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  padding-left: 1.25rem;
+  border-left: 0.3125rem solid var(--ink);
+}
+
+.need__evidence .need__label { color: var(--midnight-blue); }
+
+/* The question and the answer sit side by side and swap places on every other row */
+@media (width >= 64rem) {
+  .need {
+    grid-template-columns: minmax(0, 28.75fr) minmax(0, 34.75fr);
+    column-gap: 4rem;
+  }
+
+  .need__question,
+  .need__answer {
+    gap: 1.75rem;
+    padding: 0;
+  }
+
+  .need__evidence { padding-left: 1.5rem; }
+
+  /* Aligns the answer with the question, below the shape */
+  .need:nth-child(odd) .need__answer { padding-top: 7rem; }
+
+  .need:nth-child(even) { grid-template-columns: minmax(0, 34.75fr) minmax(0, 28.75fr); }
+  .need:nth-child(even) .need__question { order: 1; }
+}
+
+@media (width < 37.5rem) {
+  .need__question { padding-right: 0; }
+  .need__answer { padding-left: 0; }
+}

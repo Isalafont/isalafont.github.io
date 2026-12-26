@@ -5,4 +5,4 @@
 
 .case-studies h2 { margin: 0; }
 
-.case-studies .project-grid { margin-top: 1.75rem; }
+.case-studies .project-grid { margin-block: 1.75rem; }

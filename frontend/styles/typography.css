@@ -1,5 +1,8 @@
 /* Text styles. "font" combines weight, size, line height and family. */
 
+.heading-poster { font: 700 var(--heading-poster) / var(--heading-poster-lh) var(--font-heading); }
+.heading-display { font: 700 var(--heading-display) / var(--heading-display-lh) var(--font-heading); }
+.heading-story { font: 500 var(--heading-story) / var(--heading-story-lh) var(--font-heading); }
 .heading-page { font: 700 var(--heading-page) / var(--heading-page-lh) var(--font-heading); }
 .heading-article { font: 700 var(--heading-article) / var(--heading-article-lh) var(--font-heading); }
 .heading-section { font: 700 var(--heading-section) / var(--heading-section-lh) var(--font-heading); }

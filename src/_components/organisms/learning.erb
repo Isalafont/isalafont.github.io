@@ -1,12 +1,12 @@
 <section class="learning">
   <div class="container">
-    <h2 class="heading-display"><%= @learning.title %></h2>
-    <p class="learning__lead heading-story"><%= @learning.lead %></p>
+    <h2 class="heading-section"><%= @learning.title %></h2>
+    <p class="learning__lead heading-tagline"><%= @learning.lead %></p>
     <div class="learning__topics">
       <% @learning.topics.each do |topic| %>
         <div class="learning__topic">
           <img src="<%= topic.illustration %>" alt="" width="300" height="220">
-          <p class="heading-story"><%= topic.lead %></p>
+          <p class="heading-tagline"><%= topic.lead %></p>
           <div class="learning__text text-body"><%= markdownify topic.text %></div>
         </div>
       <% end %>

@@ -1,7 +1,4 @@
 .first-business {
-  --heading-section: 3.5rem;
-  --heading-section-lh: 1.04;
-
   display: grid;
   grid-template-columns: minmax(0, 28.75rem) minmax(0, 35rem);
   justify-content: space-between;
@@ -11,10 +8,7 @@
 
 .first-business :is(h2, p) { margin: 0; }
 
-.first-business h2 {
-  letter-spacing: -0.01em;
-  text-wrap: balance;
-}
+.first-business h2 { text-wrap: balance; }
 
 .first-business__text {
   display: grid;
@@ -24,14 +18,8 @@
 
 .first-business .text-body { color: var(--ink-gray); }
 
-@media (width < 80rem) {
-  .first-business { --heading-section: 2.75rem; }
-}
-
 @media (width < 64rem) {
   .first-business {
-    --heading-section: 2.25rem;
-
     grid-template-columns: minmax(0, 15.625rem) minmax(0, 1fr);
     column-gap: 2.75rem;
     padding-block: 3rem 6rem;
@@ -40,8 +28,6 @@
 
 @media (width < 37.5rem) {
   .first-business {
-    --heading-section: 2.125rem;
-
     grid-template-columns: minmax(0, 1fr);
     padding-block: 4rem 4.5rem;
   }

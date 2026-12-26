@@ -22,6 +22,11 @@
   gap: 1.25rem;
 }
 
+.work-method__illustration {
+  width: 12.5rem;
+  height: auto;
+}
+
 .work-method__principles {
   margin: 0;
   padding: 0;
@@ -47,4 +52,5 @@
 
 @media (width < 37.5rem) {
   .work-method__block { padding: 2rem 1.5rem 1.5rem; }
+  .work-method__illustration { width: 8.75rem; }
 }

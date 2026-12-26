@@ -7,6 +7,7 @@
       <% if (url = published_url(@method.link.url)) %>
         <a class="standalone-link ui-link" href="<%= url %>"><%= @method.link.text %> →</a>
       <% end %>
+      <img class="work-method__illustration" src="/images/clap.svg" alt="" width="200" height="180">
     </div>
     <ul class="work-method__principles">
       <% @method.principles.each do |principle| %>

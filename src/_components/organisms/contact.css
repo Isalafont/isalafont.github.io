@@ -31,12 +31,6 @@
 .contact__text h2 { margin: 0; color: var(--paper-white); }
 .contact__text p { margin: 0.75rem 0 0; }
 
-/* Lets an email address longer than the block break */
-.contact__block .button {
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
-
 @media (width < 64rem) {
   .contact__block { padding-inline: 2.5rem; }
 }

@@ -1,0 +1,78 @@
+---
+layout: default
+title: Travailler ensemble
+navigation: 3
+heading: "Ce que je peux faire"
+heading_highlight: "avec votre équipe."
+description: "Je suis développeuse Ruby on Rails, en freelance. Voici quatre situations que je connais pour les avoir vécues, et ce que j’y ai fait."
+meta_description: "Je suis développeuse Ruby on Rails, en freelance. Voici quatre situations que je connais pour les avoir vécues, et ce que j’y ai fait."
+needs:
+  - shape: square
+    quote: "« Notre application doit évoluer, et continuer de tourner pendant ce temps. »"
+    answer: "Je développe avec Rails, Hotwire et PostgreSQL. Et je reste après la mise en production : corriger, fiabiliser les nouveautés, prévenir les utilisateurs quand un service est indisponible."
+    evidence: "En mission pour DataPass, service de la DINUM, pendant plus de quatre ans. L’application est passée d’un back Rails avec un front React à une application entièrement en Rails et Hotwire. Pendant la bascule, j’ai maintenu l’ancienne version en service tout en développant sur la nouvelle."
+    link:
+      text: "Lire la réalisation DataPass"
+      url: /etudes-de-cas/datapass/
+  - shape: circle
+    quote: "« Chaque changement doit passer par un développeur. »"
+    answer: "Quand l’équipe produit attend un développeur pour chaque ouverture ou chaque réglage, tout le monde perd du temps. Je cadre le besoin avec elle, je découpe le travail en étapes, et je construis les outils qui lui rendent la main."
+    evidence: "Sur DataPass, ouvrir une demande d’habilitation à un nouveau service passait toujours par un développeur. J’ai cadré le besoin, découpé le travail et posé les premières briques. J’ai aussi conçu et livré l’outil qui permet à l’équipe de bannir elle-même un compte qui pose un problème de sécurité."
+    link:
+      text: "Lire la réalisation DataPass"
+      url: /etudes-de-cas/datapass/
+  - shape: triangle
+    quote: "« Notre site doit être accessible, mais par où commencer ? »"
+    answer: "Je dresse l’état des lieux, je corrige ce qui bloque, et je rédige avec vous la déclaration et le plan d’action. Je suis formée à l’audit RGAA auprès d’Access42."
+    evidence: "Sur DataPass, j’ai corrigé les bases du site, puis rédigé la déclaration d’accessibilité, le schéma pluriannuel et le plan d’action. Il est public et fixe un cap jusqu’en 2028. Je suis ensuite devenue référente accessibilité pour les produits du Pôle Data."
+    link:
+      text: "Lire l’article « Rendre un site accessible quand on part de zéro »"
+      url: /blog/rendre-site-accessible-partir-de-zero/
+  - shape: quarter
+    quote: "« L’IA, d’accord, mais comment s’en servir sérieusement ? »"
+    answer: "Vos développeurs utilisent déjà un assistant de code. Je mets en place la méthode qui va avec : planifier, faire relire le code automatiquement, vérifier la sécurité, décider à quel moment un humain tranche. Et je construis les outils dont votre équipe a besoin."
+    evidence: "J’ai conçu deux skills RGAA pour assistants de code, en accès libre : le mien, et celui d’Etalab, que j’ai refondu pour les équipes du service public. Leurs garde-fous : chaque verdict s’appuie sur le texte officiel du référentiel, et ce qui n’a pas été vérifié est marqué « non testé », jamais « conforme » par défaut."
+    link:
+      text: "Lire la réalisation Skills RGAA"
+      url: /etudes-de-cas/skills-rgaa/
+work_method:
+  title: "Ma façon de travailler"
+  tagline: "Deux métiers, un même réflexe : préparer avant d’agir."
+  text: "Avant le code, j’ai passé quinze ans dans l’image et le spectacle. J’en ai gardé le goût du travail préparé."
+  link:
+    text: "En savoir plus, dans À propos"
+    url: /a-propos/
+  principles:
+    - title: "Je cadre avant de coder."
+      text: "Avant d’écrire une ligne, je passe en revue les cas d’usage et ce que la fonctionnalité va toucher ailleurs dans le produit."
+    - title: "L’accessibilité et la sécurité, dès la conception."
+      text: "Je les intègre au moment où la fonctionnalité se dessine, pas en fin de projet."
+    - title: "Je travaille avec le designer et le responsable produit."
+      text: "Une fonctionnalité se décide à plusieurs. Je pose mes questions tôt, plutôt qu’au moment de livrer."
+    - title: "Je garde la main sur ce que produit l’IA."
+      text: "Les agents écrivent, relisent et vérifient. Ce qui part en production, c’est moi qui le décide."
+terms:
+  title: "Comment on travaille ensemble"
+  text: "Le cadre, pour savoir tout de suite si ça peut coller."
+  items:
+    - label: Statut
+      value: "Freelance"
+    - label: Lieu
+      value: "À distance"
+    - label: Rythme
+      value: "Jusqu’à 4 jours par semaine"
+    - label: Disponibilité
+      value: "Dès maintenant"
+    - label: Langues
+      value: "Français, anglais professionnel"
+    - label: Format et tarif
+      value:
+locale_overrides:
+  en:
+    title: "[Travailler ensemble]"
+---
+
+<%= render Organisms::Services.new(page: resource) %>
+<%= render Organisms::WorkMethod.new(page: resource) %>
+<%= render Organisms::Terms.new(page: resource) %>
+<%= render Organisms::Contact.new(metadata: site.metadata) %>

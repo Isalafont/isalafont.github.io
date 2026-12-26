@@ -1,0 +1,16 @@
+<section class="need need--<%= @need.shape %>">
+  <div class="need__question">
+    <%= render Atoms::Shape.new(name: @need.shape.to_sym) %>
+    <h2 class="heading-section"><%= @need.quote %></h2>
+  </div>
+  <div class="need__answer">
+    <p class="text-body"><%= @need.answer %></p>
+    <div class="need__evidence">
+      <p class="need__label ui-eyebrow"><%= t("need.evidence") %></p>
+      <p class="text-card"><%= @need.evidence %></p>
+      <% if (url = published_url(@need.link.url)) %>
+        <a class="standalone-link ui-link" href="<%= url %>"><%= @need.link.text %>&nbsp;→</a>
+      <% end %>
+    </div>
+  </div>
+</section>

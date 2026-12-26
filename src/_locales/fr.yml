@@ -15,7 +15,7 @@ fr:
     references: 'Références'
     contact: 'Parlons de votre projet'
   case_studies:
-    title: 'Études de cas'
+    title: 'Réalisations'
     lead: 'Deux projets en production, deux en cours. Pour chacun : le point de départ, ce que j’ai fait, et ce que ça a changé.'
     in_progress: 'En cours'
     datapass:
@@ -79,6 +79,8 @@ fr:
     link: 'Lire l’étude de cas DataPass'
   career:
     resume: 'Télécharger le CV en PDF'
+  need:
+    evidence: 'Déjà fait'
   contact:
     title: 'Parlons de votre projet.'
     text: 'Je suis disponible pour de nouvelles missions, à distance. Racontez-moi votre projet, et voyons ensemble par où commencer.'
@@ -92,6 +94,7 @@ fr:
   footer:
     linkedin: LinkedIn
     github: GitHub
+    x: X
     rss: RSS
     email: Email
     accessibility: "Accessibilité : [niveau de conformité]"

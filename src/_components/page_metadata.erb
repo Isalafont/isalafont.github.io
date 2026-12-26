@@ -2,6 +2,7 @@
 <% if description %>
   <meta name="description" content="<%= description %>">
 <% end %>
+<meta name="author" content="<%= @metadata.title %>">
 <% if indexable?(@page) %>
   <link rel="canonical" href="<%= @page.absolute_url %>">
   <meta property="og:type" content="<%= open_graph_type %>">

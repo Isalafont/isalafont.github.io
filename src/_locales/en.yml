@@ -11,7 +11,7 @@ en:
     title_html: '[Un projet Rails, une question d’accessibilité ?<br>Parlons-en !]'
     text_html: '[<strong class="underline underline--magenta">Une application Rails à faire grandir</strong>, <strong class="underline underline--yellow">un site à rendre accessible</strong>, <strong class="underline underline--cyan">une équipe qui se met à l’IA</strong> ? Ce sont des sujets sur lesquels je peux vous accompagner.]'
     references: '[J’ai travaillé avec]'
-    contact: '[Parlons de votre projet]'
+    approach: '[Voir comment je travaille]'
   case_studies:
     title: '[Réalisations]'
     lead: '[Quelques projets sur lesquels j’ai travaillé, les problèmes qu’il a fallu résoudre et les choix techniques que j’ai faits en chemin.]'

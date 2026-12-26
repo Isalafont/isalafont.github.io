@@ -36,6 +36,14 @@
   text-wrap: pretty;
 }
 
+.hero__lead strong {
+  color: var(--midnight-blue);
+  font-weight: 600;
+}
+
+/* Inter has shorter descenders than the font of the title: the ink goes down to cross the letters at the same height */
+.hero__lead .highlight { --lift: 0.062em; }
+
 .hero__text .button { margin-top: 1.5rem; }
 
 /* Sized in em: the font size scales the photo and its tape together */
@@ -95,10 +103,15 @@
 }
 
 @media (width < 37.5rem) {
-  .hero { margin-top: 1.75rem; }
+  .hero { margin-top: 1rem; }
 
   /* The side padding shrinks on the narrowest screens to keep long words whole */
-  .hero__frame { padding: 2rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem; }
+  .hero__frame {
+    row-gap: 0.5rem;
+    padding: 1.5rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem;
+  }
+
+  .hero__text .button { margin-top: 1.25rem; }
 }
 
 /* The four angles slide into place on load, then step aside for a moment on hover.

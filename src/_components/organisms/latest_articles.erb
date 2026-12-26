@@ -1,5 +1,5 @@
 <section class="latest-articles container">
-  <h2 class="heading-section"><%= t("latest_articles.title") %></h2>
+  <h2 class="heading-medium"><%= t("latest_articles.title") %></h2>
   <div class="latest-articles__list">
     <% articles.each do |article| %>
       <%= render Molecules::ArticleRow.new(article:) %>

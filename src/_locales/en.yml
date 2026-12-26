@@ -3,15 +3,15 @@ en:
   home:
     tagline: "[Hey, moi c’est Isabelle !]"
     title: '[Développeuse senior]'
-    title_highlight: '[Ruby on Rails.]'
-    lead: |
-      [J’aime comprendre comment les choses fonctionnent. Et j’aime encore plus imaginer comment les améliorer.]
-
-      [J’accompagne aussi les équipes sur l’<strong class="highlight highlight--magenta">accessibilité numérique</strong> et j’expérimente avec les <strong class="highlight highlight--cyan">agents IA</strong>.]
-    contact: '[Parlons de votre projet]'
+    title_keywords: '[Ruby on Rails,]'
+    title_highlight: '[l’accessibilité en plus.]'
+    lead: '[Je cadre avant de coder, j’intègre l’accessibilité dès le départ et j’expérimente avec les agents IA.]'
     portrait: "[Portrait d’Isabelle Lafont]"
-  references:
-    title: '[J’ai travaillé avec]'
+  offer:
+    title_html: '[Un projet Rails, une question d’accessibilité ?<br>Parlons-en !]'
+    text_html: '[<strong class="underline underline--magenta">Une application Rails à faire grandir</strong>, <strong class="underline underline--yellow">un site à rendre accessible</strong>, <strong class="underline underline--cyan">une équipe qui se met à l’IA</strong> ? Ce sont des sujets sur lesquels je peux vous accompagner.]'
+    references: '[J’ai travaillé avec]'
+    contact: '[Parlons de votre projet]'
   case_studies:
     title: '[Réalisations]'
     lead: '[Quelques projets sur lesquels j’ai travaillé, les problèmes qu’il a fallu résoudre et les choix techniques que j’ai faits en chemin.]'

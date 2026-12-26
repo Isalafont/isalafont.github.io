@@ -1,0 +1,52 @@
+.offer {
+  margin-top: var(--section-gap);
+  padding-top: var(--section-padding-top);
+}
+
+.offer h2 { margin: 0; }
+
+.offer__text {
+  max-width: 56.25rem;
+  margin: 1.25rem 0 0;
+  color: var(--ink-gray);
+}
+
+.offer__text strong {
+  color: var(--midnight-blue);
+  font-weight: 600;
+}
+
+.offer__references {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.875rem 1.5rem;
+  margin: 2.5rem 0;
+  padding: 1.625rem 3.5rem;
+  background: var(--paper-tint);
+  color: var(--ink-gray);
+  font: 700 1.25rem / normal var(--font-heading);
+  letter-spacing: -0.01em;
+  list-style: none;
+}
+
+.offer__references li {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+/* The frame of the opening already leaves room above the title */
+@media (width < 64rem) {
+  .offer { padding-top: 0; }
+  .offer__references { padding-inline: 2.5rem; }
+}
+
+@media (width < 37.5rem) {
+  .offer__references {
+    justify-content: flex-start;
+    column-gap: 0.875rem;
+    padding-inline: 1.5rem;
+    font-size: 1.125rem;
+  }
+}

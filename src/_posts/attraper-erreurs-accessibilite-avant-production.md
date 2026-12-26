@@ -49,4 +49,4 @@ L’accessibilité cesse d’être une étape de fin de projet. Elle entre dans 
 - L’audit humain porte sur ce que seul un humain peut juger.
 - L’équipe apprend le référentiel en le pratiquant, correction après correction.
 
-Le RGAA 5 est sorti en décembre 2026 : la prochaine étape est d’adapter ces outils à cette nouvelle version et d’élargir mon propre skill à tous les projets, au-delà du DSFR. Le chantier continue.
+Le RGAA 5 est sorti en version bêta en décembre 2026 : la prochaine étape est d’adapter ces outils à cette nouvelle version et d’élargir mon propre skill à tous les projets, au-delà du DSFR. Le chantier continue.

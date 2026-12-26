@@ -25,7 +25,7 @@ en:
         - '[Service public]'
     rgaa_skills:
       tag: '[Outils IA]'
-      text: '[Vérifier l’accessibilité d’un site, ce sont 106 critères à passer en revue. J’ai construit mon propre skill pour accompagner ce travail, et refondu celui d’Etalab, pensé pour les équipes du service public : DSFR, React et Ruby on Rails. Prochaine étape : le RGAA 5, sorti en décembre 2026, et un skill qui serve tous les projets, au-delà du DSFR.]'
+      text: '[Vérifier l’accessibilité d’un site, ce sont 106 critères à passer en revue. J’ai construit mon propre skill pour accompagner ce travail, et refondu celui d’Etalab, pensé pour les équipes du service public : DSFR, React et Ruby on Rails. Prochaine étape : le RGAA 5, sorti en version bêta en décembre 2026, et un skill qui serve tous les projets, au-delà du DSFR.]'
     knitproof:
       text: '[Dans un patron de tricot, une erreur de calcul se découvre souvent trop tard, les aiguilles en main. KnitProof vérifie les calculs et montre le rang où ça ne tombe pas juste.]'
     locboard:

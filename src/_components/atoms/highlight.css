@@ -1,10 +1,11 @@
-/* Band of ink under a few words of a title, shifted to the right on every line */
+/* Band of ink under a few words, shifted to the right on every line */
 .highlight {
   --ink: var(--yellow);
+  --lift: 0.113em;
 
   margin-right: -0.14em;
   padding-right: 0.14em;
-  background: linear-gradient(var(--ink), var(--ink)) 0.14em calc(100% - 0.113em) / 100% 0.3em no-repeat;
+  background: linear-gradient(var(--ink), var(--ink)) 0.14em calc(100% - var(--lift)) / 100% 0.3em no-repeat;
   box-decoration-break: clone;
 }
 

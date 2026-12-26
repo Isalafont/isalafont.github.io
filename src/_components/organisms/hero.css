@@ -41,6 +41,9 @@
   font-weight: 600;
 }
 
+/* Inter has shorter descenders than the font of the title: the ink goes down to cross the letters at the same height */
+.hero__lead .highlight { --lift: 0.062em; }
+
 .hero__text .button { margin-top: 1.5rem; }
 
 /* Sized in em: the font size scales the photo and its tape together */

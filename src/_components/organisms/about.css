@@ -1,8 +1,11 @@
 .about { margin-top: calc(var(--section-gap) + var(--section-padding-top)); }
 
+/* The illustration moves below the text when it would get too narrow beside it */
 .about__panel {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 2.5rem;
   padding: 3.5rem 4rem;
   background: var(--paper-tint);
@@ -10,7 +13,7 @@
 
 .about__text {
   display: flex;
-  flex: 1;
+  flex: 1 1 19rem;
   flex-direction: column;
   align-items: flex-start;
   gap: 1.25rem;
@@ -28,8 +31,8 @@
 .about__story p { margin: 0; }
 
 .about__illustration {
-  flex-shrink: 0;
   width: 18rem;
+  max-width: 90%;
   height: auto;
   margin-right: 1rem;
   rotate: 7deg;
@@ -46,14 +49,9 @@
 
 @media (width < 37.5rem) {
   .about__panel {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 2rem;
+    row-gap: 2rem;
     padding: 2.4375rem 1.5rem;
   }
 
-  .about__illustration {
-    align-self: center;
-    max-width: 90%;
-  }
+  .about__text { flex-basis: 100%; }
 }

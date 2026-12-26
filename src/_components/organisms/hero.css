@@ -4,6 +4,9 @@
   overflow-x: clip;
 }
 
+/* Container queries in rem also follow a text size enlarged by the reader */
+.hero > .container { container-type: inline-size; }
+
 /* The portrait sits beside both blocks of text */
 .hero__frame {
   display: grid;
@@ -16,6 +19,9 @@
 
 .hero__titles > * { margin: 0; }
 .hero__titles h1 { margin-top: 1.25rem; }
+
+/* Stays on one line as long as it fits */
+.hero__keywords { display: inline-block; }
 
 .hero__text { grid-column: 1; }
 
@@ -72,17 +78,20 @@
 }
 
 @media (width < 64rem) {
+  .hero__titles h1 { text-wrap: balance; }
+}
+
+@container (width < 47rem) {
   .hero__frame {
     column-gap: 2rem;
     padding-inline: 2.5rem;
   }
 
-  .hero__titles h1 { text-wrap: balance; }
   .hero__portrait { font-size: 1.2rem; }
 }
 
 /* The portrait moves between the title and the text when the longest word would no longer fit beside it */
-@media (width < 46rem) {
+@container (width < 40rem) {
   .hero__frame { grid-template-columns: minmax(0, 1fr); }
 
   .hero__portrait {
@@ -92,8 +101,10 @@
 }
 
 @media (width < 37.5rem) {
+  .hero { margin-top: 1.75rem; }
+
   /* The side padding shrinks on the narrowest screens to keep long words whole */
-  .hero__frame { padding: 2.4375rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem; }
+  .hero__frame { padding: 2rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem; }
 }
 
 /* The four angles slide into place on load, then step aside for a moment on hover.

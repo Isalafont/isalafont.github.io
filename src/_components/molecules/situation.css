@@ -24,6 +24,8 @@
   color: var(--ink-gray);
 }
 
+.situation__text p + p { margin-top: 0.75rem; }
+
 .situation__outcome {
   display: flex;
   align-items: flex-start;

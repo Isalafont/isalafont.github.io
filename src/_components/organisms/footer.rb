@@ -2,7 +2,7 @@
 class Organisms::Footer < Bridgetown::Component
   include PublishedUrl
 
-  SITE_LINKS = %w[legal_notice accessibility].freeze
+  SITE_LINKS = %w[rss legal_notice accessibility].freeze
 
   def initialize(page:, metadata:)
     @page = page
@@ -15,6 +15,6 @@ class Organisms::Footer < Bridgetown::Component
   end
 
   def site_links
-    @metadata.links.slice(*SITE_LINKS).merge("site_map" => published_url("/plan-du-site/"))
+    { "site_map" => published_url("/plan-du-site/") }.merge(@metadata.links.slice(*SITE_LINKS))
   end
 end

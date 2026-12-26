@@ -23,7 +23,7 @@
 .opening__text .heading-story { max-width: 30rem; }
 .opening__text .text-lead { color: var(--ink-gray); }
 
-/* The disk sticks out of the page margin */
+/* The disk sticks out of the page margin, and is scaled down to keep space around it */
 .opening__illustration {
   justify-self: end;
   width: calc(100% + 2.125rem);
@@ -32,6 +32,7 @@
   margin-top: 2.375rem;
   margin-right: -3.125rem;
   rotate: 7deg;
+  scale: 0.85;
 }
 
 @media (width < 64rem) {

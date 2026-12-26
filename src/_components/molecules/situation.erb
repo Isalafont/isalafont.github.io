@@ -8,4 +8,10 @@
     <%= render Atoms::Tag.new(text: @situation.outcome_label, ink: @ink, outlined: true) %>
     <%= markdownify @situation.outcome %>
   </div>
+  <% if (details = @situation.details) %>
+    <div class="situation__details">
+      <h4><%= details.title %></h4>
+      <div class="situation__text text-body"><%= markdownify details.text %></div>
+    </div>
+  <% end %>
 </section>

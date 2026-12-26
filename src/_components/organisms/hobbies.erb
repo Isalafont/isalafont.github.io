@@ -11,7 +11,7 @@
   <div class="hobbies__photography">
     <div class="hobbies__text">
       <h3 class="heading-section"><%= @hobbies.photography.title %></h3>
-      <p class="text-body"><%= @hobbies.photography.text %></p>
+      <div class="hobbies__paragraphs text-body"><%= markdownify @hobbies.photography.text %></div>
     </div>
     <%= render Molecules::Photo.new(photo: @hobbies.photography.concert, width: 1320, height: 880, ink: :magenta) %>
     <%= render Molecules::Photo.new(photo: @hobbies.photography.street, width: 700, height: 1050, ink: :yellow) %>

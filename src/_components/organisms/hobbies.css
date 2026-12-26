@@ -19,6 +19,7 @@
 }
 
 .hobbies__text .text-body { color: var(--ink-gray); }
+.hobbies .hobbies__paragraphs p + p { margin-top: 1rem; }
 
 .hobbies__illustrated {
   display: grid;

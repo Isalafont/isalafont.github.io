@@ -1,8 +1,8 @@
-# Two rows: the logo and the contact links, then the copyright and the links about the site.
+# Two rows: the logo, the career and the contact links, then the copyright and the links about the site.
 class Organisms::Footer < Bridgetown::Component
   include PublishedUrl
 
-  SITE_LINKS = %w[accessibility legal_notice].freeze
+  SITE_LINKS = %w[legal_notice accessibility].freeze
 
   def initialize(page:, metadata:)
     @page = page
@@ -11,10 +11,10 @@ class Organisms::Footer < Bridgetown::Component
   end
 
   def contact_links
-    @metadata.links.except(*SITE_LINKS)
+    { "career" => published_url("/parcours/") }.merge(@metadata.links.except(*SITE_LINKS))
   end
 
   def site_links
-    { "career" => published_url("/parcours/"), "site_map" => published_url("/plan-du-site/") }.merge(@metadata.links.slice(*SITE_LINKS))
+    @metadata.links.slice(*SITE_LINKS).merge("site_map" => published_url("/plan-du-site/"))
   end
 end

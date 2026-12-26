@@ -36,13 +36,7 @@
   text-wrap: pretty;
 }
 
-.hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1.5rem 2rem;
-  margin-top: 1.5rem;
-}
+.hero__text .button { margin-top: 1.5rem; }
 
 /* Sized in em: the font size scales the photo and its tape together */
 .hero__portrait {

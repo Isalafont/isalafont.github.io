@@ -31,12 +31,6 @@
 .contact__text h2 { margin: 0; color: var(--paper-white); }
 .contact__text p { margin: 0.75rem 0 0; }
 
-/* Keeps words whole, and only breaks one longer than the block */
-.contact__block .button {
-  max-width: 100%;
-  overflow-wrap: break-word;
-}
-
 @media (width < 64rem) {
   .contact__block { padding-inline: 2.5rem; }
 }

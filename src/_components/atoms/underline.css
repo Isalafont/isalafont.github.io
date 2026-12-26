@@ -5,5 +5,5 @@
   text-underline-offset: 0.1875rem;
 }
 
-.underline--yellow { text-decoration-color: var(--yellow); }
+.underline--magenta { text-decoration-color: var(--magenta); }
 .underline--cyan { text-decoration-color: var(--cyan); }

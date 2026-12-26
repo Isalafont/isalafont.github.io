@@ -39,6 +39,12 @@
 
 .contact__links .standalone-link { color: var(--paper-white); }
 
+/* Lets an email address longer than the block break */
+.contact__block .button {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 @media (width < 64rem) {
   .contact__block { padding-inline: 2.5rem; }
 }

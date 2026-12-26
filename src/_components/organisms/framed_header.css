@@ -42,3 +42,8 @@
 @media (width < 37.5rem) {
   .framed-header { padding: 2rem min(1.25rem, 10vw - 0.9375rem) 8rem; }
 }
+
+/* Enlarged text on a small screen would run over the corners, which are decorative */
+@media (width < 20rem) {
+  .framed-header .corner { display: none; }
+}

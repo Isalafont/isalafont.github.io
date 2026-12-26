@@ -1,4 +1,17 @@
 title: Isabelle Lafont
+job_title: Développeuse senior Ruby on Rails
+topics:
+  - Ruby on Rails
+  - Accessibilité numérique
+  - Agents IA
+portrait: /images/portrait.jpg
+
+# Shown when a page is shared on a social network
+share_image:
+  src: /images/partage.jpg
+  width: 1200
+  height: 630
+  alt: "Portrait d’Isabelle Lafont, développeuse senior Ruby on Rails. Accessibilité numérique et agents IA."
 
 # A link without a URL is not published. In development, it shows up followed by "[adresse]".
 links:

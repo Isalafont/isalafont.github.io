@@ -1,5 +1,6 @@
 ---
 title: "Cadrer avant de coder : pourquoi je ne pars plus d’un ticket flou"
+meta_title: "Cadrer avant de coder : ne plus partir d’un ticket flou"
 category: IA & Produit
 description: "Ce que coûte la dette de décision, comment faire émerger les angles morts d’un ticket flou avec Claude et les trois situations que ça débloque avant d’ouvrir l’éditeur."
 meta_description: "Éviter les allers-retours et la dette de décision : comment utiliser Claude pour lever les angles morts d’un ticket flou avant d’écrire une ligne de code."

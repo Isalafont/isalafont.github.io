@@ -21,28 +21,31 @@
 }
 
 .opening__text .heading-story { max-width: 30rem; }
-.opening__text .text-lead { color: var(--ink-gray); }
+.opening__text .text-lead {
+  color: var(--ink-gray);
+  text-wrap: pretty;
+}
 
 /* The disk sticks out of the page margin */
 .opening__illustration {
   justify-self: end;
-  width: calc(100% + 2.125rem);
-  max-width: 35.875rem;
+  width: 100%;
+  max-width: 26.875rem;
   height: auto;
-  margin-top: 2.375rem;
-  margin-right: -3.125rem;
+  margin-top: 2.75rem;
+  margin-right: -2rem;
   rotate: 7deg;
 }
 
 @media (width < 64rem) {
   .opening {
-    grid-template-columns: 17rem minmax(0, 1fr);
+    grid-template-columns: minmax(0, 22fr) minmax(0, 19fr);
     column-gap: 2.25rem;
   }
   .opening__text { margin-top: 4rem; }
 
   .opening__illustration {
-    width: 100%;
+    align-self: center;
     margin-top: 2.25rem;
     margin-right: 0;
   }
@@ -54,7 +57,7 @@
   .opening__illustration {
     grid-row: 2;
     justify-self: center;
-    width: 16.875rem;
+    width: 13.5rem;
     max-width: 100%;
     margin: 2.25rem 0 0;
     rotate: 6deg;

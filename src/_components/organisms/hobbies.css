@@ -29,13 +29,10 @@
   gap: 2rem 5rem;
 }
 
-/* Scaled down to keep space around the drawings */
 .hobbies__illustrated img {
   justify-self: end;
   width: 100%;
   height: auto;
-  scale: 0.78;
-  transform-origin: right;
 }
 
 /* The text comes first in the page, and shows below the concert */
@@ -129,7 +126,6 @@
   .hobbies__illustrated img {
     justify-self: start;
     max-width: 18.375rem;
-    transform-origin: left;
   }
 
   .hobbies__photography {

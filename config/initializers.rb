@@ -1,7 +1,7 @@
 # Options: https://www.bridgetownrb.com/docs/configuration/options
 Bridgetown.configure do
   template_engine "erb"
-  url "https://isalafont.github.io"
+  url "https://isabellelafont.com"
 
   # English stays in development only until it is translated
   available_locales Bridgetown.env.development? ? [:fr, :en] : [:fr]

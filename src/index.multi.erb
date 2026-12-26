@@ -10,8 +10,8 @@ locale_overrides:
 ---
 
 <%= render Organisms::Hero.new %>
-<%= render Organisms::References.new %>
+<%= render Organisms::Offer.new %>
 <%= render Organisms::CaseStudies.new(page: resource) %>
 <%= render Organisms::About.new(page: resource) %>
 <%= render Organisms::LatestArticles.new(page: resource) %>
-<%= render Organisms::Contact.new(metadata: site.metadata) %>
+<%= render Organisms::Contact.new(metadata: site.metadata, title_style: "heading-medium") %>

@@ -1,7 +1,7 @@
 <section class="contact container" id="contact">
   <div class="contact__block" data-reveal>
     <div class="contact__text">
-      <h2 class="heading-section"><%= t("contact.title") %></h2>
+      <h2 class="<%= @title_style %>"><%= t("contact.title") %></h2>
       <p class="text-body"><%= t("contact.text") %></p>
     </div>
     <% if @links.email %>

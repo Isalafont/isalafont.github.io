@@ -1,5 +1,5 @@
 <section class="case-studies container">
-  <h2 class="heading-section"><%= t("case_studies.title") %></h2>
+  <h2 class="heading-medium"><%= t("case_studies.title") %></h2>
   <%= render Organisms::ProjectGrid.new(page: @page, heading: :h3, in_progress: false) %>
   <% if (url = published_url("/etudes-de-cas/")) %>
     <a class="standalone-link ui-link" href="<%= url %>"><%= t("case_studies.all") %>&nbsp;→</a>

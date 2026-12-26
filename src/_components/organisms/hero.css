@@ -7,53 +7,42 @@
 /* Container queries in rem also follow a text size enlarged by the reader */
 .hero > .container { container-type: inline-size; }
 
-/* The portrait sits beside both blocks of text */
+/* The portrait sits beside the title */
 .hero__frame {
   display: grid;
   grid-template-columns: minmax(0, 40rem) auto;
   justify-content: start;
-  gap: 1.25rem 3.5rem;
+  gap: 1.75rem 3.5rem;
   position: relative;
   padding: 3.5rem 4rem 6rem;
 }
 
 .hero__titles > * { margin: 0; }
-.hero__titles h1 { margin-top: 1.25rem; }
+
+/* Keeps each part of the title on its own line */
+.hero__titles h1 {
+  max-width: 11.5em;
+  margin-top: 1.25rem;
+}
 
 /* Stays on one line as long as it fits */
 .hero__keywords { display: inline-block; }
 
-.hero__text { grid-column: 1; }
-
 .hero__lead {
-  display: grid;
-  gap: 0.75rem;
-  color: var(--ink-gray);
-}
-
-.hero__lead p {
+  grid-column: 1 / -1;
+  max-width: 45rem;
   margin: 0;
+  color: var(--ink-gray);
   text-wrap: pretty;
 }
 
-.hero__lead strong {
-  color: var(--midnight-blue);
-  font-weight: 600;
-}
-
-/* Inter has shorter descenders than the font of the title: the ink goes down to cross the letters at the same height */
-.hero__lead .highlight { --lift: 0.062em; }
-
-.hero__text .button { margin-top: 1.5rem; }
-
 /* Sized in em: the font size scales the photo and its tape together */
 .hero__portrait {
-  grid-row: span 2;
   align-self: center;
   position: relative;
   width: 10.4125em;
   height: 13.0688em;
-  font-size: 1.5rem;
+  font-size: 1.25rem;
 }
 
 .hero__photo {
@@ -79,39 +68,36 @@
   transform: rotate(-3deg);
 }
 
-@media (width < 64rem) {
-  .hero__titles h1 { text-wrap: balance; }
-}
-
-@container (width < 47rem) {
+/* Beside the title, the portrait would push "senior" to a line of its own: it sits beside the text instead */
+@container (width < 63rem) {
   .hero__frame {
+    grid-template-columns: minmax(0, 1fr) auto;
     column-gap: 2rem;
     padding-inline: 2.5rem;
   }
 
-  .hero__portrait { font-size: 1.2rem; }
+  .hero__titles { grid-column: 1 / -1; }
+
+  .hero__lead {
+    grid-row: 2;
+    grid-column: 1;
+    align-self: center;
+  }
 }
 
-/* The portrait moves between the title and the text when the longest word would no longer fit beside it */
-@container (width < 40rem) {
+/* The portrait moves between the title and the text when there is no more room beside them */
+@container (width < 35rem) {
   .hero__frame { grid-template-columns: minmax(0, 1fr); }
-
-  .hero__portrait {
-    grid-row: auto;
-    font-size: 1rem;
-  }
+  .hero__portrait { font-size: 1rem; }
+  .hero__lead { grid-row: auto; }
 }
 
 @media (width < 37.5rem) {
-  .hero { margin-top: 1rem; }
-
   /* The side padding shrinks on the narrowest screens to keep long words whole */
   .hero__frame {
-    row-gap: 0.5rem;
-    padding: 1.5rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem;
+    row-gap: 1.25rem;
+    padding: 2.4375rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem;
   }
-
-  .hero__text .button { margin-top: 1.25rem; }
 }
 
 /* The four angles slide into place on load, then step aside for a moment on hover.

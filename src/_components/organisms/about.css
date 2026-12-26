@@ -31,10 +31,10 @@
 .about__story p { margin: 0; }
 
 .about__illustration {
-  width: 18rem;
+  width: 13.5rem;
   max-width: 90%;
   height: auto;
-  margin-right: 1rem;
+  margin-inline: 2.25rem 3.25rem;
   rotate: 7deg;
 }
 
@@ -42,8 +42,8 @@
   .about__panel { padding-inline: 2.5rem; }
 
   .about__illustration {
-    width: 13.5rem;
-    margin-right: 0;
+    width: 10.5rem;
+    margin-inline: 1.5rem;
   }
 }
 
@@ -54,4 +54,9 @@
   }
 
   .about__text { flex-basis: 100%; }
+
+  .about__illustration {
+    width: 9rem;
+    margin-inline: 0;
+  }
 }

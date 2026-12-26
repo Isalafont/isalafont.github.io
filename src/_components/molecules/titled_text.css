@@ -7,7 +7,6 @@
 }
 
 .titled-text > * { margin: 0; }
-.titled-text h2 { font: 700 1.75rem / 1.15 var(--font-heading); }
 .titled-text p { color: var(--ink-gray); }
 
 @media (width < 64rem) {

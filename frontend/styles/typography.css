@@ -1,13 +1,11 @@
 /* Text styles. "font" combines weight, size, line height and family. */
 
 .heading-page { font: 700 var(--heading-page) / var(--heading-page-lh) var(--font-heading); }
-.heading-article { font: 700 var(--heading-article) / var(--heading-article-lh) var(--font-heading); }
 .heading-section { font: 700 var(--heading-section) / var(--heading-section-lh) var(--font-heading); }
 .heading-tagline { font: 500 var(--heading-tagline) / var(--heading-tagline-lh) var(--font-heading); }
 .heading-project { font: 700 var(--heading-project) / var(--heading-project-lh) var(--font-heading); }
 .heading-card { font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading); }
 .heading-brand { font: 700 var(--heading-brand) / var(--heading-brand-lh) var(--font-heading); }
-.heading-related { font: 500 var(--heading-related) / var(--heading-related-lh) var(--font-heading); }
 .heading-label { font: 500 var(--heading-label) / var(--heading-label-lh) var(--font-heading); }
 
 .text-lead { font: 400 var(--text-lead) / var(--text-lead-lh) var(--font-body); }

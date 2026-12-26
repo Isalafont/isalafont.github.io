@@ -38,8 +38,6 @@
   background: var(--paper-tint);
 }
 
-.project-card--featured .project-card__title { font-weight: 700; }
-
 .project-card--live {
   position: relative;
   box-shadow: 0.5rem 0.5rem 0 transparent;

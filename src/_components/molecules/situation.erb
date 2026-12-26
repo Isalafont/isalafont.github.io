@@ -1,7 +1,7 @@
 <section class="situation">
   <div class="situation__quote">
     <%= render Atoms::Bullet.new(ink: @ink) %>
-    <h3><%= @situation.quote %></h3>
+    <h3 class="heading-card"><%= @situation.quote %></h3>
   </div>
   <div class="situation__text text-body"><%= markdownify @situation.text %></div>
   <% if @situation.outcome %>
@@ -12,7 +12,7 @@
   <% end %>
   <% if (details = @situation.details) %>
     <div class="situation__details">
-      <h4><%= details.title %></h4>
+      <h4 class="heading-label"><%= details.title %></h4>
       <div class="situation__text text-body"><%= markdownify details.text %></div>
     </div>
   <% end %>

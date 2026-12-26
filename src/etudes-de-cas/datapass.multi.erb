@@ -41,9 +41,7 @@ situations:
 
       Avec l’équipe produit, j’ai identifié ce qu’elle devait pouvoir modifier en autonomie. J’ai ensuite conçu et développé un système de configuration en base de données, accompagné d’une interface d’administration.
 
-      Restait une question assez intéressante : comment changer la manière dont les formulaires sont construits sans perturber ceux qui fonctionnent déjà ?
-
-      J’ai fait évoluer l’architecture pour permettre aux deux systèmes de cohabiter en production et de migrer les formulaires un à un.
+      La difficulté était de faire évoluer cette architecture sans perturber les formulaires déjà en service. J’ai donc fait cohabiter les deux systèmes en production pour permettre une migration progressive, formulaire par formulaire.
     outcome_label: Ce que ça change
     outcome: "L’avantage de cette approche ? Pouvoir mettre le nouveau système en production sans attendre d’avoir migré le dernier formulaire."
   - quote: "« Il faut que le service tienne, tous les jours. »"

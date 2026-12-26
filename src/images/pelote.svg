@@ -1,6 +1,6 @@
 <svg width="420" height="360" viewBox="0 0 420 360" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M70 20L84 12L330 322L316 332Z" fill="#FFD200" style="mix-blend-mode:multiply"/>
-<path d="M352 22L338 14L96 318L110 328Z" fill="#FFD200" style="mix-blend-mode:multiply"/>
+<path transform="translate(78 20) rotate(51.7)" d="M14 -7H342L400 0L342 7H14ZM15 0A15 15 0 1 1 -15 0A15 15 0 1 1 15 0Z" fill="#FFD200" style="mix-blend-mode:multiply"/>
+<path transform="translate(344 20) rotate(128.0)" d="M14 -7H338L396 0L338 7H14ZM15 0A15 15 0 1 1 -15 0A15 15 0 1 1 15 0Z" fill="#FFD200" style="mix-blend-mode:multiply"/>
 <circle cx="206" cy="176" r="120" fill="#FF2E93" style="mix-blend-mode:multiply"/>
 <path d="M206 56A120 120 0 0 1 206 296Z" fill="#00B8FF" style="mix-blend-mode:multiply"/>
 <g stroke="#14152B" stroke-width="4">

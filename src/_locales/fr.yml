@@ -21,7 +21,10 @@ fr:
     datapass:
       tag: '2022 – 2026'
       subtitle: 'En mission pour DataPass, service de la DINUM'
-      text: 'Un service qui permet aux organisations de demander l’accès aux données de l’administration. J’ai participé à sa refonte en Rails et Hotwire, à l’évolution de son architecture et à l’amélioration de son accessibilité et de sa sécurité.'
+      text: |
+        Comment refondre une application tout en continuant à la faire évoluer pour les équipes qui l’utilisent au quotidien ?
+
+        C’est l’un des défis sur lesquels j’ai travaillé, avec Rails, Hotwire et une attention particulière portée à l’accessibilité et à la sécurité.
       link: 'Découvrir DataPass'
       topics:
         - 'Rails'
@@ -82,8 +85,8 @@ fr:
   need:
     evidence: 'Déjà fait'
   contact:
-    title: 'Parlons de votre projet.'
-    text: 'Je suis disponible pour de nouvelles missions, à distance. Racontez-moi votre projet, et voyons ensemble par où commencer.'
+    title: 'On en discute ?'
+    text: 'Vous avez un projet en tête, une application à faire évoluer ou simplement quelques questions ? Écrivez-moi, même si tout n’est pas encore très bien défini.'
     linkedin: 'Me contacter sur LinkedIn'
     email: 'M’écrire par mail'
     linkedin_too: 'Me retrouver sur LinkedIn'

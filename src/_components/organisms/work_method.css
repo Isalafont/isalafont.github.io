@@ -23,7 +23,7 @@
 }
 
 .work-method__illustration {
-  width: 12.5rem;
+  width: 11rem;
   height: auto;
 }
 
@@ -52,5 +52,5 @@
 
 @media (width < 37.5rem) {
   .work-method__block { padding: 2rem 1.5rem 1.5rem; }
-  .work-method__illustration { width: 8.75rem; }
+  .work-method__illustration { width: 7.75rem; }
 }

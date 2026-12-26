@@ -23,9 +23,11 @@ needs:
     answer: |
       Quand une équipe produit a besoin de passer par le code pour modifier un formulaire ou un paramètre métier, je commence par regarder ce qu’on pourrait lui permettre de gérer elle-même. Et comment lui donner cette autonomie sans fragiliser l’application.
     evidence: |
-      Sur DataPass, la création de nouveaux formulaires d’habilitation nécessitait de modifier des fichiers de configuration et de déployer l’application.
+      Sur DataPass, ajouter un nouveau formulaire d’habilitation nécessitait de modifier des fichiers YAML et de déployer l’application.
 
-      J’ai travaillé sur une architecture permettant de gérer ces configurations depuis une interface d’administration, tout en maintenant la compatibilité avec les formulaires existants.
+      J’ai travaillé sur la migration de ces configurations vers une base de données et sur une interface permettant à l’équipe produit de les administrer directement.
+
+      Toute la difficulté était de faire cohabiter les deux systèmes pendant la transition.
     link:
       text: "Découvrir DataPass"
       url: /etudes-de-cas/datapass/
@@ -52,7 +54,7 @@ needs:
       J’ai développé un outil d’aide à l’audit RGAA pour les assistants de code et refondu celui d’Etalab pour les équipes du service public.
 
       Une règle à laquelle je tiens particulièrement, c’est qu’un critère que l’agent n’a pas pu vérifier reste « non testé ». Il ne devient pas conforme par défaut.
-    note: "Dans mon laboratoire personnel, j’expérimente également l’orchestration de plusieurs agents et différentes façons de leur faire partager le contexte d’un projet."
+    note: "Et comme j’aime bien comprendre ce qui se passe sous le capot, j’ai monté mon propre laboratoire de cinq agents IA. J’y expérimente différentes façons de les faire travailler ensemble, de partager leurs connaissances et de contrôler ce qu’ils produisent."
     link:
       text: "Découvrir les outils RGAA"
       url: /etudes-de-cas/skills-rgaa/
@@ -94,9 +96,6 @@ terms:
       value: "Français et anglais professionnel"
     - label: Format et tarif
       value:
-contact:
-  title: "On en discute ?"
-  text: "Vous avez un projet en tête, une application à faire évoluer ou simplement quelques questions ? Écrivez-moi, même si tout n’est pas encore très bien défini."
 locale_overrides:
   en:
     title: "[Travailler ensemble]"
@@ -105,4 +104,4 @@ locale_overrides:
 <%= render Organisms::Services.new(page: resource) %>
 <%= render Organisms::WorkMethod.new(page: resource) %>
 <%= render Organisms::Terms.new(page: resource) %>
-<%= render Organisms::Contact.new(metadata: site.metadata, title: data.contact.title, text: data.contact.text) %>
+<%= render Organisms::Contact.new(metadata: site.metadata) %>

@@ -86,7 +86,10 @@ en:
     language: "[Langue]"
     menu: "[Menu]"
     close: "[Fermer]"
+  site_map:
+    lead: "[Le plus court chemin vers la bonne page.]"
   footer:
+    site_map: "[Plan du site]"
     linkedin: LinkedIn
     github: GitHub
     rss: RSS

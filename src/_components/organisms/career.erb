@@ -7,7 +7,7 @@
   <% end %>
   <div class="career__main">
     <section>
-      <h2 class="career__title"><%= @career.experience_title %></h2>
+      <h2 class="career__title heading-section"><%= @career.experience_title %></h2>
       <ul class="career__experience">
         <% @career.experience.each do |experience| %>
           <li><%= render Molecules::Experience.new(experience:) %></li>
@@ -15,7 +15,7 @@
       </ul>
     </section>
     <section class="career__background">
-      <h2><%= @career.background.title %></h2>
+      <h2 class="heading-card"><%= @career.background.title %></h2>
       <% @career.background.paragraphs.each do |paragraph| %>
         <p><%= paragraph %></p>
       <% end %>

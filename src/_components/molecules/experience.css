@@ -8,10 +8,7 @@
 
 .experience :is(h3, p) { margin: 0; }
 
-.experience__dates {
-  flex: 0 0 9.375rem;
-  font: 500 1.125rem / 1.25 var(--font-heading);
-}
+.experience__dates { flex: 0 0 9.375rem; }
 
 /* The details move below the dates when they would get too narrow beside them */
 .experience__details {
@@ -21,7 +18,6 @@
   min-width: 0;
 }
 
-.experience h3 { font: 500 1.3125rem / 1.25 var(--font-heading); }
 .experience__text { color: var(--ink-gray); }
 
 @media (width < 37.5rem) {
@@ -29,6 +25,4 @@
 
   .experience__dates,
   .experience__details { flex: none; }
-
-  .experience h3 { font-size: 1.125rem; }
 }

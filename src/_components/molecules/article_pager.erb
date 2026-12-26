@@ -2,13 +2,13 @@
   <% if (article = previous_article) %>
     <a href="<%= article.relative_url %>" rel="prev">
       <span class="article-pager__direction text-caption">← <%= t("article_pager.previous") %></span>
-      <span class="article-pager__title heading-related"><%= article.data.title %></span>
+      <span class="article-pager__title heading-card"><%= article.data.title %></span>
     </a>
   <% end %>
   <% if (article = next_article) %>
     <a href="<%= article.relative_url %>" rel="next">
       <span class="article-pager__direction text-caption"><%= t("article_pager.next") %> →</span>
-      <span class="article-pager__title heading-related"><%= article.data.title %></span>
+      <span class="article-pager__title heading-card"><%= article.data.title %></span>
     </a>
   <% end %>
 </nav>

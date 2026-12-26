@@ -38,7 +38,7 @@
 .article__text h2 {
   margin-top: 4.25rem;
   color: var(--midnight-blue);
-  font: 700 var(--heading-article-section) / var(--heading-article-section-lh) var(--font-heading);
+  font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading);
 }
 
 .article__text :is(ul, ol) {

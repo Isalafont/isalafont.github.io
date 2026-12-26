@@ -26,7 +26,7 @@
 }
 
 .framed-header h1 {
-  max-width: min(53.75rem, 100%);
+  max-width: min(55.75rem, 100%);
   text-wrap: pretty;
 }
 

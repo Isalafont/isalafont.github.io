@@ -1,42 +1,22 @@
 .anecdote {
-  --heading-display: 4.25rem;
-  --heading-display-lh: 1.1;
-
   padding-block: 6rem;
   background: var(--yellow);
 }
 
 .anecdote p { margin: 0; }
 
-.anecdote .heading-display {
-  letter-spacing: -0.01em;
-  text-wrap: balance;
-}
+.anecdote .heading-page { text-wrap: balance; }
 
 .anecdote span { display: block; }
 .anecdote .text-lead { margin-top: 1.75rem; }
 .anecdote .standalone-link { margin-top: 1.75rem; }
 
-@media (width < 80rem) {
-  .anecdote { --heading-display: 3.25rem; }
-}
-
 @media (width < 64rem) {
-  .anecdote {
-    --heading-display: 2.625rem;
-
-    padding-block: 4.5rem;
-  }
-
+  .anecdote { padding-block: 4.5rem; }
   .anecdote .text-lead { margin-top: 1.5rem; }
 }
 
 @media (width < 37.5rem) {
-  .anecdote {
-    --heading-display: 2.25rem;
-
-    padding-block: 3.5rem;
-  }
-
+  .anecdote { padding-block: 3.5rem; }
   .anecdote .text-lead { margin-top: 1.25rem; }
 }

@@ -3,10 +3,7 @@
 .career__resume { margin-top: 1.25rem; }
 .career__main { margin-top: var(--section-gap); }
 
-.career__title {
-  margin: 0 0 0.5rem;
-  font: 700 1.875rem / 1.25 var(--font-heading);
-}
+.career__title { margin: 0 0 0.5rem; }
 
 .career__experience,
 .career__skills {
@@ -24,10 +21,7 @@
   background: var(--paper-tint);
 }
 
-.career__background h2 {
-  margin: 0;
-  font: 700 1.625rem / 1.2 var(--font-heading);
-}
+.career__background h2 { margin: 0; }
 
 .career__background p {
   margin: 0.75rem 0 0;
@@ -85,6 +79,5 @@
 }
 
 @media (width < 37.5rem) {
-  .career__title { font-size: 1.5rem; }
   .career__boxes { margin-top: 1.25rem; }
 }

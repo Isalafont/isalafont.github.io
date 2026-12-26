@@ -1,6 +1,6 @@
 <article class="<%= classes %>"<%= " data-reveal" if @url %>>
   <%= render Atoms::Tag.new(text: @tag, ink: @ink) %>
-  <<%= @heading %> class="<%= @featured ? "project-card__title heading-tagline" : "heading-project" %>"><%= @title %></<%= @heading %>>
+  <<%= @heading %> class="heading-project"><%= @title %></<%= @heading %>>
   <% if @subtitle %>
     <p class="project-card__subtitle ui-button"><%= @subtitle %></p>
   <% end %>

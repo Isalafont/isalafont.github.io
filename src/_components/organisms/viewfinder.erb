@@ -2,13 +2,13 @@
   <div class="container">
     <div class="viewfinder__frame">
       <p class="viewfinder__timecode" aria-hidden="true"><%= @viewfinder.timecode %></p>
-      <h2 class="heading-display"><%= @viewfinder.title %></h2>
+      <h2 class="heading-section"><%= @viewfinder.title %></h2>
       <div class="viewfinder__columns text-body">
         <% @viewfinder.columns.each do |column| %>
           <div><%= markdownify column %></div>
         <% end %>
       </div>
-      <p class="viewfinder__subtitle"><%= @viewfinder.subtitle %></p>
+      <p class="viewfinder__subtitle heading-tagline"><%= @viewfinder.subtitle %></p>
     </div>
   </div>
 </section>

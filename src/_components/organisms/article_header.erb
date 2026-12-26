@@ -5,7 +5,7 @@
   tag: @article.data.category,
   ink:
 ) do %>
-  <h1 class="heading-article"><%= before %><% unless highlight.empty? %><span class="highlight"><%= highlight %></span><% end %><%= after %></h1>
+  <h1 class="heading-page"><%= before %><% unless highlight.empty? %><span class="highlight"><%= highlight %></span><% end %><%= after %></h1>
   <p class="text-lead"><%= @article.data.description %></p>
   <p class="article-header__details text-card">
     <%= site.metadata.title %> · <%= render Molecules::ArticleDate.new(article: @article) %> · <%= t("article.reading_time", count: reading_time) %>

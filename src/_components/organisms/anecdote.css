@@ -15,6 +15,7 @@
 
 .anecdote span { display: block; }
 .anecdote .text-lead { margin-top: 1.75rem; }
+.anecdote .standalone-link { margin-top: 1.75rem; }
 
 @media (width < 80rem) {
   .anecdote { --heading-display: 3.25rem; }

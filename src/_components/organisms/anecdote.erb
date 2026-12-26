@@ -1,10 +1,13 @@
 <section class="anecdote">
   <div class="container">
-    <p class="heading-display">
+    <p id="anecdote" class="heading-display">
       <% @anecdote.sentences.each do |sentence| %>
         <span><%= sentence %></span>
       <% end %>
     </p>
     <p class="text-lead"><%= @anecdote.text %></p>
+    <% if (url = published_url(@anecdote.link.url)) %>
+      <a id="anecdote-link" class="standalone-link ui-link" href="<%= url %>" aria-labelledby="anecdote-link anecdote"><%= @anecdote.link.text %> →</a>
+    <% end %>
   </div>
 </section>

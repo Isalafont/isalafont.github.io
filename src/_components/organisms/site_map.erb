@@ -3,11 +3,11 @@
   <ul class="site-map__pages">
     <% entries.each do |entry| %>
       <li>
-        <a class="standalone-link heading-related" href="<%= entry.relative_url %>"><%= entry.data.title %></a>
+        <a class="standalone-link heading-card" href="<%= entry.relative_url %>"><%= entry.data.title %></a>
         <% if children(entry).any? %>
           <ul class="site-map__children">
             <% children(entry).each do |child| %>
-              <li><a class="standalone-link text-body" href="<%= child.relative_url %>"><%= child.data.title %></a></li>
+              <li><%= render Molecules::TaggedLink.new(page: child) %></li>
             <% end %>
           </ul>
         <% end %>

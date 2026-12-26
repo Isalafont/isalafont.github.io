@@ -90,7 +90,7 @@ fr:
     menu: Menu
     close: Fermer
   site_map:
-    lead: 'Toutes les pages du site, réunies ici.'
+    lead: 'Le plus court chemin vers la bonne page.'
   footer:
     site_map: Plan du site
     linkedin: LinkedIn

@@ -1,0 +1,16 @@
+.tagged-link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.625rem 1.25rem;
+}
+
+/* Same width for all the tags, so that the links line up */
+.tagged-link__tag { flex: 0 0 7.25rem; }
+
+/* Keeps the clickable areas of stacked links apart */
+.tagged-link .standalone-link::after { inset-block: -0.5rem; }
+
+@media (width < 37.5rem) {
+  .tagged-link { flex-direction: column; }
+  .tagged-link__tag { flex-basis: auto; }
+}

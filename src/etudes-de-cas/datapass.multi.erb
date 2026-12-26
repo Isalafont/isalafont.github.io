@@ -47,15 +47,11 @@ situations:
     details:
       title: Sous le capot
       text: |
-        Côté Rails, chaque type d’habilitation possède sa propre classe Ruby. Jusqu’ici, ces classes étaient définies dans des fichiers. Pour les habilitations configurées depuis l’interface d’administration, l’application les génère dynamiquement à partir des informations enregistrées en base de données.
+        Pour permettre aux deux systèmes de cohabiter, j’ai utilisé la métaprogrammation Ruby pour générer dynamiquement les classes à partir des configurations enregistrées en base de données.
 
-        Cadre juridique, données personnelles, contacts… Chaque formulaire est assemblé à partir de blocs réutilisables.
+        Le reste de l’application continue de fonctionner de la même manière, quelle que soit l’origine du formulaire.
 
-        J’ai conservé un point d’accès commun aux deux systèmes. Le reste de l’application peut ainsi utiliser un formulaire sans avoir à connaître l’origine de sa configuration.
-
-        Il restait toutefois un problème. Chaque processus Rails conserve ses propres définitions en mémoire. Comment s’assurer qu’une modification effectuée depuis l’interface d’administration soit prise en compte par tous les processus ?
-
-        J’ai mis en place un mécanisme de versionnement partagé via Redis. Lorsqu’une configuration évolue, chaque processus peut détecter le changement et recharger ses définitions, sans redéploiement.
+        J’ai également mis en place un mécanisme de synchronisation via Redis pour que les différents processus Rails prennent en compte les modifications de configuration.
   - quote: "« Il faut que le service tienne, tous les jours. »"
     text: "Un service public ne s’arrête pas. J’ai gardé DataPass en état de marche : corriger les bugs, fiabiliser les nouveautés après leur sortie, prévenir les utilisateurs quand un service est indisponible. Sur la fin, c’était la plus grande part de mon temps."
     outcome_label: Ce que ça change

@@ -4,7 +4,7 @@
     <h2 class="heading-section"><%= t("about.title") %></h2>
     <p class="heading-tagline"><%= t("about.tagline") %></p>
     <p class="about__story text-body"><%= t("about.text") %></p>
-    <% if (url = published_url("/parcours/")) %>
+    <% if (url = published_url("/a-propos/")) %>
       <a class="standalone-link ui-link" href="<%= url %>"><%= t("about.link") %> →</a>
     <% end %>
   </div>

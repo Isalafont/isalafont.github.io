@@ -1,22 +1,10 @@
 <footer class="footer container text-caption">
-  <div class="footer__bar">
-    <p class="footer__signature">
-      <img src="/images/logo-il.svg" alt="" width="40" height="40">
-      © <%= Time.now.year %> <%= @metadata.title %>
-    </p>
-    <ul class="footer__links">
-      <% if site_map_url %>
-        <li><a class="standalone-link" href="<%= site_map_url %>"<% if site_map_url == @page.relative_url %> aria-current="page"<% end %>><%= t("footer.site_map") %></a></li>
-      <% end %>
-      <% links.each do |name, url| %>
-        <li>
-          <% if url %>
-            <a class="standalone-link" href="<%= url %>"><%= t("footer.#{name}") %></a>
-          <% else %>
-            <%= t("footer.#{name}") %> [adresse]
-          <% end %>
-        </li>
-      <% end %>
-    </ul>
+  <div class="footer__row footer__row--contact">
+    <img src="/images/logo-il.svg" alt="" width="56" height="56">
+    <%= render Molecules::FooterLinks.new(links: contact_links, page: @page) %>
+  </div>
+  <div class="footer__row footer__row--site">
+    <p>© <%= Time.now.year %> <%= @metadata.title %></p>
+    <%= render Molecules::FooterLinks.new(links: site_links, page: @page) %>
   </div>
 </footer>

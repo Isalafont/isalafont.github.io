@@ -7,6 +7,7 @@
   --paper-tint: #FAF7F2; /* references band, "Avant le code" box */
   --midnight-blue: #14152B; /* text, rules, primary button, contact block */
   --ink-gray: #3B3A4A; /* secondary text, captions */
+  --ink-gray-light: #6B6A7A; /* second row of the footer: 5.3 contrast on white */
   --link: #B80F62; /* links within text: 6.4 contrast on white */
   --rule-light: #E4E0D6; /* row separators */
   --text-on-midnight: #D8D5E4; /* body text on midnight blue */

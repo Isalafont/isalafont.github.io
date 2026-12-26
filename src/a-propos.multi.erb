@@ -1,0 +1,98 @@
+---
+layout: default
+title: À propos
+navigation: 5
+meta_description: "Je suis Isabelle, développeuse Ruby on Rails. Je bidouille sur le web depuis 1994."
+opening:
+  title: "Des disquettes aux"
+  title_highlight: "agents IA."
+  lead: "Je suis Isabelle, développeuse Ruby on Rails. Je bidouille sur le web depuis 1994."
+  text: "Entre les deux, il y a eu quinze ans d’audiovisuel, quelques plannings Excel un peu trop sophistiqués, un blog de tricot et beaucoup de Ruby."
+first_business:
+  title: "Mon premier business tenait sur une disquette."
+  lead: "Au lycée, j’avais Internet à la maison. À l’époque, peu de mes copains pouvaient en dire autant."
+  text: "Alors j’avais monté un petit business. Mes copains me disaient quels sites les intéressaient, souvent ceux de leurs groupes de musique préférés. J’aspirais les pages web et je leur revendais les copies sur disquette. Une fois chez eux, ils pouvaient les consulter sur leur ordinateur, sans connexion."
+viewfinder:
+  timecode: "15:00:00:00"
+  title: "Entre-temps, il y a eu l’image et la lumière"
+  columns:
+    - "J’ai commencé comme assistante caméra, puis je suis devenue cadreuse. J’ai aussi fait de la régie lumière, où je programmais des consoles grandMA. J’y configurais les projecteurs et leurs univers DMX, créais des tableaux lumineux, des effets et des séquences automatisées."
+    - |
+      Plus tard, je suis passée du côté du planning, avec une vingtaine de techniciens à coordonner, du matériel à gérer et des clients au téléphone.
+
+      Quand certaines tâches devenaient un peu trop répétitives à mon goût, je trouvais le moyen de les automatiser avec Excel et les outils que j’avais sous la main.
+  subtitle: "Visiblement, j’avais déjà quelques prédispositions."
+career_change:
+  title: "Et puis, j’en ai fait mon métier"
+  lead: "Après quinze ans dans l’audiovisuel, j’avais envie de fonder une famille et de trouver un métier plus compatible avec ma vie personnelle."
+  text: |
+    Et quitte à changer de métier, autant faire quelque chose que j’aimais déjà faire sur mon temps libre.
+
+    En mars 2020, j’ai rejoint Le Wagon pour apprendre le développement web. Quelques mois plus tard, j’y accompagnais à mon tour les nouveaux élèves.
+
+    J’ai ensuite fait mes premiers pas dans l’open source avec Just One Giant Lab, avant de rejoindre l’équipe.
+  link:
+    text: "Voir mon parcours complet"
+    url: /parcours/
+  photo:
+    src:
+    alt:
+    placeholder: "Portrait : vertical, format 4:5"
+learning:
+  title: "J’apprends en mettant les mains dedans"
+  lead: "J’aime les problèmes qui résistent un peu. Quand un sujet m’intéresse, je lis, je teste, je démonte et, assez souvent, je finis par construire quelque chose avec."
+  topics:
+    - illustration: /images/touche-tab.svg
+      lead: "C’est en travaillant sur DataPass que je me suis intéressée à l’accessibilité numérique."
+      text: |
+        Puis je me suis formée à l’audit RGAA auprès d’Access42.
+
+        Un bouton peut être parfaitement visible à l’écran et impossible à atteindre au clavier. C’est le genre de détail qui peut empêcher quelqu’un d’aller au bout de sa démarche.
+    - illustration: /images/cinq-agents.svg
+      lead: "L’IA, je l’explore avec cinq agents installés sur mon propre serveur."
+      text: |
+        Ils s’appellent Owly, Bender, Data, Colette et Iris.
+
+        Je m’intéresse à la façon dont ils s’organisent, partagent ce qu’ils savent et travaillent ensemble.
+anecdote:
+  sentences:
+    - "Je suis partie en week-end."
+    - "Mes agents IA ont dépensé 37 €."
+  text: "Depuis, je surveille un peu plus attentivement le compteur."
+hobbies:
+  title: "Et quand je ne code pas"
+  knitting:
+    title: "Le tricot"
+    lead: "J’ai ouvert mon blog de tricot, [izzieknits.com](https://izzieknits.com), en 2010. Il est toujours lu et je tricote toujours."
+    text: "Et comme il fallait bien que mes deux univers finissent par se rencontrer, je développe KnitProof, un outil encore en chantier qui vérifie les calculs des patrons de tricot."
+  photography:
+    title: "La photo"
+    text: "J’ai longtemps photographié des concerts. Aujourd’hui, je fais plutôt de la photo de rue, avec un faible pour l’argentique et les vieux boîtiers."
+    concert:
+      src:
+      alt:
+      placeholder: "Concert : horizontal, format 3:2"
+    street:
+      src:
+      alt:
+      placeholder: "Rue : vertical, format 2:3"
+  mountains:
+    title: "La montagne"
+    text: "Été comme hiver, avec une préférence pour les Hautes-Alpes. Et dès qu’il y a assez de neige, vous avez de bonnes chances de me trouver sur un snowboard."
+coffee:
+  title: "Un café ?"
+  lead: "Pour parler Ruby, accessibilité, agents IA, photographie ou simplement comparer nos stocks de laine."
+  text: "En vrai ou en visio, les deux me vont."
+locale_overrides:
+  en:
+    title: "[À propos]"
+---
+
+<%= render Organisms::Opening.new(page: resource) %>
+<%= render Organisms::FirstBusiness.new(page: resource) %>
+<%= render Organisms::Viewfinder.new(page: resource) %>
+<%= render Organisms::CareerChange.new(page: resource) %>
+<%= render Organisms::Learning.new(page: resource) %>
+<%= render Organisms::Anecdote.new(page: resource) %>
+<%= render Organisms::Hobbies.new(page: resource) %>
+<%= render Organisms::Coffee.new(page: resource, metadata: site.metadata) %>

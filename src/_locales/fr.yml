@@ -42,7 +42,7 @@ fr:
     title: 'Qui je suis'
     tagline: 'Développeuse depuis 2020, après quinze ans derrière la caméra.'
     text: 'Avant d’écrire du code, j’ai passé quinze ans dans l’image et le spectacle. Assistante caméra, cadreuse, puis responsable du planning et de la logistique, avec une vingtaine de techniciens à coordonner. On y apprend à préparer avant de tourner, et à trouver une solution quand rien ne se passe comme prévu.'
-    link: 'Voir mon parcours complet'
+    link: 'En savoir plus, dans À propos'
   latest_articles:
     title: 'Derniers articles'
     link: 'Tous les articles'
@@ -90,6 +90,8 @@ fr:
     linkedin: 'Me contacter sur LinkedIn'
     email: 'M’écrire par mail'
     linkedin_too: 'Me retrouver sur LinkedIn'
+  coffee:
+    email: 'M’écrire'
   navigation:
     skip: Aller au contenu
     main: Navigation principale
@@ -99,6 +101,7 @@ fr:
   site_map:
     lead: 'Le plus court chemin vers la bonne page.'
   footer:
+    career: Parcours
     site_map: Plan du site
     linkedin: LinkedIn
     github: GitHub

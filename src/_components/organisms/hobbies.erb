@@ -1,0 +1,26 @@
+<section class="hobbies container">
+  <h2 class="heading-display"><%= @hobbies.title %></h2>
+  <div class="hobbies__illustrated">
+    <div class="hobbies__text">
+      <h3 class="heading-section"><%= @hobbies.knitting.title %></h3>
+      <div class="heading-story"><%= markdownify @hobbies.knitting.lead %></div>
+      <p class="text-body"><%= @hobbies.knitting.text %></p>
+    </div>
+    <img src="/images/pelote.svg" alt="" width="420" height="360">
+  </div>
+  <div class="hobbies__photography">
+    <div class="hobbies__text">
+      <h3 class="heading-section"><%= @hobbies.photography.title %></h3>
+      <p class="text-body"><%= @hobbies.photography.text %></p>
+    </div>
+    <%= render Molecules::Photo.new(photo: @hobbies.photography.concert, width: 1320, height: 880, ink: :magenta) %>
+    <%= render Molecules::Photo.new(photo: @hobbies.photography.street, width: 700, height: 1050, ink: :yellow) %>
+  </div>
+  <div class="hobbies__illustrated">
+    <div class="hobbies__text">
+      <h3 class="heading-section"><%= @hobbies.mountains.title %></h3>
+      <p class="text-body"><%= @hobbies.mountains.text %></p>
+    </div>
+    <img src="/images/sommets.svg" alt="" width="620" height="349">
+  </div>
+</section>

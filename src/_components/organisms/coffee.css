@@ -1,0 +1,37 @@
+.coffee {
+  --heading-poster: 6.25rem;
+
+  padding-block: 6rem 6.5rem;
+  background: var(--cyan);
+}
+
+.coffee .container {
+  display: grid;
+  justify-items: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.75rem;
+}
+
+.coffee :is(h2, p) { margin: 0; }
+.coffee h2 { letter-spacing: -0.01em; }
+.coffee p { max-width: 45rem; }
+
+@media (width < 64rem) {
+  .coffee {
+    --heading-poster: 4.5rem;
+
+    padding-block: 5rem 5.5rem;
+  }
+
+  .coffee .container { gap: 1.5rem; }
+}
+
+@media (width < 37.5rem) {
+  .coffee {
+    --heading-poster: 2.625rem;
+
+    padding-block: 4rem 4.5rem;
+  }
+
+  .coffee .container { gap: 1.25rem; }
+}

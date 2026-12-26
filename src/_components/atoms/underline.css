@@ -1,0 +1,9 @@
+/* Thick line of ink under a few words of a sentence. Links keep the thin default underline. */
+.underline {
+  text-decoration: underline 0.375rem;
+  text-decoration-skip-ink: none;
+  text-underline-offset: 0.1875rem;
+}
+
+.underline--yellow { text-decoration-color: var(--yellow); }
+.underline--cyan { text-decoration-color: var(--cyan); }

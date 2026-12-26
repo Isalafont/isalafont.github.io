@@ -36,7 +36,10 @@
   text-wrap: pretty;
 }
 
-.hero__lead strong { color: var(--midnight-blue); }
+.hero__lead strong {
+  color: var(--midnight-blue);
+  font-weight: 600;
+}
 
 .hero__text .button { margin-top: 1.5rem; }
 
@@ -97,10 +100,15 @@
 }
 
 @media (width < 37.5rem) {
-  .hero { margin-top: 1.75rem; }
+  .hero { margin-top: 1rem; }
 
   /* The side padding shrinks on the narrowest screens to keep long words whole */
-  .hero__frame { padding: 2rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem; }
+  .hero__frame {
+    row-gap: 0.5rem;
+    padding: 1.5rem min(1.5rem, 10vw - 0.9375rem) 4.1875rem;
+  }
+
+  .hero__text .button { margin-top: 1.25rem; }
 }
 
 /* The four angles slide into place on load, then step aside for a moment on hover.

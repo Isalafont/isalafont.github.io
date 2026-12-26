@@ -27,8 +27,6 @@ context:
     text: "En 2022, j’arrive dans l’équipe comme développeuse junior. Le lead développeur doit se consacrer au projet qui deviendra ProConnect, et il faut quelqu’un pour faire vivre DataPass au quotidien. Ce sera moi. Un service public en production, avec de vrais utilisateurs : on apprend vite."
   - title: De junior à senior
     text: "Quatre ans plus tard, je suis développeuse senior dans la même équipe. Entre les deux, le produit et moi avons grandi ensemble. J’ai d’abord pris en charge la maintenance du site, puis une part du travail produit, jusqu’à la rédaction des tickets. Et sur la fin, on m’a confié l’accessibilité de tous les produits du Pôle Data, comme référente."
-  - title: La refonte
-    text: "En chemin, DataPass a changé de fond en comble. D’un back Rails avec un front React, l’équipe est passée à une application tout en Rails et Hotwire. Pendant la bascule, j’ai tenu les deux bouts : garder l’ancienne version en service, et construire des fonctionnalités sur la nouvelle."
 situations_title: "Six situations, et ce que j’en ai fait"
 situations:
   - quote: "Refaire l’application tout en continuant à la faire évoluer"
@@ -37,7 +35,7 @@ situations:
 
       Évidemment, les besoins des utilisateurs n’ont pas attendu la fin de la refonte.
 
-      Pour l’API Impôt particulier de la DGFiP, par exemple, certaines données ne peuvent pas être demandées ensemble. J’ai implémenté cette règle dans l’ancienne application, puis dans la nouvelle huit jours plus tard.
+      Pour l’API Impôt particulier de la DGFiP, par exemple, certaines données ne peuvent pas être demandées ensemble. J’ai complété cette règle dans l’ancienne application, puis je l’ai implémentée dans la nouvelle huit jours plus tard.
 
       En parallèle, j’ai développé treize formulaires d’habilitation pour la DGFiP sur la nouvelle version, entre décembre 2024 et février 2025.
   - quote: "« Notre site doit être accessible, mais par où commencer ? »"
@@ -50,15 +48,12 @@ situations:
 
       Avec l’équipe produit, j’ai identifié ce qu’elle devait pouvoir modifier en autonomie. J’ai ensuite conçu l’architecture et développé l’essentiel du système de configuration dynamique. Nous avons travaillé à plusieurs sur l’interface d’administration.
 
-      La difficulté était de faire évoluer cette architecture sans perturber les formulaires déjà en service. J’ai donc fait cohabiter les deux systèmes en production pour permettre une migration progressive, formulaire par formulaire.
+      La difficulté était de ne pas perturber les formulaires déjà en service. J’ai donc fait cohabiter les deux systèmes en production, pour migrer formulaire par formulaire.
     outcome_label: Ce que ça change
     outcome: "L’avantage de cette approche ? Pouvoir mettre le nouveau système en production sans attendre d’avoir migré le dernier formulaire."
     details:
       title: Sous le capot
-      text: |
-        J’ai utilisé la métaprogrammation Ruby pour générer dynamiquement les classes à partir des configurations enregistrées en base de données.
-
-        J’ai également mis en place un mécanisme de synchronisation via Redis pour que les différents processus Rails prennent en compte les modifications de configuration.
+      text: "J’ai utilisé la métaprogrammation Ruby pour générer dynamiquement les classes à partir des configurations en base de données, et Redis pour signaler les changements de configuration aux différents processus Rails."
   - quote: "« Il faut que le service tienne, tous les jours. »"
     text: "Un service public ne s’arrête pas. J’ai gardé DataPass en état de marche : corriger les bugs, fiabiliser les nouveautés après leur sortie, prévenir les utilisateurs quand un service est indisponible. Sur la fin, c’était la plus grande part de mon temps."
     outcome_label: Ce que ça change

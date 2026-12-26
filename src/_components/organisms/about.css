@@ -1,33 +1,19 @@
-.about {
+.about { margin-top: calc(var(--section-gap) + var(--section-padding-top)); }
+
+/* The illustration moves below the text when it would get too narrow beside it */
+.about__panel {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 1.875rem 3.625rem;
-  margin-top: var(--section-gap);
-  padding-top: var(--section-padding-top);
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  padding: 3.5rem 4rem;
+  background: var(--paper-tint);
 }
 
-.about__portrait {
-  --offset: 0.625rem;
-
-  width: 12.75rem;
-  max-width: 100%;
-  height: auto;
-  border: 0.0625rem solid var(--midnight-blue);
-  box-shadow: var(--offset) var(--offset) 0 transparent;
-  transition: box-shadow 0.2s;
-}
-
-.about:is(:hover, :has(:focus-visible)) .about__portrait { box-shadow: var(--offset) var(--offset) 0 var(--cyan); }
-
-@media (hover: none) {
-  .about[data-reveal="shown"] .about__portrait { box-shadow: var(--offset) var(--offset) 0 var(--cyan); }
-}
-
-/* The text moves below the portrait when it would get too narrow beside it */
 .about__text {
   display: flex;
-  flex: 1 1 15rem;
+  flex: 1 1 19rem;
   flex-direction: column;
   align-items: flex-start;
   gap: 1.25rem;
@@ -35,8 +21,37 @@
 }
 
 .about__text > * { margin: 0; }
-.about__story { color: var(--ink-gray); }
+
+.about__story {
+  display: grid;
+  gap: 0.75rem;
+  color: var(--ink-gray);
+}
+
+.about__story p { margin: 0; }
+
+.about__illustration {
+  width: 18rem;
+  max-width: 90%;
+  height: auto;
+  margin-right: 1rem;
+  rotate: 7deg;
+}
+
+@media (width < 64rem) {
+  .about__panel { padding-inline: 2.5rem; }
+
+  .about__illustration {
+    width: 13.5rem;
+    margin-right: 0;
+  }
+}
 
 @media (width < 37.5rem) {
+  .about__panel {
+    row-gap: 2rem;
+    padding: 2.4375rem 1.5rem;
+  }
+
   .about__text { flex-basis: 100%; }
 }

@@ -5,10 +5,7 @@
       <p class="text-body"><%= t("contact.text") %></p>
     </div>
     <% if @links.email %>
-      <div class="contact__links">
-        <%= render Atoms::Button.new(text: t("contact.email"), url: @links.email, variant: :inverse, size: :large) %>
-        <a class="standalone-link ui-link" href="<%= @links.linkedin %>"><%= t("contact.linkedin_too") %></a>
-      </div>
+      <%= render Atoms::Button.new(text: t("contact.email"), url: @links.email, variant: :inverse, size: :large) %>
     <% else %>
       <%= render Atoms::Button.new(text: t("contact.linkedin"), url: @links.linkedin, variant: :inverse, size: :large) %>
     <% end %>

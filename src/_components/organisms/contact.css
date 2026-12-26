@@ -29,7 +29,14 @@
 /* The button moves below the text when there is not enough room beside it */
 .contact__text { flex: 1 1 15rem; }
 .contact__text h2 { margin: 0; color: var(--paper-white); }
-.contact__text p { margin: 0.75rem 0 0; }
+.contact__text p { margin: 0.75rem 0 0; text-wrap: pretty; }
+
+/* One click selects the whole address, ready to copy */
+.contact__address {
+  color: var(--paper-white);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
 
 @media (width < 64rem) {
   .contact__block { padding-inline: 2.5rem; }
@@ -38,4 +45,9 @@
 @media (width < 37.5rem) {
   .contact__block { padding: 2.4375rem 1.5rem; }
   .contact__text { flex-basis: 100%; }
+}
+
+/* Phone with text zoomed to 200%: keeps the button inside the block */
+@media (width < 20rem) {
+  .contact__block .button { padding-inline: 1rem; }
 }

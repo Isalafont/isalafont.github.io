@@ -18,6 +18,11 @@ class PageMetadata < Bridgetown::Component
     @page.data.meta_description
   end
 
+  # The page's own image, or the one of the site
+  def share_image
+    @page.data.share_image || @metadata.share_image
+  end
+
   def open_graph_type
     article? ? "article" : "website"
   end
@@ -31,6 +36,6 @@ class PageMetadata < Bridgetown::Component
   end
 
   def structured_data
-    StructuredData.new(page: @page, metadata: @metadata, title:)
+    StructuredData.new(page: @page, metadata: @metadata, title:, image: share_image.src)
   end
 end

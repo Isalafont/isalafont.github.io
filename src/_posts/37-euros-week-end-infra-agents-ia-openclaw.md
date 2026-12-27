@@ -5,6 +5,11 @@ category: IA & Agents
 description: "Le diagnostic des 92 000 tokens par session, le routage par agent sur OpenRouter, le tri dans mes 60 crons et comment j’ai ramené la facture sous les 30 € par mois."
 meta_description: "Comment j’ai ramené le coût de mes 5 agents IA OpenClaw sous les 30 € par mois grâce au cache de contexte, au routage OpenRouter et au tri de 60 crons."
 date: 2026-04-09
+share_image:
+  src: /images/partage-labo-ia.jpg
+  width: 1200
+  height: 630
+  alt: "Mon labo d’orchestration IA : cinq agents sur mon propre serveur. Owly orchestre Bender, Data, Colette et Iris. Isabelle Lafont, développeuse senior Ruby on Rails."
 ---
 
 Lundi 6 avril au matin, j’ouvre mon dashboard Anthropic : 37 € déjà consommés. Pas sur deux semaines. Sur deux jours de week-end, sans que je lance une seule session manuelle.

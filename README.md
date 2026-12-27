@@ -83,7 +83,8 @@ Le titre, la description, l’adresse canonique, l’aperçu de partage et les d
 
 - `meta_title` : titre complet pour les moteurs de recherche. Sans lui, c’est le titre de la page suivi du nom du site ;
 - `meta_description` : 155 caractères au plus ;
-- `page_type` : type Schema.org, `WebPage` par défaut.
+- `page_type` : type Schema.org, `WebPage` par défaut ;
+- `share_image` : image de partage propre à la page (`src`, `width`, `height`, `alt`), en 1200 × 630 px. Sans elle, c’est celle du site.
 
 Une nouvelle page rejoint d’elle-même `sitemap.xml`. Une page de sujet sans article en est absente et reste hors des moteurs de recherche.
 

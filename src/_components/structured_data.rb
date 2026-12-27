@@ -1,10 +1,11 @@
 # Schema.org description of a page, of its author and of the site.
 class StructuredData
-  def initialize(page:, metadata:, title:)
+  def initialize(page:, metadata:, title:, image:)
     @page = page
     @site = page.site
     @metadata = metadata
     @title = title
+    @image = image
   end
 
   # A text containing "</script>" would close the tag that holds the data
@@ -55,7 +56,7 @@ class StructuredData
       "headline" => @page.data.title,
       "datePublished" => @page.date.to_date.iso8601,
       "author" => reference("person"),
-      "image" => url(@metadata.share_image.src),
+      "image" => url(@image),
       "mainEntityOfPage" => @page.absolute_url,
       **common_properties
     }

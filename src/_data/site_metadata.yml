@@ -6,7 +6,7 @@ topics:
   - Agents IA
 portrait: /images/portrait.jpg
 
-# Shown when a page is shared on a social network
+# Shown when a page is shared on a social network, unless the page has its own share_image
 share_image:
   src: /images/partage.jpg
   width: 1200

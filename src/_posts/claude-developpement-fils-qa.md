@@ -30,6 +30,17 @@ Je ne cherchais pas à tester un jeu complexe. Je voulais de quoi amuser mon fil
 
 J’ai donc décrit ce que je voulais : un jeu au doigt, sur téléphone et tablette, avec la Lune, Apollo 11, des petits astronautes et, bien sûr, des blop blops. Claude a écrit le code, et je ne l’ai pas ouvert.
 
+<details markdown="1">
+<summary>Lire mes trois messages de départ</summary>
+
+1. « Question si je veux faire un petit jeu pour Marius et l’espace en mode démo fun ce serait possible et surtout en combien de temps et combien ça coûterait […] »
+2. « Téléphone et tablette!! Il faut qu’il puisse appuyer sur l’écran car il ne saura pas y jouer sur ordinateur »
+3. « Il est fan de l’espace, d’apollo 11 (la lune) il adore les petits astronautes et les blopblop (sélénites) et petit extra terrestre mignon. »
+
+La fusée qui suit le doigt, les étoiles à attraper et l’impossibilité de perdre, c’est Claude qui les a proposées.
+
+</details>
+
 Sept minutes plus tard, j’avais une première version jouable. Marius, lui, avait déjà quelques remarques.
 
 ## Un testeur particulièrement exigeant

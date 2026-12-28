@@ -60,6 +60,25 @@
 .article__text blockquote p { margin: 0; }
 .article__text blockquote + h2 { margin-top: 5rem; }
 
+.article__text details {
+  margin-top: 1.75rem;
+  padding: 0 1.5rem;
+  border: var(--border-frame);
+}
+
+.article__text details[open] { padding-bottom: 1.25rem; }
+
+.article__text summary {
+  margin: 0 -1.5rem;
+  padding: 1rem 1.5rem;
+  color: var(--midnight-blue);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.article__text details > :is(p, ol) { margin: 1rem 0 0; }
+.article__text summary + ol { margin-top: 0; }
+
 @media (width < 64rem) {
   .article__text {
     flex-basis: 100%;

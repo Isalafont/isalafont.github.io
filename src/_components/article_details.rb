@@ -1,7 +1,7 @@
 # Details shown both on an article and in the lists of articles
 module ArticleDetails
   WORDS_PER_MINUTE = 200
-  LABEL_INKS = { "Projet perso" => :magenta, "Fun" => :cyan }.freeze
+  LABEL_INKS = { "Agents" => :magenta, "Produit" => :magenta, "Projet perso" => :magenta, "Fun" => :cyan }.freeze
 
   # Yellow for articles about AI, cyan for all others
   def ink

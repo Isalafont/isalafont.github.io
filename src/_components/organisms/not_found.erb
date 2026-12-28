@@ -1,5 +1,5 @@
 <div class="not-found container">
-  <%= render Organisms::FramedHeader.new(back_text: nil, back_url: nil, tag: t("not_found.tag")) do %>
+  <%= render Organisms::FramedHeader.new(back_text: nil, back_url: nil, tags: [t("not_found.tag")]) do %>
     <h1 class="heading-page"><%= t("not_found.title") %> <span class="highlight"><%= t("not_found.title_highlight") %></span></h1>
     <p class="text-lead"><%= t("not_found.lead") %></p>
     <div class="not-found__links">

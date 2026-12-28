@@ -2,7 +2,7 @@
 <%= render Organisms::FramedHeader.new(
   back_text: t("article.back"),
   back_url: published_url("/blog/"),
-  tag: @article.data.category,
+  tags:,
   ink:
 ) do %>
   <h1 class="heading-page"><%= before %><% unless highlight.empty? %><span class="highlight"><%= highlight %></span><% end %><%= after %></h1>

@@ -7,6 +7,11 @@ module ArticleDetails
     @article.data.category.start_with?("IA") ? :yellow : :cyan
   end
 
+  # The category comes first, followed by the article's own labels
+  def tags
+    [@article.data.category, *@article.data.labels]
+  end
+
   # In minutes, counted on the Markdown text without the addresses of its links
   def reading_time
     text = @article.untransformed_content || @article.content

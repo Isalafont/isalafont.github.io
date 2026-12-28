@@ -1,0 +1,5 @@
+<div class="tag-list">
+  <% @texts.each do |text| %>
+    <%= render Atoms::Tag.new(text:, ink: @ink) %>
+  <% end %>
+</div>

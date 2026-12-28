@@ -2,7 +2,8 @@
 title: "Claude au développement, mon fils à la QA"
 highlight: QA
 meta_title: "Claude au développement, mon fils de 3 ans à la QA"
-category: IA & Projet perso
+category: IA
+labels: [Projet perso, Fun]
 description: "35 minutes pour créer un jeu sur l’espace, un plantage à 40 étoiles et une Terre qui ressemble à un papillon."
 meta_description: "J’ai fait un petit jeu sur l’espace avec Claude, et mon fils de 3 ans et demi l’a testé. Ses retours, le bug à 40 étoiles et ce que j’en retiens."
 cover: /images/blop.jpg

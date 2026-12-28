@@ -38,7 +38,17 @@
 .article__text h2 {
   margin-top: 4.25rem;
   color: var(--midnight-blue);
-  font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading);
+  font: 700 var(--heading-medium) / var(--heading-medium-lh) var(--font-heading);
+  text-wrap: balance;
+}
+
+.article__text h2::before {
+  display: block;
+  width: 3rem;
+  height: 0.5rem;
+  margin-bottom: 1rem;
+  background: var(--yellow);
+  content: "";
 }
 
 .article__text :is(ul, ol) {

@@ -64,7 +64,7 @@ fr:
     feed: 'Suivre le flux RSS'
     feed_too: 'Ou suivre le flux RSS'
   article_row:
-    reading_time: '%{count} min'
+    reading_time: '%{count} min'
   article_date:
     upcoming: 'À paraître'
   case_study:
@@ -76,7 +76,7 @@ fr:
     contact: 'Parlons de votre projet'
   article:
     back: 'Tous les articles'
-    reading_time: '%{count} min de lecture'
+    reading_time: '%{count} min de lecture'
   article_pager:
     label: 'Autres articles'
     previous: 'Précédent'

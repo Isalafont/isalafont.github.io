@@ -1,5 +1,5 @@
 <article class="article-row article-row--<%= ink %><%= " article-row--detailed" if @detailed %>">
-  <%= render Atoms::Tag.new(text: @article.data.category, ink:) %>
+  <%= render Molecules::TagList.new(tags:) %>
   <% if @detailed %>
     <h2 class="heading-card"><a href="<%= @article.relative_url %>"><%= @article.data.title %></a></h2>
     <p class="text-caption"><%= render Molecules::ArticleDate.new(article: @article) %> · <%= t("article_row.reading_time", count: reading_time) %></p>

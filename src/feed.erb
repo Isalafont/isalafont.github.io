@@ -19,7 +19,9 @@ permalink: /feed.xml
       <id><%= article.absolute_url %></id>
       <link href="<%= article.absolute_url %>"/>
       <updated><%= article.date.xmlschema %></updated>
-      <category term="<%= article.data.category %>"/>
+      <% [article.data.category, *article.data.labels].each do |term| %>
+      <category term="<%= term %>"/>
+      <% end %>
       <summary><%= article.data.description %></summary>
     </entry>
   <% end %>

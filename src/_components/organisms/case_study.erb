@@ -2,8 +2,7 @@
   <%= render Organisms::FramedHeader.new(
     back_text: t("case_study.back"),
     back_url: published_url("/etudes-de-cas/"),
-    tag: t("case_study.tag", period: @study.period),
-    ink: @study.tag_ink.to_sym
+    tags: { t("case_study.tag", period: @study.period) => @study.tag_ink.to_sym }
   ) do %>
     <h1 class="heading-page"><span class="highlight highlight--<%= @ink %>"><%= @study.title %></span></h1>
     <p class="text-lead"><%= @study.description %></p>

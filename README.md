@@ -66,6 +66,7 @@ title: Titre de l’article
 highlight: article # mots du titre à surligner, facultatif
 meta_title: Titre court # remplace le titre dans Google et les partages, facultatif
 category: Accessibilité
+labels: [Projet perso] # autres tags, à choisir dans ArticleDetails::LABEL_INKS, facultatif
 description: Résumé affiché sous le titre.
 meta_description: Résumé pour les moteurs de recherche, 155 caractères au plus.
 cover: /images/article.svg # image décorative, facultative

@@ -38,7 +38,17 @@
 .article__text h2 {
   margin-top: 4.25rem;
   color: var(--midnight-blue);
-  font: 500 var(--heading-card) / var(--heading-card-lh) var(--font-heading);
+  font: 700 var(--heading-medium) / var(--heading-medium-lh) var(--font-heading);
+  text-wrap: balance;
+}
+
+.article__text h2::before {
+  display: block;
+  width: 3rem;
+  height: 0.5rem;
+  margin-bottom: 1rem;
+  background: var(--yellow);
+  content: "";
 }
 
 .article__text :is(ul, ol) {
@@ -59,6 +69,54 @@
 
 .article__text blockquote p { margin: 0; }
 .article__text blockquote + h2 { margin-top: 5rem; }
+
+.article__text img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: var(--border-frame);
+}
+
+.article__text details {
+  margin-top: 1.75rem;
+  border: var(--border-frame);
+  background: var(--paper-tint);
+}
+
+.article__text summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.875rem 1.25rem;
+  color: var(--midnight-blue);
+  font: 500 var(--heading-label) / var(--heading-label-lh) var(--font-heading);
+  cursor: pointer;
+}
+
+.article__text summary::-webkit-details-marker { display: none; }
+
+.article__text summary::after {
+  flex: none;
+  width: 1.75rem;
+  background: var(--yellow);
+  content: "+" / "";
+  font-weight: 700;
+  line-height: 1.75rem;
+  text-align: center;
+}
+
+.article__text details[open] summary::after { content: "−" / ""; }
+
+.article__text details > :is(p, ol) {
+  margin: 0;
+  padding-right: 1.25rem;
+  padding-bottom: 1.25rem;
+  font-size: var(--text-body);
+}
+
+.article__text details > p { padding-left: 1.25rem; }
+.article__text details > ol { padding-left: 2.75rem; }
 
 @media (width < 64rem) {
   .article__text {

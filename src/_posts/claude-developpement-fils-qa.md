@@ -1,5 +1,5 @@
 ---
-title: "Claude au développement, mon fils à la QA"
+title: "Claude au développement, mon fils à la QA"
 highlight: QA
 meta_title: "Claude au développement, mon fils de 3 ans à la QA"
 category: IA

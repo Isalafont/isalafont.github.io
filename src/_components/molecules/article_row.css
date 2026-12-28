@@ -22,8 +22,15 @@
   transition: text-decoration-color 0.2s;
 }
 
-.article-row--detailed { align-items: baseline; }
-.article-row__summary { flex-basis: 100%; }
+/* Tags and date share the first line, whatever the number of tags */
+@media (width >= 37.5rem) {
+  .article-row--detailed { justify-content: space-between; }
+
+  .article-row--detailed :is(h2, .article-row__summary) {
+    flex-basis: 100%;
+    order: 1;
+  }
+}
 
 /* The whole row is clickable */
 .article-row a::after {
@@ -41,8 +48,7 @@
     align-items: flex-start;
   }
 
-  .article-row :is(h2, h3),
-  .article-row__summary { flex-basis: auto; }
+  .article-row :is(h2, h3) { flex-basis: auto; }
 
   .article-row--detailed { gap: 1.25rem; }
   .article-row--detailed .article-row__summary { margin-top: -0.75rem; }

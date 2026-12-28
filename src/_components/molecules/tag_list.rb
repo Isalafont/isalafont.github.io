@@ -1,7 +1,7 @@
-# One or more tags side by side, in the same ink.
+# One or more tags side by side, each in its own ink.
 class Molecules::TagList < Bridgetown::Component
-  def initialize(texts:, ink:)
-    @texts = texts
-    @ink = ink
+  # Inks by text, such as { "IA" => :yellow }
+  def initialize(tags:)
+    @tags = tags
   end
 end

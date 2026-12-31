@@ -1,7 +1,9 @@
-# Title of the page, then the needs of clients, described in its front matter.
+# Title of the page, needs of clients and a first step for those who hesitate, described in its front matter.
 class Organisms::Services < Bridgetown::Component
+  include PublishedUrl
+
   def initialize(page:)
-    @page = page
     @services = page.data
+    @site = page.site
   end
 end

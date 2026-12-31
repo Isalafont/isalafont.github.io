@@ -1,10 +1,6 @@
-# What a client is looking for, the answer, and a past project as evidence.
-# The answer and the evidence are written in Markdown.
+# What a client is looking for, and the answer in a few words.
 class Molecules::Need < Bridgetown::Component
-  include PublishedUrl
-
-  def initialize(need:, page:)
+  def initialize(need:)
     @need = need
-    @site = page.site
   end
 end

@@ -84,8 +84,6 @@ en:
     link: '[Découvrir DataPass]'
   career:
     resume: '[Télécharger le CV en PDF]'
-  need:
-    evidence: '[Déjà fait]'
   contact:
     title: '[On en discute ?]'
     text: '[Vous avez un projet en tête, une application à faire évoluer ou simplement quelques questions ? Écrivez-moi, et voyons ensemble par où commencer.]'

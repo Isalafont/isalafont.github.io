@@ -9,7 +9,14 @@
   </header>
   <div class="services__needs">
     <% @services.needs.each do |need| %>
-      <%= render Molecules::Need.new(need:, page: @page) %>
+      <%= render Molecules::Need.new(need:) %>
     <% end %>
   </div>
+  <% if (url = published_url(@services.projects_link.url)) %>
+    <a class="services__projects standalone-link ui-link" href="<%= url %>"><%= @services.projects_link.text %>&nbsp;→</a>
+  <% end %>
+  <section class="services__first-step">
+    <h2 class="heading-tagline"><%= @services.first_step.title %></h2>
+    <p class="text-body"><%= @services.first_step.text %></p>
+  </section>
 </div>
